@@ -5,6 +5,8 @@
 
 # next.js
 /.next/
+/legacy/next-template/.next/
+/legacy/next-template/out/
 /out/
 
 # production
@@ -28,3 +30,9 @@ next-env.d.ts
 
 # local tooling
 .claude/
+
+# Local admin recovery snapshots
+/portfolio/admin/.backups/
+
+# Private SQLite content, drafts, and media
+/.portfolio-data/
