@@ -34,7 +34,7 @@
   },
   "settings": {
     "defaultLayout": "ordered",
-    "galaxyTitle": "Project Galaxy",
+    "galaxyTitle": "Explore Projects",
     "galaxyDescription": "Explore my design universe. Each planet is a creative category. Select a planet to explore the collections.",
     "sections": {
       "home": true,

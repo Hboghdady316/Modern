@@ -13,7 +13,7 @@ export function portraitMarkup(photo) {
 }
 
 const routes = [
-        ['Home', './'], ['Work', 'work.html'], ['Project Galaxy', './#projects', 'projects'],
+        ['Home', './'], ['Work', 'work.html'], ['Explore Projects', './#projects', 'projects'],
         ['Services', 'services.html'], ['About', './#about', 'about'], ['Contact', 'contact.html'],
 ];
 
