@@ -28,7 +28,10 @@ test('owner sign-in, drafts, publishing, private media, recovery and inbox deliv
     await mkdir(path.join(root, 'portfolio/site/data'), { recursive: true });
     await mkdir(path.join(root, 'portfolio/admin'), { recursive: true });
     const file = path.join(root, 'portfolio/site/data/content.json');
-    await writeFile(file, JSON.stringify(original));
+    const seed = structuredClone(original);
+    // This flow starts with private examples, regardless of published portfolio work.
+    for (const category of seed.categories) for (const project of category.projects) project.placeholder = true;
+    await writeFile(file, JSON.stringify(seed));
     await mkdir(path.join(root, 'portfolio/site/portfolio'));
     await writeFile(path.join(root, 'portfolio/site/portfolio/category.html'), '<head><title>Category</title></head>');
     await writeFile(path.join(root, 'portfolio/site/project.html'), '<head><title>Project</title></head>');
@@ -138,7 +141,7 @@ test('owner sign-in, drafts, publishing, private media, recovery and inbox deliv
     assert.deepEqual(Buffer.from(await media.arrayBuffer()), gif.subarray(0, 5));
     const backup = await (await call('/api/backups/' + savedDraft.backup)).json();
     assert.equal(backup.content.profile.tagline, initial.profile.tagline);
-    assert.deepEqual(JSON.parse(await readFile(file)), original);
+    assert.deepEqual(JSON.parse(await readFile(file)), seed);
 
     const inquiry = body => request('/api/inquiry', { method: 'POST', body: JSON.stringify(body) });
     const message = { name: 'Test', email: 'reply@example.test', type: 'job', message: 'Test inquiry' };
