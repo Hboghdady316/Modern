@@ -64,7 +64,7 @@ export function escapeHtml(value) {
 }
 export function applySiteContent() {
     const p = siteContent.profile;
-    if (!document.body.dataset.category && !document.body.dataset.portfolioPage) document.title = p.siteTitle || `${p.name} — ${p.role}`;
+    if (!document.body.dataset.category && !document.body.dataset.portfolioPage) document.title = p.siteTitle || `${p.name}: ${p.role}`;
     const set = (selector, text) => document.querySelectorAll(selector).forEach(element => { element.textContent = text; });
     set('.hero-role', p.role);
     if (isPreview) for (const anchor of document.querySelectorAll('a[href]')) {

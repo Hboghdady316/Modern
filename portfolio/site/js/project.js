@@ -115,7 +115,7 @@ if (!project) {
         if (!images?.length) continue;
         const panel = section(id, heading);
         const gallery = make('div', 'project-gallery');
-        images.forEach((src, index) => gallery.append(artwork(src, `${project.title} — ${heading.toLowerCase()} ${index + 1}`)));
+        images.forEach((src, index) => gallery.append(artwork(src, `${project.title} / ${heading.toLowerCase()} ${index + 1}`)));
         panel.append(gallery);
     }
     const groups = [

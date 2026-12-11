@@ -50,7 +50,7 @@ function openArtwork(project) {
   image.alt = project.alt || (project.placeholder ? `Layout preview for ${project.title}; original artwork to come` : project.title);
   document.getElementById("artwork-title").textContent = project.title;
   document.getElementById("artwork-description").textContent = project.description;
-  document.getElementById("artwork-status").textContent = project.placeholder ? "Placeholder artwork — this is a layout preview, not a completed client project." : "";
+  document.getElementById("artwork-status").textContent = project.placeholder ? "Placeholder artwork: this is a layout preview, not a completed client project." : "";
   dialog.querySelector(".eyebrow").textContent = project.placeholder ? "COLLECTION PREVIEW" : category.name.toUpperCase();
   dialog.showModal();
 }
