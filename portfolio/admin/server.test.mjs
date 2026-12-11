@@ -73,7 +73,7 @@ test('owner sign-in, drafts, publishing, private media, recovery and inbox deliv
     assert.equal((rawHome.match(/<a class="fallback-planet"/g) || []).length, initial.categories.length);
     assert.equal((rawHome.match(/class="timeline-item(?: reverse)?"/g) || []).length, initial.timeline.length);
     assert.match(rawHome, /id="initial-site-content"/);
-    const menu = html => [...html.match(/<nav aria-label="Main navigation" class="site-menu">([\s\S]*?)<\/nav>/)[1].matchAll(/>([^<>]+)<\/a>/g)].map(match => match[1]);
+    const menu = html => [...html.match(/<nav\b(?=[^>]*aria-label="Main navigation")(?=[^>]*class="site-menu")[^>]*>([\s\S]*?)<\/nav>/)[1].matchAll(/>([^<>]+)<\/a>/g)].map(match => match[1]);
     assert.deepEqual(menu(rawHome), menu(rawContact));
     const footer = html => html.match(/<footer id="site-footer" class="shared-footer">([\s\S]*?)<\/footer>/)?.[1];
     assert.ok(footer(rawHome));

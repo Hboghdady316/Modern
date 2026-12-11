@@ -5,6 +5,37 @@ if (header) {
     const base = new URL('../', import.meta.url);
     const keepPreview = new URLSearchParams(location.search).get('preview') === '1';
     if (!header.firstElementChild) header.innerHTML = headerMarkup({ base, preview: keepPreview, path: location.pathname, hash: location.hash });
+    const menuToggle = header.querySelector('.site-menu-toggle');
+    const mobileMenu = window.matchMedia('(max-width: 900px)');
+    function setMenuOpen(open, returnFocus = false) {
+        const expanded = Boolean(open && mobileMenu.matches);
+        header.toggleAttribute('data-menu-open', expanded);
+        menuToggle?.setAttribute('aria-expanded', String(expanded));
+        menuToggle?.setAttribute('aria-label', expanded ? 'Close navigation menu' : 'Open navigation menu');
+        if (returnFocus) menuToggle?.focus();
+    }
+    if (menuToggle) {
+        menuToggle.hidden = false;
+        header.classList.add('site-nav-ready');
+        menuToggle.addEventListener('click', () => setMenuOpen(!header.hasAttribute('data-menu-open')));
+        header.addEventListener('keydown', event => {
+            if (event.key === 'Escape' && header.hasAttribute('data-menu-open')) {
+                event.preventDefault();
+                setMenuOpen(false, true);
+            }
+        });
+        document.addEventListener('pointerdown', event => {
+            if (!header.contains(event.target)) setMenuOpen(false);
+        });
+        header.addEventListener('focusout', event => {
+            if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenuOpen(false);
+        });
+        header.addEventListener('click', event => {
+            if (event.target.closest('.site-menu a, [data-home]')) setMenuOpen(false);
+        });
+        mobileMenu.addEventListener('change', () => setMenuOpen(false));
+        window.addEventListener('pageshow', () => setMenuOpen(false));
+    }
     function syncCurrentLink() {
         for (const anchor of header.querySelectorAll('.site-menu a[href]:not([data-header-cv])')) {
             const url = new URL(anchor.href);
