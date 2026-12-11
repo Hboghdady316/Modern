@@ -9,7 +9,7 @@ export function publicUrl(value, base) {
 }
 
 export function portraitMarkup(photo) {
-    return `<span data-portrait-fallback${photo ? ' hidden' : ''}>✦</span><img data-profile-portrait alt=""${photo ? ` src="${escapeMarkup(photo)}"` : ' hidden'}>`;
+    return `<span class="brand-logo" data-portrait-fallback${photo ? ' hidden' : ''}></span><img data-profile-portrait alt=""${photo ? ` src="${escapeMarkup(photo)}"` : ' hidden'}>`;
 }
 
 const routes = [

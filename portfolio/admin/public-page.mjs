@@ -28,7 +28,7 @@ export function renderPublicPage(html, content, { origin, pathname, preview }) {
             .replace(/(<div class="timeline-items" id="timeline-items">)<p[^>]*>.*?<\/p><\/div>/, (_, start) => start + (rows || 'Experience details coming soon.') + '</div>')
             .replace(/(<div id="projects-canvas-target"[^>]*>)<\/div>/, (_, start) => start + `<div class="galaxy-map-fallback galaxy-grid-fallback initial-planet-map" aria-label="Design category planets">${planets}</div></div>`)
             .replace('Loading project categories…', () => categories.length ? 'Choose a planet to explore its collection.' : 'No categories are currently visible.')
-            .replace('<span data-portrait-fallback>✦</span><img data-profile-portrait alt="" hidden>', () => portraitMarkup(publicUrl(profile.photoUrl, base)));
+            .replace('<span class="brand-logo" data-portrait-fallback aria-hidden="true"></span><img data-profile-portrait alt="" hidden>', () => portraitMarkup(publicUrl(profile.photoUrl, base)));
         html = html.replace(/(<!-- home-layout:start -->)([\s\S]*?)(<!-- home-layout:end -->)/, (_, start, layout, end) => {
             const blocks = new Map([...layout.matchAll(/<!-- home-block:([a-z]+) -->([\s\S]*?)<!-- \/home-block -->/g)].map(([, id, markup]) => [id, markup.trim()]));
             if (!blocks.size) return start + layout + end;
