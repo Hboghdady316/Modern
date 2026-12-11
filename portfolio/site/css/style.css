@@ -61,9 +61,9 @@ button, input, textarea { font: inherit; color: inherit; }
   -webkit-text-fill-color: transparent;
   color: transparent;
   display: inline-block;
-  /* Keep ascenders, descenders, and edge glyphs inside the gradient paint box. */
+  /* Reserve paint space for glyph overhang, including negative letter spacing. */
   line-height: 1.2;
-  padding: .08em .06em;
+  padding: .12em .16em;
   min-width: 0;
   max-width: 100%;
   overflow-wrap: anywhere;
