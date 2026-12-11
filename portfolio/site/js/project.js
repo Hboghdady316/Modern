@@ -1,4 +1,5 @@
 import { markProjectTransition } from './transition-elements.js';
+import { createProjectGalleryViewer } from './project-gallery-viewer.js';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
@@ -8,11 +9,7 @@ const detail = byId('project-detail');
 const actions = byId('project-actions');
 const sections = byId('project-sections');
 const viewer = byId('project-viewer');
-const viewerImage = byId('viewer-image');
-
-viewerImage.addEventListener('load', () => {
-    viewer.classList.toggle('project-viewer-tall', viewerImage.naturalHeight > viewerImage.naturalWidth);
-});
+const galleryViewer = createProjectGalleryViewer(viewer);
 
 if (isPreview) {
     for (const anchor of document.querySelectorAll('a[href]')) {
@@ -56,15 +53,8 @@ function artwork(src, label, cover = false) {
         image.loading = 'eager';
         image.fetchPriority = 'high';
     }
-    const caption = make('span', 'project-artwork-hint', 'Enlarge image');
-    caption.setAttribute('aria-hidden', 'true');
-    button.append(image, caption);
-    button.addEventListener('click', () => {
-        viewerImage.src = image.currentSrc || image.src;
-        viewerImage.alt = label;
-        viewer.showModal();
-        viewer.scrollTop = 0;
-    });
+    button.append(image);
+    button.addEventListener('click', galleryViewer.add(image, label));
     return button;
 }
 
