@@ -6,38 +6,63 @@ if (header) {
     const keepPreview = new URLSearchParams(location.search).get('preview') === '1';
     if (!header.firstElementChild) header.innerHTML = headerMarkup({ base, preview: keepPreview, path: location.pathname, hash: location.hash });
     const menuToggle = header.querySelector('.site-menu-toggle');
+    const navigation = header.querySelector('.site-menu');
     const mobileMenu = window.matchMedia('(max-width: 900px)');
+    let drawer;
     function setMenuOpen(open, returnFocus = false) {
+        if (!drawer) return;
         const expanded = Boolean(open && mobileMenu.matches);
+        if (expanded && !drawer.open) {
+            const scrollbar = window.innerWidth - document.documentElement.clientWidth;
+            document.documentElement.style.setProperty('--mobile-menu-scrollbar', scrollbar + 'px');
+            document.documentElement.classList.add('mobile-menu-open');
+            drawer.showModal();
+        } else if (!expanded) {
+            if (drawer.open) drawer.close();
+            document.documentElement.classList.remove('mobile-menu-open');
+            document.documentElement.style.removeProperty('--mobile-menu-scrollbar');
+        }
         header.toggleAttribute('data-menu-open', expanded);
         menuToggle?.setAttribute('aria-expanded', String(expanded));
         menuToggle?.setAttribute('aria-label', expanded ? 'Close navigation menu' : 'Open navigation menu');
-        if (returnFocus) menuToggle?.focus();
+        if (returnFocus && mobileMenu.matches) menuToggle?.focus({ preventScroll: true });
     }
-    if (menuToggle) {
+    if (menuToggle && navigation) {
+        const navigationPosition = document.createComment('Primary navigation position');
+        navigation.before(navigationPosition);
+        drawer = document.createElement('dialog');
+        drawer.className = 'mobile-nav-drawer';
+        drawer.id = 'site-navigation-drawer';
+        drawer.setAttribute('aria-label', 'Navigation menu');
+        drawer.innerHTML = '<div class="mobile-nav-drawer-head"><h2 class="font-sora">Menu</h2><button type="button" class="mobile-nav-close" aria-label="Close navigation menu" autofocus><span aria-hidden="true">×</span></button></div>';
+        document.body.append(drawer);
+        menuToggle.setAttribute('aria-controls', drawer.id);
+        menuToggle.setAttribute('aria-haspopup', 'dialog');
         menuToggle.hidden = false;
         header.classList.add('site-nav-ready');
-        menuToggle.addEventListener('click', () => setMenuOpen(!header.hasAttribute('data-menu-open')));
-        header.addEventListener('keydown', event => {
-            if (event.key === 'Escape' && header.hasAttribute('data-menu-open')) {
-                event.preventDefault();
+        menuToggle.addEventListener('click', () => setMenuOpen(!drawer.open));
+        drawer.querySelector('.mobile-nav-close').addEventListener('click', () => setMenuOpen(false, true));
+        drawer.addEventListener('cancel', event => {
+            event.preventDefault();
+            setMenuOpen(false, true);
+        });
+        drawer.addEventListener('close', () => { if (!drawer.open) setMenuOpen(false); });
+        drawer.addEventListener('click', event => {
+            const bounds = drawer.getBoundingClientRect();
+            if (event.target === drawer && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom))
                 setMenuOpen(false, true);
-            }
         });
-        document.addEventListener('pointerdown', event => {
-            if (!header.contains(event.target)) setMenuOpen(false);
-        });
-        header.addEventListener('focusout', event => {
-            if (event.relatedTarget && !header.contains(event.relatedTarget)) setMenuOpen(false);
-        });
-        header.addEventListener('click', event => {
-            if (event.target.closest('.site-menu a, [data-home]')) setMenuOpen(false);
-        });
-        mobileMenu.addEventListener('change', () => setMenuOpen(false));
+        function positionNavigation() {
+            setMenuOpen(false);
+            if (mobileMenu.matches) drawer.append(navigation);
+            else navigationPosition.after(navigation);
+        }
+        positionNavigation();
+        mobileMenu.addEventListener('change', positionNavigation);
         window.addEventListener('pageshow', () => setMenuOpen(false));
     }
     function syncCurrentLink() {
-        for (const anchor of header.querySelectorAll('.site-menu a[href]:not([data-header-cv])')) {
+        for (const anchor of navigation?.querySelectorAll('a[href]:not([data-header-cv])') || []) {
             const url = new URL(anchor.href);
             if (location.pathname.replace(/\/index\.html$/, '/') === url.pathname && location.hash === url.hash)
                 anchor.setAttribute('aria-current', url.hash ? 'location' : 'page');
@@ -46,7 +71,9 @@ if (header) {
     }
     syncCurrentLink();
     window.addEventListener('hashchange', syncCurrentLink);
-    header.addEventListener('click', event => {
+    function followNavigation(event) {
+        const clickedLink = event.target.closest('.site-menu a[href], [data-home][href]');
+        if (clickedLink) setMenuOpen(false);
         if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
         const anchor = event.target.closest('.site-menu a[href]:not([data-header-cv]), [data-home][href]');
         if (!anchor || anchor.target || anchor.hasAttribute('download')) return;
@@ -58,7 +85,9 @@ if (header) {
         if (destination.hash !== location.hash) history.pushState(null, '', destination.href);
         if (!destination.hash) history.scrollRestoration = 'manual';
         location.reload();
-    });
+    }
+    header.addEventListener('click', followNavigation);
+    drawer?.addEventListener('click', followNavigation);
     if (typeof ResizeObserver !== 'undefined') {
         new ResizeObserver(() => {
             document.documentElement.style.setProperty('--site-header-height', header.offsetHeight + 'px');
