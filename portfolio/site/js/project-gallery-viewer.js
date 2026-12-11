@@ -3,6 +3,7 @@ export function createProjectGalleryViewer(viewer) {
     const position = viewer.querySelector('#viewer-position');
     const previous = viewer.querySelector('#viewer-previous');
     const next = viewer.querySelector('#viewer-next');
+    const imageArea = viewer.querySelector('.project-viewer-image');
     const items = [];
     const prefetched = new Set();
     const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -12,6 +13,7 @@ export function createProjectGalleryViewer(viewer) {
     let outgoing;
     let outgoingAnimation;
     let pressedBackdrop = false;
+    let swipe = null;
 
     function outsideFrame(event) {
         const bounds = viewer.getBoundingClientRect();
@@ -19,9 +21,10 @@ export function createProjectGalleryViewer(viewer) {
             || event.clientY < bounds.top || event.clientY > bounds.bottom;
     }
     viewer.addEventListener('pointerdown', event => {
-        pressedBackdrop = event.button === 0 && event.target === viewer && outsideFrame(event);
+        if (event.pointerType === 'touch' && !event.isPrimary) swipe = null;
+        pressedBackdrop = event.isPrimary && event.button === 0 && event.target === viewer && outsideFrame(event);
     });
-    viewer.addEventListener('pointercancel', () => { pressedBackdrop = false; });
+    viewer.addEventListener('pointercancel', () => { pressedBackdrop = false; swipe = null; });
     viewer.addEventListener('click', event => {
         const startedOutside = pressedBackdrop;
         pressedBackdrop = false;
@@ -85,12 +88,28 @@ export function createProjectGalleryViewer(viewer) {
     }
     previous.addEventListener('click', () => show(index - 1));
     next.addEventListener('click', () => show(index + 1));
+    imageArea.addEventListener('pointerdown', event => {
+        if (event.pointerType !== 'touch' || !viewer.open || items.length < 2) return;
+        swipe = event.isPrimary ? { id: event.pointerId, x: event.clientX, y: event.clientY } : null;
+        if (swipe) imageArea.setPointerCapture(event.pointerId);
+    });
+    imageArea.addEventListener('pointerup', event => {
+        if (!swipe || event.pointerId !== swipe.id) return;
+        const dx = event.clientX - swipe.x, dy = event.clientY - swipe.y;
+        swipe = null;
+        const threshold = Math.max(40, Math.min(imageArea.clientWidth * .12, 80));
+        if (Math.abs(dx) >= threshold && Math.abs(dx) > Math.abs(dy) * 1.25) show(index + (dx < 0 ? 1 : -1));
+    });
+    imageArea.addEventListener('lostpointercapture', event => {
+        if (event.pointerId === swipe?.id) swipe = null;
+    });
     viewer.addEventListener('keydown', event => {
         if (items.length < 2 || !['ArrowLeft', 'ArrowRight'].includes(event.key)) return;
         event.preventDefault();
         show(index + (event.key === 'ArrowRight' ? 1 : -1));
     });
     viewer.addEventListener('close', () => {
+        swipe = null;
         pressedBackdrop = false;
         request++;
         clearAnimation();
