@@ -61,13 +61,16 @@ button, input, textarea { font: inherit; color: inherit; }
   -webkit-text-fill-color: transparent;
   color: transparent;
   display: inline-block;
-  /* Reserve paint space for glyph overhang, including negative letter spacing. */
+  /* Keep glyph edges and descenders inside the animated gradient. */
   line-height: 1.2;
   padding: .12em .16em;
   min-width: 0;
   max-width: 100%;
   overflow-wrap: anywhere;
 }
+
+/* Keep large gradient headings open and readable across every page. */
+.liquid-gradient:is(h1, h2, h3, h4, h5, h6) { letter-spacing: .015em; }
 
 /* The logo uses the same animated gradient as the owner's name. */
 .brand-logo {
@@ -656,7 +659,7 @@ body > header.site-header { position: sticky; top: 0; z-index: 50; border-bottom
 }
 .hero-inner { display: grid; justify-items: center; gap: clamp(.7rem, 1.6vh, 1.1rem); max-width: 64rem; }
 .hero-inner .avatar-wrap { width: clamp(5rem, 13vh, 7rem); height: clamp(5rem, 13vh, 7rem); margin: 0 0 .2rem; }
-.hero-name { font-size: clamp(2.6rem, 7.2vw, 6rem); line-height: 1.2; letter-spacing: -.045em; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
+.hero-name { font-size: clamp(2.4rem, 6.6vw, 5.5rem); line-height: 1.2; margin: 0; text-wrap: balance; overflow-wrap: anywhere; }
 .hero-role { margin: 0; font-size: clamp(1rem, 1.8vw, 1.2rem); line-height: 1.5; }
 .hero-sub { max-width: 55ch; margin: 0; font-size: clamp(1.05rem, 2vw, 1.35rem); line-height: 1.55; text-wrap: pretty; }
 .hero-cta { flex-direction: row; flex-wrap: wrap; gap: .7rem; margin-top: .55rem; }
