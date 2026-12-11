@@ -1,0 +1,53 @@
+{
+  "sequence": 6,
+  "status": "awaiting-original-artwork",
+  "categoryId": "magazines-catalogues",
+  "categoryName": "Magazines & Catalogues",
+  "source": {
+    "behanceId": "227700915",
+    "url": "https://www.behance.net/gallery/227700915/Beyoot-Furniture-Catalogue-Layout-(Official)-2019",
+    "titleFromUrl": "Beyoot Furniture Catalogue Layout (Official) 2019",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "official",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "غلاف الكتالوج والصفحات أو ملف PDF",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented."
+  ],
+  "project": {
+    "id": "beyoot-furniture-catalogue-2019",
+    "title": "Beyoot Furniture: Catalogue Layout",
+    "platform": "Catalogues",
+    "format": "Furniture Catalogue",
+    "description": "Furniture catalogue layout for Beyoot Furniture.",
+    "client": "Beyoot Furniture",
+    "year": "2019",
+    "industry": "",
+    "context": "Official project, as labelled in the original portfolio title.",
+    "objective": "",
+    "audience": "",
+    "role": "Catalogue layout design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Catalogue layout and pages",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

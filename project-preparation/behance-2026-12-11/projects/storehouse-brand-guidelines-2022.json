@@ -1,0 +1,53 @@
+{
+  "sequence": 11,
+  "status": "awaiting-original-artwork",
+  "categoryId": "logos-branding",
+  "categoryName": "Logos & Branding",
+  "source": {
+    "behanceId": "227702327",
+    "url": "https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-(Official)-2022",
+    "titleFromUrl": "StoreHouse Brand Guidelines (Official) 2022",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "official",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "دليل الهوية بالكامل",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented."
+  ],
+  "project": {
+    "id": "storehouse-brand-guidelines-2022",
+    "title": "StoreHouse: Brand Guidelines",
+    "platform": "Brand Guidelines",
+    "format": "Brand Guidelines",
+    "description": "Brand guidelines for StoreHouse.",
+    "client": "StoreHouse",
+    "year": "2022",
+    "industry": "",
+    "context": "Official project, as labelled in the original portfolio title.",
+    "objective": "",
+    "audience": "",
+    "role": "Brand guidelines design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Brand guideline presentation",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

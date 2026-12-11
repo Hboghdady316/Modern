@@ -1,0 +1,54 @@
+{
+  "sequence": 15,
+  "status": "awaiting-original-artwork",
+  "categoryId": "logos-branding",
+  "categoryName": "Logos & Branding",
+  "source": {
+    "behanceId": "227704775",
+    "url": "https://www.behance.net/gallery/227704775/ONE-MORE-Brand-Guidelines-Official",
+    "titleFromUrl": "ONE MORE Brand Guidelines Official",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "official",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "دليل الهوية بالكامل",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented.",
+    "Project year was not supplied; leave blank until confirmed."
+  ],
+  "project": {
+    "id": "one-more-brand-guidelines",
+    "title": "ONE MORE: Brand Guidelines",
+    "platform": "Brand Guidelines",
+    "format": "Brand Guidelines",
+    "description": "Brand guidelines for ONE MORE.",
+    "client": "ONE MORE",
+    "year": "",
+    "industry": "",
+    "context": "Official project, as labelled in the original portfolio title.",
+    "objective": "",
+    "audience": "",
+    "role": "Brand guidelines design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Brand guideline presentation",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

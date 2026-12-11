@@ -1,0 +1,54 @@
+{
+  "sequence": 3,
+  "status": "awaiting-original-artwork",
+  "categoryId": "logos-branding",
+  "categoryName": "Logos & Branding",
+  "source": {
+    "behanceId": "227700471",
+    "url": "https://www.behance.net/gallery/227700471/TURZILLA-Logo-(Unofficial)-2019",
+    "titleFromUrl": "TURZILLA Logo (Unofficial) 2019",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "unofficial",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "عرض الشعار غير الرسمي",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented.",
+    "Keep this labelled as an unofficial concept in the published title and context."
+  ],
+  "project": {
+    "id": "turzilla-logo-concept-2019",
+    "title": "TURZILLA: Logo Concept",
+    "platform": "Logos",
+    "format": "Logo Concept",
+    "description": "An unofficial logo concept for TURZILLA.",
+    "client": "TURZILLA",
+    "year": "2019",
+    "industry": "",
+    "context": "Unofficial logo concept.",
+    "objective": "",
+    "audience": "",
+    "role": "Logo concept design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Concept logo artwork and presentation",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

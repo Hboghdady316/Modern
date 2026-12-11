@@ -1,0 +1,53 @@
+{
+  "sequence": 16,
+  "status": "awaiting-original-artwork",
+  "categoryId": "social-media",
+  "categoryName": "Social Media",
+  "source": {
+    "behanceId": "227704997",
+    "url": "https://www.behance.net/gallery/227704997/RankPlore-AUG-24-Social-Media-Calendar",
+    "titleFromUrl": "RankPlore AUG 24 Social Media Calendar",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "unspecified",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "كل تصميمات كاليندر أغسطس 2024",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented."
+  ],
+  "project": {
+    "id": "rankplore-social-media-august-2024",
+    "title": "RankPlore: August 2024 Social Media Calendar",
+    "platform": "Campaigns",
+    "format": "Social Media Calendar",
+    "description": "A social media calendar for RankPlore for August 2024.",
+    "client": "RankPlore",
+    "year": "2024",
+    "industry": "",
+    "context": "",
+    "objective": "",
+    "audience": "",
+    "role": "Social media design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Social media calendar artwork",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

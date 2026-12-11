@@ -1,0 +1,56 @@
+{
+  "sequence": 2,
+  "status": "awaiting-original-artwork",
+  "categoryId": "social-media",
+  "categoryName": "Social Media",
+  "source": {
+    "behanceId": "227700293",
+    "url": "https://www.behance.net/gallery/227700293/Expert-Identity-SM-(Official)-2019",
+    "titleFromUrl": "Expert Identity SM (Official) 2019",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "official",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "عرض الهوية وتصميمات السوشيال ميديا",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented.",
+    "Main category follows SM in the title; Identity also suggests Logos & Branding. Confirm scope from artwork."
+  ],
+  "project": {
+    "id": "expert-identity-social-media-2019",
+    "title": "Expert: Identity & Social Media",
+    "platform": "Campaigns",
+    "format": "Identity & Social Media",
+    "description": "Identity and social media design for Expert.",
+    "client": "Expert",
+    "year": "2019",
+    "industry": "",
+    "context": "Official project, as labelled in the original portfolio title.",
+    "objective": "",
+    "audience": "",
+    "role": "Identity and social media design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Identity and social media artwork",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [
+      "logos-branding"
+    ],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

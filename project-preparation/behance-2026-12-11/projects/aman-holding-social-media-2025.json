@@ -1,0 +1,53 @@
+{
+  "sequence": 17,
+  "status": "awaiting-original-artwork",
+  "categoryId": "social-media",
+  "categoryName": "Social Media",
+  "source": {
+    "behanceId": "243304073",
+    "url": "https://www.behance.net/gallery/243304073/Aman-Holding-Social-Media-25-Calendar",
+    "titleFromUrl": "Aman Holding Social Media 25 Calendar",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "unspecified",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "كل تصميمات كاليندر 2025",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented."
+  ],
+  "project": {
+    "id": "aman-holding-social-media-2025",
+    "title": "Aman Holding: 2025 Social Media Calendar",
+    "platform": "Campaigns",
+    "format": "Social Media Calendar",
+    "description": "A 2025 social media calendar for Aman Holding.",
+    "client": "Aman Holding",
+    "year": "2025",
+    "industry": "",
+    "context": "",
+    "objective": "",
+    "audience": "",
+    "role": "Social media design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Social media calendar artwork",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

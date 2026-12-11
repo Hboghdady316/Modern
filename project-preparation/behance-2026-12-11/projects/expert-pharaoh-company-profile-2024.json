@@ -1,0 +1,53 @@
+{
+  "sequence": 14,
+  "status": "awaiting-original-artwork",
+  "categoryId": "magazines-catalogues",
+  "categoryName": "Magazines & Catalogues",
+  "source": {
+    "behanceId": "227702753",
+    "url": "https://www.behance.net/gallery/227702753/EXPERT-PHARAOH-Company-Profile-2024-(Official)",
+    "titleFromUrl": "EXPERT PHARAOH Company Profile 2024 (Official)",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "official",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "غلاف البروفايل والصفحات أو ملف PDF",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented."
+  ],
+  "project": {
+    "id": "expert-pharaoh-company-profile-2024",
+    "title": "Expert Pharaoh: Company Profile",
+    "platform": "Company Profiles",
+    "format": "Company Profile",
+    "description": "Company profile design for Expert Pharaoh.",
+    "client": "Expert Pharaoh",
+    "year": "2024",
+    "industry": "",
+    "context": "Official project, as labelled in the original portfolio title.",
+    "objective": "",
+    "audience": "",
+    "role": "Company profile design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Company profile layout and pages",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}

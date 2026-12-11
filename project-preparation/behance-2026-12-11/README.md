@@ -1,0 +1,58 @@
+# تجهيز مشاريع Behance للنشر
+
+تم تجهيز ١٧ مشروعًا بناءً على الروابط المرسلة يوم ١١ ديسمبر ٢٠٢٦، بنفس حقول مشروع baabyy.com الموجود على الموقع.
+
+## الحالة
+
+- جاهز من ناحية العنوان والوصف المختصر واسم العميل والسنة المتاحة والتصنيف وحقول الجاليري: **١٧ مشروعًا**.
+- منشور جديد من هذه الدفعة: **٠**؛ لا توجد صور أصلية متاحة من الروابط حتى الآن.
+- الصور والمحتوى البصري لم تتم مراجعتهما؛ كل الروابط الـ١٧ أعادت 403 Forbidden في الفحص المباشر. التصنيفات والنصوص مبدئية من العناوين. نتيجة كل رابط محفوظة في [source-checks.json](source-checks.json).
+- مشروع baabyy.com الحالي محفوظ كما هو.
+- التوزيع الأساسي: **١٠ Logos & Branding، و٤ Social Media، و٣ Magazines & Catalogues**.
+
+## قائمة الصور المطلوبة
+
+يمكن إرسال الصورة الطويلة الأصلية لكل مشروع أو الصور المنفصلة بترتيبها. سأفصل لوحات العرض في الصورة الطويلة مثل baabyy.com، وأختار الغلاف وأجهز الجاليري والتكبير والسوايب. لا يوجد عدد صور مفترض قبل مراجعة الأصل.
+
+| # | المشروع | السنة | التصنيف الأساسي / الفرعي | تصنيف إضافي | الصور المطلوبة |
+| --- | --- | --- | --- | --- | --- |
+| 1 | [VOO CARS: Logo Design](https://www.behance.net/gallery/226706473/VOO-CARS-Logo-%28Official%29-2019) | 2019 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
+| 2 | [Expert: Identity & Social Media](https://www.behance.net/gallery/227700293/Expert-Identity-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | Logos & Branding | عرض الهوية وتصميمات السوشيال ميديا |
+| 3 | [TURZILLA: Logo Concept](https://www.behance.net/gallery/227700471/TURZILLA-Logo-%28Unofficial%29-2019) | 2019 | Logos & Branding / Logos | - | عرض الشعار غير الرسمي |
+| 4 | [TurZilla: Company Profile](https://www.behance.net/gallery/227700609/TurZilla-Company-Profile-%28Official%29-2019) | 2019 | Magazines & Catalogues / Company Profiles | - | غلاف البروفايل والصفحات أو ملف PDF |
+| 5 | [Gorgov: Social Media Designs](https://www.behance.net/gallery/227700781/Gorgov-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | - | تصميمات السوشيال ميديا كاملة |
+| 6 | [Beyoot Furniture: Catalogue Layout](https://www.behance.net/gallery/227700915/Beyoot-Furniture-Catalogue-Layout-%28Official%29-2019) | 2019 | Magazines & Catalogues / Catalogues | - | غلاف الكتالوج والصفحات أو ملف PDF |
+| 7 | [Touch: Logo & Print Design](https://www.behance.net/gallery/227701041/Touch-Logo-Prints-%28Official%29-2020) | 2020 | Logos & Branding / Logos | Printings | الشعار وتطبيقات المطبوعات |
+| 8 | [Opals Store: Logo & Print Design](https://www.behance.net/gallery/227701199/Opals-Store-Logo-Prints-%28Official%29-2021) | 2021 | Logos & Branding / Logos | Printings | الشعار وتطبيقات المطبوعات |
+| 9 | [Creamy Dip Flavored: Logo Design](https://www.behance.net/gallery/227701445/Creamy-Dip-Flavored-Logo-%28Official%29-2021) | 2021 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
+| 10 | [YUKIDAMA: Logo & Brand Guidelines](https://www.behance.net/gallery/227701927/YUKIDAMA-Logo-Brand-Guidelines-%28Official%29-2021) | 2021 | Logos & Branding / Brand Guidelines | - | عرض الشعار ودليل الهوية بالكامل |
+| 11 | [StoreHouse: Brand Guidelines](https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-%28Official%29-2022) | 2022 | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
+| 12 | [Expert Pharaoh: Brand Guidelines](https://www.behance.net/gallery/227702475/Expert-Pharaoh-Brand-Guidelines-2023-%28Official%29) | 2023 | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
+| 13 | [Beit Tolba: Logo Design](https://www.behance.net/gallery/227702617/Beit-Tolba-Logo-2023-%28Official%29) | 2023 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
+| 14 | [Expert Pharaoh: Company Profile](https://www.behance.net/gallery/227702753/EXPERT-PHARAOH-Company-Profile-2024-%28Official%29) | 2024 | Magazines & Catalogues / Company Profiles | - | غلاف البروفايل والصفحات أو ملف PDF |
+| 15 | [ONE MORE: Brand Guidelines](https://www.behance.net/gallery/227704775/ONE-MORE-Brand-Guidelines-Official) | غير محددة | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
+| 16 | [RankPlore: August 2024 Social Media Calendar](https://www.behance.net/gallery/227704997/RankPlore-AUG-24-Social-Media-Calendar) | 2024 | Social Media / Campaigns | - | كل تصميمات كاليندر أغسطس 2024 |
+| 17 | [Aman Holding: 2025 Social Media Calendar](https://www.behance.net/gallery/243304073/Aman-Holding-Social-Media-25-Calendar) | 2025 | Social Media / Campaigns | - | كل تصميمات كاليندر 2025 |
+
+## ملاحظات
+
+- **TURZILLA: Logo Concept** مشروع غير رسمي؛ يظل واضحًا كـ concept، منفصلًا عن مشروع TurZilla Company Profile الرسمي.
+- **ONE MORE**: السنة غير موجودة في الرابط، فمتروكة فارغة.
+- **Expert: Identity & Social Media**: تصنيفه مبدئيًا Social Media مع Logos & Branding إضافي، إلى أن نراجع الصور.
+- كل مشروع له ملف مستقل في [projects](projects/)، يحتوي البيانات الجاهزة وأسباب الانتظار ورابطه الأصلي. [batch.json](batch.json) يجمع الدفعة بالكامل.
+- لا توجد ادعاءات عن نتائج أو ألوان أو أدوات أو تفاصيل بصرية لم نراجعها.
+
+## استكمال مشروع عند وصول الصور
+
+1. افتح ملف المشروع المطابق؛ لا تبدأ تصنيفًا جديدًا من الصفر.
+2. راجع الأصل وافصل اللوحات المتعددة بدون تعديل التصميم أو الألوان، ثم جهز صور الويب داخل portfolio/site/assets/projects/<project-id>/.
+3. املأ image وgalleryImages وalt وcaption. راجع النصوص مقابل الصور، وأكمل تفاصيل مؤكدة فقط.
+4. ادمج project في أحدث نسخة من المحتوى تحت categoryId؛ حافظ على baabyy.com وأي تعديلات أحدث. استخدم extraCategories للأعمال المشتركة بدون إنشاء مشروع مكرر.
+5. ارفع placeholder=false وvisible=true بعد اكتمال الصور. في النشر الثابت، استخدم publicContent من portfolio/admin/store.mjs لتجهيز النسخة العامة وتوزيع التصنيفات الإضافية.
+6. اختبر الصور والجاليري والموبايل، ثم انشر وتحقق من hboghdady.com.
+
+هذه الملفات خارج portfolio/site، لذلك لا تظهر كروت فارغة أو صور بديلة على الموقع اللايف. ملف الاستيراد المحلي المدمج موجود في .portfolio-data/behance-import.json ولا يُرفع إلى GitHub Pages.
+
+## التحقق
+
+كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي ١٧ مسودة مخفية؛ النسخة العامة منه لا تعرض أي مشروع جديد ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.

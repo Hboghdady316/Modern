@@ -1,0 +1,53 @@
+{
+  "sequence": 10,
+  "status": "awaiting-original-artwork",
+  "categoryId": "logos-branding",
+  "categoryName": "Logos & Branding",
+  "source": {
+    "behanceId": "227701927",
+    "url": "https://www.behance.net/gallery/227701927/YUKIDAMA-Logo-Brand-Guidelines-(Official)-2021",
+    "titleFromUrl": "YUKIDAMA Logo Brand Guidelines (Official) 2021",
+    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "officialStatus": "official",
+    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+  },
+  "missing": [
+    "Original project artwork",
+    "Cover selection",
+    "Visual review and gallery ordering"
+  ],
+  "requestedMedia": "عرض الشعار ودليل الهوية بالكامل",
+  "reviewNotes": [
+    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
+    "No style, colours, tools, client brief, performance results or image count have been invented."
+  ],
+  "project": {
+    "id": "yukidama-brand-guidelines-2021",
+    "title": "YUKIDAMA: Logo & Brand Guidelines",
+    "platform": "Brand Guidelines",
+    "format": "Logo & Brand Guidelines",
+    "description": "Logo and brand guidelines for YUKIDAMA.",
+    "client": "YUKIDAMA",
+    "year": "2021",
+    "industry": "",
+    "context": "Official project, as labelled in the original portfolio title.",
+    "objective": "",
+    "audience": "",
+    "role": "Logo and brand guidelines design",
+    "approach": "",
+    "outcomes": "",
+    "deliverables": "Logo and brand guideline presentation",
+    "credits": "Design: Haitham Boghdady",
+    "image": "",
+    "alt": "",
+    "caption": "",
+    "galleryImages": [],
+    "processImages": [],
+    "extraCategories": [],
+    "featuredOrder": 0,
+    "placeholder": true,
+    "visible": false,
+    "archived": false,
+    "videoUrl": ""
+  }
+}
