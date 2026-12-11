@@ -108,7 +108,7 @@ export function validateContent(input) {
             projectIds.add(project.id);
             for (const key of ['title', 'platform', 'format', 'description'])
                 string(project[key], `Project ${key}`, key === 'description' ? 6000 : 300, key === 'title');
-            for (const key of ['client','year','industry','context','objective','audience','role','approach','outcomes','deliverables','credits','alt','caption','aiProcess'])
+            for (const key of ['client','year','industry','context','objective','audience','role','approach','outcomes','deliverables','credits','alt','caption','aiProcess','videoTitle'])
                 if (project[key] !== undefined) string(project[key], key, 6000);
             if (project.archived !== undefined) bool(project.archived, 'Archived');
             if (project.featuredOrder !== undefined && (!Number.isInteger(project.featuredOrder) || project.featuredOrder < 0 || project.featuredOrder > 10000)) fail('Invalid featured position.');

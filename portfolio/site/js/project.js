@@ -94,14 +94,16 @@ if (!project) {
     }
 
     if (project.videoUrl) {
-        const panel = section('project-film', 'Watch the project');
+        const videoTitle = project.videoTitle?.trim() || 'Watch the project';
+        const panel = section('project-film', videoTitle);
         if (/\.(mp4|webm)(?:[?#].*)?$/i.test(project.videoUrl)) {
             const video = element('video');
             video.controls = true;
+            video.playsInline = true;
             video.preload = 'none';
             video.src = asset(project.videoUrl);
             if (project.image) video.poster = asset(project.image);
-            video.setAttribute('aria-label', project.title);
+            video.setAttribute('aria-label', `${project.title}: ${videoTitle}`);
             if (project.captions) {
                 const track = element('track');
                 Object.assign(track, { kind: 'captions', src: asset(project.captions), srclang: 'en', label: 'English' });
@@ -109,7 +111,7 @@ if (!project) {
             }
             panel.append(video);
         } else panel.append(action(asset(project.videoUrl), 'Open video', true));
-        actions.append(action('#project-film', 'Watch the project', true));
+        actions.append(action('#project-film', videoTitle, true));
     }
     for (const [id, heading, images] of [['project-gallery', 'Final artwork', project.galleryImages], ['project-process', 'Behind the work', project.processImages]]) {
         if (!images?.length) continue;

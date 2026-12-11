@@ -123,6 +123,43 @@
           "placeholder": false,
           "visible": true,
           "videoUrl": ""
+        },
+        {
+          "id": "voo-cars-logo-2019",
+          "title": "VOO CARS: Logo Design",
+          "platform": "Logos",
+          "format": "Logo Design",
+          "description": "An automotive identity combining turbocharger and piston details with an angular wordmark in red, black and silver. Includes logo variations, icon treatments, a wall mockup and a short brand video intro.",
+          "client": "VOO CARS",
+          "year": "2019",
+          "industry": "Automotive",
+          "context": "Official VOO CARS project, 2019.",
+          "objective": "",
+          "audience": "",
+          "role": "Logo design and brand video intro",
+          "approach": "Automotive components form part of the VOO CARS lettering. Red, black and silver connect the primary mark, background variations and compact turbocharger icons.",
+          "outcomes": "",
+          "deliverables": "Primary logo, logo variations on red and white, two icon treatments, wall mockup and a brand video intro.",
+          "credits": "Design: Haitham Boghdady",
+          "image": "../assets/projects/voo-cars-logo-2019/01-logo-primary.webp",
+          "alt": "VOO CARS logo with red lettering, piston silhouettes and a silver turbocharger on black.",
+          "caption": "Primary VOO CARS logo",
+          "galleryImages": [
+            "../assets/projects/voo-cars-logo-2019/01-logo-primary.webp",
+            "../assets/projects/voo-cars-logo-2019/02-icon-on-black.webp",
+            "../assets/projects/voo-cars-logo-2019/03-logo-on-red.webp",
+            "../assets/projects/voo-cars-logo-2019/04-icon-on-red.webp",
+            "../assets/projects/voo-cars-logo-2019/05-logo-on-white.webp",
+            "../assets/projects/voo-cars-logo-2019/06-wall-mockup.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [],
+          "featuredOrder": 2,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": "../assets/projects/voo-cars-logo-2019/voo-cars-brand-intro.mp4",
+          "videoTitle": "Brand video intro"
         }
       ],
       "visible": true

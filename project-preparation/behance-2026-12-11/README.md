@@ -5,8 +5,8 @@
 ## الحالة
 
 - جاهز من ناحية العنوان والوصف المختصر واسم العميل والسنة المتاحة والتصنيف وحقول الجاليري: **١٧ مشروعًا**.
-- منشور جديد من هذه الدفعة: **٠**؛ لا توجد صور أصلية متاحة من الروابط حتى الآن.
-- الصور والمحتوى البصري لم تتم مراجعتهما؛ كل الروابط الـ١٧ أعادت 403 Forbidden في الفحص المباشر. التصنيفات والنصوص مبدئية من العناوين. نتيجة كل رابط محفوظة في [source-checks.json](source-checks.json).
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **١٦ مشروعًا** بانتظار الصور الأصلية.
+- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ بقية المشاريع ما زالت من العناوين فقط.
 - مشروع baabyy.com الحالي محفوظ كما هو.
 - التوزيع الأساسي: **١٠ Logos & Branding، و٤ Social Media، و٣ Magazines & Catalogues**.
 
@@ -16,7 +16,7 @@
 
 | # | المشروع | السنة | التصنيف الأساسي / الفرعي | تصنيف إضافي | الصور المطلوبة |
 | --- | --- | --- | --- | --- | --- |
-| 1 | [VOO CARS: Logo Design](https://www.behance.net/gallery/226706473/VOO-CARS-Logo-%28Official%29-2019) | 2019 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
+| 1 | [VOO CARS: Logo Design](https://www.behance.net/gallery/226706473/VOO-CARS-Logo-%28Official%29-2019) | 2019 | Logos & Branding / Logos | - | مكتمل: ٦ صور وفيديو مقدمة البراند |
 | 2 | [Expert: Identity & Social Media](https://www.behance.net/gallery/227700293/Expert-Identity-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | Logos & Branding | عرض الهوية وتصميمات السوشيال ميديا |
 | 3 | [TURZILLA: Logo Concept](https://www.behance.net/gallery/227700471/TURZILLA-Logo-%28Unofficial%29-2019) | 2019 | Logos & Branding / Logos | - | عرض الشعار غير الرسمي |
 | 4 | [TurZilla: Company Profile](https://www.behance.net/gallery/227700609/TurZilla-Company-Profile-%28Official%29-2019) | 2019 | Magazines & Catalogues / Company Profiles | - | غلاف البروفايل والصفحات أو ملف PDF |
@@ -55,4 +55,4 @@
 
 ## التحقق
 
-كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي ١٧ مسودة مخفية؛ النسخة العامة منه لا تعرض أي مشروع جديد ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
+كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي VOO CARS مكتملًا و١٦ مسودة مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.

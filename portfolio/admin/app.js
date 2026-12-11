@@ -165,6 +165,7 @@ function projects() {
                 <div class="form-grid">
                     ${field('Project type', `${base}.platform`, project.platform)}${field('Format', `${base}.format`, project.format)}
                     ${field('Video link', `${base}.videoUrl`, project.videoUrl)}
+                    ${field('Video heading', `${base}.videoTitle`, project.videoTitle || '')}
                     ${upload('Choose a video', `${base}.videoUrl`, 'video/mp4,video/webm')}
                     ${field('Featured position (0 = not featured)', `${base}.featuredOrder`, project.featuredOrder || 0, 'number')}
                     <fieldset><legend>Also show in</legend>${content.categories.filter(item => item.id !== group.id).map(item => `<label class="check"><input type="checkbox" data-extra-category="${esc(item.id)}"${project.extraCategories?.includes(item.id) ? ' checked' : ''}>${esc(item.name)}</label>`).join('')}</fieldset>

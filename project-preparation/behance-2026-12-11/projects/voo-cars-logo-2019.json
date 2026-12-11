@@ -1,53 +1,73 @@
 {
   "sequence": 1,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "logos-branding",
   "categoryName": "Logos & Branding",
   "source": {
     "behanceId": "226706473",
     "url": "https://www.behance.net/gallery/226706473/VOO-CARS-Logo-(Official)-2019",
     "titleFromUrl": "VOO CARS Logo (Official) 2019",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "Project presentation and wall mockup supplied by the owner and visually reviewed. Original clip supplied by the owner as a brand video intro; metadata and representative frames reviewed locally.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed from the original logo presentation, mockup and owner description."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "الشعار وعرضه الأصلي",
+  "missing": [],
+  "requestedMedia": "مكتمل: ٦ صور مستقلة وفيديو مقدمة البراند",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Owner confirmed that Render.mp4 is a video intro for the brand.",
+    "Five separate artwork panels extracted from the presentation plus the complete supplied wall mockup.",
+    "The six lossless WebP images match the decoded source pixels exactly; no artwork was generated or redrawn.",
+    "2019 is confirmed by the presentation footer as well as the supplied project title.",
+    "Video duration is about 9.67 seconds at 1920x1080, with the original AAC audio copied into the web encode. Audio content has not been listened to.",
+    "Keep the video in this logo project as supporting brand material, not as a duplicate standalone project."
   ],
   "project": {
     "id": "voo-cars-logo-2019",
     "title": "VOO CARS: Logo Design",
     "platform": "Logos",
     "format": "Logo Design",
-    "description": "Logo design for VOO CARS.",
+    "description": "An automotive identity combining turbocharger and piston details with an angular wordmark in red, black and silver. Includes logo variations, icon treatments, a wall mockup and a short brand video intro.",
     "client": "VOO CARS",
     "year": "2019",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "industry": "Automotive",
+    "context": "Official VOO CARS project, 2019.",
     "objective": "",
     "audience": "",
-    "role": "Logo design",
-    "approach": "",
+    "role": "Logo design and brand video intro",
+    "approach": "Automotive components form part of the VOO CARS lettering. Red, black and silver connect the primary mark, background variations and compact turbocharger icons.",
     "outcomes": "",
-    "deliverables": "Logo artwork and presentation",
+    "deliverables": "Primary logo, logo variations on red and white, two icon treatments, wall mockup and a brand video intro.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/voo-cars-logo-2019/01-logo-primary.webp",
+    "alt": "VOO CARS logo with red lettering, piston silhouettes and a silver turbocharger on black.",
+    "caption": "Primary VOO CARS logo",
+    "galleryImages": [
+      "../assets/projects/voo-cars-logo-2019/01-logo-primary.webp",
+      "../assets/projects/voo-cars-logo-2019/02-icon-on-black.webp",
+      "../assets/projects/voo-cars-logo-2019/03-logo-on-red.webp",
+      "../assets/projects/voo-cars-logo-2019/04-icon-on-red.webp",
+      "../assets/projects/voo-cars-logo-2019/05-logo-on-white.webp",
+      "../assets/projects/voo-cars-logo-2019/06-wall-mockup.webp"
+    ],
     "processImages": [],
     "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "featuredOrder": 2,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
-    "videoUrl": ""
-  }
+    "videoUrl": "../assets/projects/voo-cars-logo-2019/voo-cars-brand-intro.mp4",
+    "videoTitle": "Brand video intro"
+  },
+  "media": {
+    "assetDirectory": "portfolio/site/assets/projects/voo-cars-logo-2019/",
+    "galleryCount": 6,
+    "videoDurationSeconds": 9.67,
+    "videoResolution": [
+      1920,
+      1080
+    ],
+    "imagesLossless": true,
+    "videoBytes": 2794992
+  },
+  "publicUrl": "https://hboghdady.com/project.html?id=voo-cars-logo-2019"
 }
