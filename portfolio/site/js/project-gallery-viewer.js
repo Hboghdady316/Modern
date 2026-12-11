@@ -11,6 +11,22 @@ export function createProjectGalleryViewer(viewer) {
     let animation;
     let outgoing;
     let outgoingAnimation;
+    let pressedBackdrop = false;
+
+    function outsideFrame(event) {
+        const bounds = viewer.getBoundingClientRect();
+        return event.clientX < bounds.left || event.clientX > bounds.right
+            || event.clientY < bounds.top || event.clientY > bounds.bottom;
+    }
+    viewer.addEventListener('pointerdown', event => {
+        pressedBackdrop = event.button === 0 && event.target === viewer && outsideFrame(event);
+    });
+    viewer.addEventListener('pointercancel', () => { pressedBackdrop = false; });
+    viewer.addEventListener('click', event => {
+        const startedOutside = pressedBackdrop;
+        pressedBackdrop = false;
+        if (startedOutside && event.button === 0 && event.target === viewer && outsideFrame(event)) viewer.close();
+    });
 
     function clearAnimation() {
         animation?.cancel();
@@ -75,6 +91,7 @@ export function createProjectGalleryViewer(viewer) {
         show(index + (event.key === 'ArrowRight' ? 1 : -1));
     });
     viewer.addEventListener('close', () => {
+        pressedBackdrop = false;
         request++;
         clearAnimation();
         image.removeAttribute('src');
