@@ -68,52 +68,7 @@
       ],
       "image": "assets/social-media-preview.svg",
       "url": "portfolio/social-media.html",
-      "projects": [
-        {
-          "id": "social-media-preview-1",
-          "title": "Facebook post designs",
-          "platform": "Facebook",
-          "format": "Feed posts",
-          "description": "A space for branded posts, promotional announcements, and campaign visuals created for Facebook.",
-          "image": "../assets/social-media-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "social-media-preview-2",
-          "title": "Instagram feed designs",
-          "platform": "Instagram",
-          "format": "Feed & carousels",
-          "description": "A space for Instagram posts and carousel collections, with room to explain the idea behind each design.",
-          "image": "../assets/social-media-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "social-media-preview-3",
-          "title": "Stories & campaign creatives",
-          "platform": "Campaigns",
-          "format": "Stories & campaigns",
-          "description": "A space for vertical stories and coordinated social campaigns, grouped together as complete visual stories.",
-          "image": "../assets/social-media-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "d33d0ce5-9ab0-426b-ab87-55651e356ca0",
-          "title": "Untitled project",
-          "platform": "Facebook",
-          "format": "",
-          "description": "",
-          "image": "../assets/social-media-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        }
-      ],
+      "projects": [],
       "visible": true
     },
     {
@@ -168,39 +123,6 @@
           "placeholder": false,
           "visible": true,
           "videoUrl": ""
-        },
-        {
-          "id": "logos-branding-preview-1",
-          "title": "Logo design collection",
-          "platform": "Logos",
-          "format": "Logo concepts",
-          "description": "Placeholder for logo design collection. Original artwork and project details will be added here.",
-          "image": "../assets/logos-branding-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "logos-branding-preview-2",
-          "title": "Visual identity systems",
-          "platform": "Visual Identity",
-          "format": "Brand applications",
-          "description": "Placeholder for visual identity systems. Original artwork and project details will be added here.",
-          "image": "../assets/logos-branding-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "logos-branding-preview-3",
-          "title": "Brand guideline presentations",
-          "platform": "Brand Guidelines",
-          "format": "Identity guidelines",
-          "description": "Placeholder for brand guideline presentations. Original artwork and project details will be added here.",
-          "image": "../assets/logos-branding-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
         }
       ],
       "visible": true
@@ -224,41 +146,7 @@
       ],
       "image": "assets/outdoors-preview.svg",
       "url": "portfolio/outdoors.html",
-      "projects": [
-        {
-          "id": "outdoors-preview-1",
-          "title": "Billboard designs",
-          "platform": "Billboards",
-          "format": "Large-format artwork",
-          "description": "Placeholder for billboard designs. Original artwork and project details will be added here.",
-          "image": "../assets/outdoors-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "outdoors-preview-2",
-          "title": "Signage & environmental graphics",
-          "platform": "Signage",
-          "format": "Environmental design",
-          "description": "Placeholder for signage & environmental graphics. Original artwork and project details will be added here.",
-          "image": "../assets/outdoors-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "outdoors-preview-3",
-          "title": "Outdoor campaign visuals",
-          "platform": "Outdoor Campaigns",
-          "format": "Campaign concepts",
-          "description": "Placeholder for outdoor campaign visuals. Original artwork and project details will be added here.",
-          "image": "../assets/outdoors-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        }
-      ],
+      "projects": [],
       "visible": true
     },
     {
@@ -280,41 +168,7 @@
       ],
       "image": "assets/printings-preview.svg",
       "url": "portfolio/printings.html",
-      "projects": [
-        {
-          "id": "printings-preview-1",
-          "title": "Brochures & flyer designs",
-          "platform": "Brochures & Flyers",
-          "format": "Promotional print",
-          "description": "Placeholder for brochures & flyer designs. Original artwork and project details will be added here.",
-          "image": "../assets/printings-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "printings-preview-2",
-          "title": "Business stationery",
-          "platform": "Stationery",
-          "format": "Printed brand materials",
-          "description": "Placeholder for business stationery. Original artwork and project details will be added here.",
-          "image": "../assets/printings-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "printings-preview-3",
-          "title": "Packaging designs",
-          "platform": "Packaging",
-          "format": "Packaging concepts",
-          "description": "Placeholder for packaging designs. Original artwork and project details will be added here.",
-          "image": "../assets/printings-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        }
-      ],
+      "projects": [],
       "visible": true
     },
     {
@@ -336,41 +190,7 @@
       ],
       "image": "assets/magazines-catalogues-preview.svg",
       "url": "portfolio/magazines-catalogues.html",
-      "projects": [
-        {
-          "id": "magazines-catalogues-preview-1",
-          "title": "Magazine design collection",
-          "platform": "Magazines",
-          "format": "Covers & spreads",
-          "description": "Placeholder for magazine design collection. Original artwork and project details will be added here.",
-          "image": "../assets/magazines-catalogues-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "magazines-catalogues-preview-2",
-          "title": "Product catalogue layouts",
-          "platform": "Catalogues",
-          "format": "Product presentations",
-          "description": "Placeholder for product catalogue layouts. Original artwork and project details will be added here.",
-          "image": "../assets/magazines-catalogues-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "magazines-catalogues-preview-3",
-          "title": "Editorial layout studies",
-          "platform": "Editorial Layouts",
-          "format": "Multi-page design",
-          "description": "Placeholder for editorial layout studies. Original artwork and project details will be added here.",
-          "image": "../assets/magazines-catalogues-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        }
-      ],
+      "projects": [],
       "visible": true
     },
     {
@@ -392,41 +212,7 @@
       ],
       "image": "assets/videos-preview.svg",
       "url": "portfolio/videos.html",
-      "projects": [
-        {
-          "id": "videos-preview-1",
-          "title": "Motion graphics collection",
-          "platform": "Motion Graphics",
-          "format": "Animation previews",
-          "description": "Placeholder for motion graphics collection. Original artwork and project details will be added here.",
-          "image": "../assets/videos-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "videos-preview-2",
-          "title": "Promotional video projects",
-          "platform": "Promotional Videos",
-          "format": "Campaign videos",
-          "description": "Placeholder for promotional video projects. Original artwork and project details will be added here.",
-          "image": "../assets/videos-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        },
-        {
-          "id": "videos-preview-3",
-          "title": "Social video creatives",
-          "platform": "Social Videos",
-          "format": "Short-form content",
-          "description": "Placeholder for social video creatives. Original artwork and project details will be added here.",
-          "image": "../assets/videos-preview.svg",
-          "placeholder": true,
-          "visible": true,
-          "videoUrl": ""
-        }
-      ],
+      "projects": [],
       "visible": true
     }
   ],

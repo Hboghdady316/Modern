@@ -7,6 +7,17 @@ import { createAdminServer } from './server.mjs';
 import { validateContent } from './validation.mjs';
 const original = JSON.parse(await readFile(new URL('../site/data/content.json', import.meta.url), 'utf8'));
 
+function privateProjectFixture() {
+    const content = structuredClone(original);
+    for (const category of content.categories) category.projects = [];
+    content.categories[0].projects.push({
+        id: 'private-test-project', title: 'Private test project', platform: 'Facebook',
+        format: 'Post', description: 'An isolated fixture for draft and publishing checks.',
+        image: '../assets/placeholder.svg', videoUrl: '', placeholder: true, visible: true,
+    });
+    return content;
+}
+
 test('content validation rejects unsafe URLs and duplicate project IDs', () => {
     validateContent(structuredClone(original));
     const serviceCards = structuredClone(original);
@@ -15,10 +26,10 @@ test('content validation rejects unsafe URLs and duplicate project IDs', () => {
     serviceCards.profile.services[1].title = '';
     assert.throws(() => validateContent(serviceCards), /Service 2 title/);
 
-    const bad = structuredClone(original);
+    const bad = privateProjectFixture();
     bad.categories[0].projects[0].image = 'javascript:alert(1)';
     assert.throws(() => validateContent(bad), /HTTP/);
-    const duplicate = structuredClone(original);
+    const duplicate = privateProjectFixture();
     duplicate.categories[1].projects.push(duplicate.categories[0].projects[0]);
     assert.throws(() => validateContent(duplicate), /unique/);
 });
@@ -28,9 +39,7 @@ test('owner sign-in, drafts, publishing, private media, recovery and inbox deliv
     await mkdir(path.join(root, 'portfolio/site/data'), { recursive: true });
     await mkdir(path.join(root, 'portfolio/admin'), { recursive: true });
     const file = path.join(root, 'portfolio/site/data/content.json');
-    const seed = structuredClone(original);
-    // This flow starts with private examples, regardless of published portfolio work.
-    for (const category of seed.categories) for (const project of category.projects) project.placeholder = true;
+    const seed = privateProjectFixture();
     await writeFile(file, JSON.stringify(seed));
     await mkdir(path.join(root, 'portfolio/site/portfolio'));
     await writeFile(path.join(root, 'portfolio/site/portfolio/category.html'), '<head><title>Category</title></head>');
