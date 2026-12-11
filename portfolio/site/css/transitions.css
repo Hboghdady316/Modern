@@ -1,0 +1,16 @@
+/* This stylesheet is loaded only when the visitor allows motion. */
+#site-header { view-transition-name: site-header; }
+.page-motion-entry:not([data-native-transition]) main { animation: pageArrival .16s ease-out both; }
+::view-transition-group(root) { animation-duration: .16s; }
+::view-transition-old(root) { animation: pageDeparture .12s ease-out both; }
+::view-transition-new(root) { animation: pageArrival .16s ease-out both; }
+::view-transition-group(site-header), ::view-transition-new(site-header) { animation: none; z-index: 2; }
+::view-transition-old(site-header) { display: none; }
+::view-transition-group(project-cover), ::view-transition-group(project-heading) { animation-duration: .24s; animation-timing-function: cubic-bezier(.22, 1, .36, 1); z-index: 1; }
+::view-transition-image-pair(project-cover) { overflow: clip; border-radius: .8rem; }
+::view-transition-old(project-cover), ::view-transition-new(project-cover) { mix-blend-mode: normal; }
+/* The decoded source remains visible while the destination image paints. */
+::view-transition-old(project-cover) { animation: none; opacity: 1; }
+:root:not([data-shared-cover])::view-transition-old(project-cover) { animation: pageDeparture .12s ease-out both; }
+@keyframes pageArrival { from { opacity: 0; } to { opacity: 1; } }
+@keyframes pageDeparture { from { opacity: 1; } to { opacity: 0; } }

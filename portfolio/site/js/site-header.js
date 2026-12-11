@@ -1,3 +1,4 @@
+import { navigateToSection } from './transition-elements.js';
 import { headerMarkup, footerMarkup } from './public-markup.js';
 // The same navigation is mounted on every public page, independent of the content request.
 const header = document.getElementById('site-header');
@@ -78,13 +79,10 @@ if (header) {
         const anchor = event.target.closest('.site-menu a[href]:not([data-header-cv]), [data-home][href]');
         if (!anchor || anchor.target || anchor.hasAttribute('download')) return;
         const destination = new URL(anchor.href);
-        // Other destinations already get a full document navigation. For fragments
-        // in the current document, preserve the destination in history and reload it.
+        // Other destinations use document navigation. Animate local sections
+        // without reloading the page or resetting its interactive state.
         if (destination.origin !== location.origin || destination.pathname !== location.pathname || destination.search !== location.search) return;
-        event.preventDefault();
-        if (destination.hash !== location.hash) history.pushState(null, '', destination.href);
-        if (!destination.hash) history.scrollRestoration = 'manual';
-        location.reload();
+        if (navigateToSection(destination)) event.preventDefault();
     }
     header.addEventListener('click', followNavigation);
     drawer?.addEventListener('click', followNavigation);

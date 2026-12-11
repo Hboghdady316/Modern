@@ -1,3 +1,4 @@
+import { markProjectTransition } from './transition-elements.js';
 import { siteContent, previewLink } from './site-content.js';
 
 export const projects = new Map();
@@ -32,7 +33,9 @@ export function card(project) {
     const article = element('article');
     article.className = 'work-card';
     const a = link(`project.html?id=${encodeURIComponent(project.id)}`, '');
-    a.append(imageFor(project), element('h2', project.title), element('p', project.groups.map(c => c.name).join(' · ')));
+    const image = imageFor(project), title = element('h2', project.title);
+    markProjectTransition(article, project.id, image, title);
+    a.append(image, title, element('p', project.groups.map(c => c.name).join(' · ')));
     article.append(a);
     return article;
 }

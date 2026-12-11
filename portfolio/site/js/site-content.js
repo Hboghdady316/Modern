@@ -1,3 +1,4 @@
+import { takeNavigationContent, offerNavigationContent } from './navigation-content.js';
 import { homeSectionOrder, homeSectionVisible } from './home-layout.js';
 import "./site-header.js";
 export const isPreview = new URLSearchParams(location.search).get('preview') === '1';
@@ -46,7 +47,12 @@ async function loadSiteContent() {
     }
 }
 const initialContent = document.getElementById('initial-site-content');
-export const siteContent = initialContent ? JSON.parse(initialContent.textContent) : await loadSiteContent();
+const navigationContent = takeNavigationContent();
+export const siteContent = initialContent ? JSON.parse(initialContent.textContent) : navigationContent || await loadSiteContent();
+if (!isPreview) window.addEventListener('pageswap', event => {
+    const destination = event.activation?.entry?.url;
+    if (destination) offerNavigationContent(siteContent, destination);
+});
 export function whenReady(callback) {
     if (document.readyState === 'loading')
         document.addEventListener('DOMContentLoaded', callback, { once: true });

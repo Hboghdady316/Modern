@@ -1,3 +1,4 @@
+import { markProjectTransition } from './transition-elements.js';
 import { siteContent, previewLink } from "./site-content.js";
 import { portfolioCategories } from "./portfolio-data.js";
 
@@ -80,6 +81,7 @@ function renderProjects() {
     const thumbnail = row.querySelector(".project-thumb");
     thumbnail.setAttribute("aria-label", `Preview artwork: ${project.title}`);
     thumbnail.addEventListener("click", () => openArtwork(project));
+    markProjectTransition(row, project.id, image, row.querySelector("h3"));
     list.appendChild(row);
   });
   document.getElementById("project-count").textContent = `${projects.length} ${projects.length > 0 && projects.every((p) => p.placeholder) ? (projects.length === 1 ? "layout preview" : "layout previews") : (projects.length === 1 ? "project" : "projects")}`;

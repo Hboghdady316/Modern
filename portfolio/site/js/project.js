@@ -1,3 +1,4 @@
+import { markProjectTransition } from './transition-elements.js';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
@@ -152,6 +153,8 @@ if (!project) {
         grid.append(...related.map(card));
         panel.append(grid);
     }
+    markProjectTransition(hero, project.id, showcase.querySelector('img'), byId('project-title'));
+
     const back = action(category?.url || 'work.html', category ? `Back to ${category.name}` : 'Browse all work', !actions.childElementCount && !project.galleryImages?.length);
     if (!actions.childElementCount && project.galleryImages?.length) actions.append(action('#project-gallery', 'Explore the artwork', true));
     actions.append(back);
