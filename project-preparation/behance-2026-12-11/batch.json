@@ -8,9 +8,9 @@
   "galleryPreparation": "Follow baabyy.com: extract separate panels from composite presentations without changing original artwork, use web-optimized local assets, select a real cover, preserve panel order, and use the existing gallery viewer with mobile swipes.",
   "counts": {
     "total": 17,
-    "published": 2,
+    "published": 3,
     "publishable": 0,
-    "awaitingArtwork": 15
+    "awaitingArtwork": 14
   },
   "projects": [
     {
@@ -298,57 +298,94 @@
     },
     {
       "sequence": 3,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "logos-branding",
       "categoryName": "Logos & Branding",
       "source": {
         "behanceId": "227700471",
         "url": "https://www.behance.net/gallery/227700471/TURZILLA-Logo-(Unofficial)-2019",
         "titleFromUrl": "TURZILLA Logo (Unofficial) 2019",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "Three original project images supplied by the owner and visually reviewed on 12 December 2026.",
         "officialStatus": "unofficial",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed from the supplied logo and mockups. Unofficial status follows the owner-supplied portfolio title."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "عرض الشعار غير الرسمي",
+      "missing": [],
+      "requestedMedia": "مكتمل: اللوجو وموكاب لافتة وموكاب كاب",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented.",
-        "Keep this labelled as an unofficial concept in the published title and context."
+        "Three original images supplied by the owner and visually reviewed: primary logo, wall-sign mockup and cap mockup, in that order.",
+        "The first image, the primary logo, is the cover.",
+        "Lossless WebP exports preserve decoded RGB pixels and original dimensions. No artwork was generated, redrawn, cropped or recoloured.",
+        "Explicitly labelled as an unofficial logo concept in the public title, description and context. Kept separate from the official company profile.",
+        "2019 comes from the original supplied project title. No client brief, industry or performance results have been inferred."
       ],
       "project": {
         "id": "turzilla-logo-concept-2019",
-        "title": "TURZILLA: Logo Concept",
+        "title": "TURZILLA: Unofficial Logo Concept",
         "platform": "Logos",
         "format": "Logo Concept",
-        "description": "An unofficial logo concept for TURZILLA.",
+        "description": "An unofficial TURZILLA logo concept pairing orange and blue lettering with a blue dinosaur mascot holding an orange umbrella. Presented as a standalone logo, a wall sign and a cap mockup.",
         "client": "TURZILLA",
         "year": "2019",
         "industry": "",
-        "context": "Unofficial logo concept.",
+        "context": "Unofficial logo concept, 2019. Separate from the official TurZilla company profile.",
         "objective": "",
         "audience": "",
         "role": "Logo concept design",
-        "approach": "",
+        "approach": "A smiling dinosaur with an umbrella forms the centre of the wordmark. Rounded orange and blue lettering carries the playful character into the wall-sign and cap mockups.",
         "outcomes": "",
-        "deliverables": "Concept logo artwork and presentation",
+        "deliverables": "Primary logo concept, wall-sign mockup and cap mockup.",
         "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "image": "../assets/projects/turzilla-logo-concept-2019/01-logo-primary.webp",
+        "alt": "Unofficial TURZILLA logo in orange and blue with a blue dinosaur holding an orange umbrella on white.",
+        "caption": "TURZILLA: unofficial primary logo concept",
+        "galleryImages": [
+          "../assets/projects/turzilla-logo-concept-2019/01-logo-primary.webp",
+          "../assets/projects/turzilla-logo-concept-2019/02-wall-sign-mockup.webp",
+          "../assets/projects/turzilla-logo-concept-2019/03-cap-mockup.webp"
+        ],
         "processImages": [],
         "extraCategories": [],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 4,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
         "videoUrl": ""
-      }
+      },
+      "media": {
+        "assetDirectory": "portfolio/site/assets/projects/turzilla-logo-concept-2019/",
+        "galleryCount": 3,
+        "imagesLossless": true,
+        "images": [
+          {
+            "file": "01-logo-primary.webp",
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "sha256": "f91b2dff734c6c410da9408d14e470fa9f439988dfdd7c9071fd05bed5fc9b50",
+            "sourceSha256": "bd171b2154af3bc1379bc39a6e0929c5f655fa6f5b5158b04df4487089ad81ab"
+          },
+          {
+            "file": "02-wall-sign-mockup.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "4ef282a3e750fca307aef5e9501d291a0d43b1f494e4a3384b57fafc28e5343a",
+            "sourceSha256": "774161bd82ae405159b146dbc0aa2aaea5e3715bec1ab250a1374771063af409"
+          },
+          {
+            "file": "03-cap-mockup.webp",
+            "dimensions": [
+              1920,
+              1280
+            ],
+            "sha256": "5102635178207888894732df52ac9131304c31104c1405dfe786278880899ef1",
+            "sourceSha256": "3b9caace434323f4cfa99d1593964c835ab45ed4b646ba1f273db0b4af670646"
+          }
+        ]
+      },
+      "publicUrl": "https://hboghdady.com/project.html?id=turzilla-logo-concept-2019"
     },
     {
       "sequence": 4,

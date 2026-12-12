@@ -218,6 +218,39 @@
           "archived": false,
           "videoUrl": "../assets/projects/voo-cars-logo-2019/voo-cars-brand-intro.mp4",
           "videoTitle": "Brand video intro"
+        },
+        {
+          "id": "turzilla-logo-concept-2019",
+          "title": "TURZILLA: Unofficial Logo Concept",
+          "platform": "Logos",
+          "format": "Logo Concept",
+          "description": "An unofficial TURZILLA logo concept pairing orange and blue lettering with a blue dinosaur mascot holding an orange umbrella. Presented as a standalone logo, a wall sign and a cap mockup.",
+          "client": "TURZILLA",
+          "year": "2019",
+          "industry": "",
+          "context": "Unofficial logo concept, 2019. Separate from the official TurZilla company profile.",
+          "objective": "",
+          "audience": "",
+          "role": "Logo concept design",
+          "approach": "A smiling dinosaur with an umbrella forms the centre of the wordmark. Rounded orange and blue lettering carries the playful character into the wall-sign and cap mockups.",
+          "outcomes": "",
+          "deliverables": "Primary logo concept, wall-sign mockup and cap mockup.",
+          "credits": "Design: Haitham Boghdady",
+          "image": "../assets/projects/turzilla-logo-concept-2019/01-logo-primary.webp",
+          "alt": "Unofficial TURZILLA logo in orange and blue with a blue dinosaur holding an orange umbrella on white.",
+          "caption": "TURZILLA: unofficial primary logo concept",
+          "galleryImages": [
+            "../assets/projects/turzilla-logo-concept-2019/01-logo-primary.webp",
+            "../assets/projects/turzilla-logo-concept-2019/02-wall-sign-mockup.webp",
+            "../assets/projects/turzilla-logo-concept-2019/03-cap-mockup.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [],
+          "featuredOrder": 4,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": ""
         }
       ],
       "visible": true
