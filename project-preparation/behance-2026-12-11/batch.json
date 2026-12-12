@@ -8,9 +8,9 @@
   "galleryPreparation": "Follow baabyy.com: extract separate panels from composite presentations without changing original artwork, use web-optimized local assets, select a real cover, preserve panel order, and use the existing gallery viewer with mobile swipes.",
   "counts": {
     "total": 17,
-    "published": 7,
+    "published": 8,
     "publishable": 0,
-    "awaitingArtwork": 10
+    "awaitingArtwork": 9
   },
   "projects": [
     {
@@ -1304,57 +1304,115 @@
     },
     {
       "sequence": 8,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "logos-branding",
       "categoryName": "Logos & Branding",
       "source": {
         "behanceId": "227701199",
         "url": "https://www.behance.net/gallery/227701199/Opals-Store-Logo-Prints-(Official)-2021",
         "titleFromUrl": "Opals Store Logo Prints (Official) 2021",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "Four original images supplied by the owner and visually reviewed. Owner authorized cover selection and creation followed by publication.",
         "officialStatus": "official",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed logo, business card and invoice design from the supplied artwork."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "الشعار وتطبيقات المطبوعات",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر المشروع و٤ صور أصلية للشعار والكروت والفاتورة",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented."
+        "Four original images supplied by the owner and visually reviewed: logo on white, logo on grey, business card mockup and invoice mockup. All are retained in the supplied order.",
+        "Owner authorized selecting the most suitable logo image for a new cover and publishing the project. The second, grey-background logo was selected for its white lettering and colour contrast.",
+        "A separate landscape portfolio cover was generated from the second image. The Logo & Print Design label is bold and legible, following the owner’s preference from the preceding project.",
+        "Original gallery artwork was not cropped, redrawn or recoloured. Lossless WebP exports preserve source dimensions and decoded RGB pixels.",
+        "Primary category is Logos & Branding / Logos, with Printings as an additional category using one canonical project page. Description and credits cover logo and print design without claims about results, tools or a full guidelines document."
       ],
       "project": {
         "id": "opals-store-logo-prints-2021",
         "title": "Opals Store: Logo & Print Design",
         "platform": "Logos",
         "format": "Logo & Print Design",
-        "description": "Logo and print design for Opals Store.",
+        "description": "Logo and print design for Opals Store. A multicoloured, wavy O symbol accompanies a rounded wordmark and the tagline Your Adventure Starts With Us. The presentation includes two logo colour applications, business cards and an invoice layout.",
         "client": "Opals Store",
         "year": "2021",
-        "industry": "",
-        "context": "Official project, as labelled in the original portfolio title.",
+        "industry": "Retail",
+        "context": "Logo and printed business material for Opals Store.",
         "objective": "",
         "audience": "",
         "role": "Logo and print design",
-        "approach": "",
+        "approach": "Bright, wavy colour bands form the O symbol and carry into the printed applications. Rounded lettering, grey and white backgrounds, and the brand tagline connect the logo, business cards and invoice design.",
         "outcomes": "",
-        "deliverables": "Logo artwork and print applications",
-        "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "deliverables": "Logo colour applications, business card design and invoice layout, presented in print mockups.",
+        "credits": "Logo and print design: Haitham Boghdady",
+        "image": "../assets/projects/opals-store-logo-prints-2021/00-project-cover.webp",
+        "alt": "Opals Store portfolio cover with its multicoloured O and white wordmark on charcoal, the brand tagline, and a bold Logo & Print Design label.",
+        "caption": "Opals Store: Logo & Print Design",
+        "galleryImages": [
+          "../assets/projects/opals-store-logo-prints-2021/01-logo-white-background.webp",
+          "../assets/projects/opals-store-logo-prints-2021/02-logo-grey-background.webp",
+          "../assets/projects/opals-store-logo-prints-2021/03-business-cards.webp",
+          "../assets/projects/opals-store-logo-prints-2021/04-invoice.webp"
+        ],
         "processImages": [],
         "extraCategories": [
           "printings"
         ],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 9,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
         "videoUrl": ""
+      },
+      "media": {
+        "assetDirectory": "portfolio/site/assets/projects/opals-store-logo-prints-2021/",
+        "galleryCount": 4,
+        "portfolioCoverCount": 1,
+        "imagesLossless": true,
+        "publicationAuthorization": "Owner requested selection of a logo for the cover followed directly by project publication.",
+        "images": [
+          {
+            "file": "00-project-cover.webp",
+            "dimensions": [
+              1672,
+              941
+            ],
+            "sha256": "2d16dea32d00322c7a7c54ec07cda502adb516297a75a47291e3efda6cae4f60",
+            "sourceSha256": "1c3f69c9b8f850277393156affe93f6a837aa502ecd0a52e1ff52e07e2c03e3c"
+          },
+          {
+            "file": "01-logo-white-background.webp",
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "sha256": "37f07e2b263ef19743cf81537edee29d378142e90cb1a0d3e37674953adf1048",
+            "sourceSha256": "6e7cc92547757ab37378cf9271940f10084440ecd613a6bf0fab4ad2561471cb"
+          },
+          {
+            "file": "02-logo-grey-background.webp",
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "sha256": "656b9f7bf20dc32a4f4981f7c2d8367acec6230e6271841dff7614c589e20856",
+            "sourceSha256": "cec3a7202f9f66612f068ff7fbce9855a7b128d770d5d9083e7667fe6a9673a0"
+          },
+          {
+            "file": "03-business-cards.webp",
+            "dimensions": [
+              1920,
+              1280
+            ],
+            "sha256": "c2f2deb373b55f98f81207470dbe0f9ea4ba5f3ee412f0cc4c3a608d1d0f5028",
+            "sourceSha256": "3a8d3f3c2ab8b2e86382cae06f12dbd44dc3074591b916d4f64b571288caf107"
+          },
+          {
+            "file": "04-invoice.webp",
+            "dimensions": [
+              1920,
+              1280
+            ],
+            "sha256": "071b0215db3a2853426edd638962248d638ad2904dddebac5353c6a1f81d9c4b",
+            "sourceSha256": "bc9b2e27fcf7e13931ad904e6b6d2b03128248bd22213c398db26872f1db1e0c"
+          }
+        ]
       }
     },
     {

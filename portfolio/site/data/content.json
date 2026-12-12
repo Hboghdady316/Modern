@@ -334,6 +334,42 @@
           "visible": true,
           "archived": false,
           "videoUrl": ""
+        },
+        {
+          "id": "opals-store-logo-prints-2021",
+          "title": "Opals Store: Logo & Print Design",
+          "platform": "Logos",
+          "format": "Logo & Print Design",
+          "description": "Logo and print design for Opals Store. A multicoloured, wavy O symbol accompanies a rounded wordmark and the tagline Your Adventure Starts With Us. The presentation includes two logo colour applications, business cards and an invoice layout.",
+          "client": "Opals Store",
+          "year": "2021",
+          "industry": "Retail",
+          "context": "Logo and printed business material for Opals Store.",
+          "objective": "",
+          "audience": "",
+          "role": "Logo and print design",
+          "approach": "Bright, wavy colour bands form the O symbol and carry into the printed applications. Rounded lettering, grey and white backgrounds, and the brand tagline connect the logo, business cards and invoice design.",
+          "outcomes": "",
+          "deliverables": "Logo colour applications, business card design and invoice layout, presented in print mockups.",
+          "credits": "Logo and print design: Haitham Boghdady",
+          "image": "../assets/projects/opals-store-logo-prints-2021/00-project-cover.webp",
+          "alt": "Opals Store portfolio cover with its multicoloured O and white wordmark on charcoal, the brand tagline, and a bold Logo & Print Design label.",
+          "caption": "Opals Store: Logo & Print Design",
+          "galleryImages": [
+            "../assets/projects/opals-store-logo-prints-2021/01-logo-white-background.webp",
+            "../assets/projects/opals-store-logo-prints-2021/02-logo-grey-background.webp",
+            "../assets/projects/opals-store-logo-prints-2021/03-business-cards.webp",
+            "../assets/projects/opals-store-logo-prints-2021/04-invoice.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [
+            "printings"
+          ],
+          "featuredOrder": 9,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": ""
         }
       ],
       "visible": true
