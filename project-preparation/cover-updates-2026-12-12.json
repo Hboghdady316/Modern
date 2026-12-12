@@ -1,0 +1,53 @@
+{
+  "projects": [
+    {
+      "projectId": "baabyy-brand-guidelines-2019",
+      "image": "../assets/projects/baabyy-brand-guidelines/00-approved-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "6d6daf0a9e95a85b67cd412d390cc9428edd2df580bea7393617c9e4852fe3ca",
+      "sourceSha256": "3ce32b79db64ea22316716d7f0803f4cb885e3117942225188ed40d02798d687",
+      "approval": "Owner reviewed all four generated portfolio covers and explicitly authorized publication.",
+      "lossless": true
+    },
+    {
+      "projectId": "voo-cars-logo-2019",
+      "image": "../assets/projects/voo-cars-logo-2019/00-approved-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "c88c49f11218ea256bf438962d095da11857ae1893cceaae0afb60c43e56d0ec",
+      "sourceSha256": "348d2a66e7d89d076de06517811b15a285bf320dcd3a1b86bde9306a1b8bef91",
+      "approval": "Owner reviewed all four generated portfolio covers and explicitly authorized publication.",
+      "lossless": true
+    },
+    {
+      "projectId": "expert-identity-social-media-2019",
+      "image": "../assets/projects/expert-identity-social-media-2019/00-approved-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "e1c8d3f5814aabbd7494f4af9a23bc1eb96838c9c3a2f338c3c56c884c91d57e",
+      "sourceSha256": "e4a1071137c81e0a338e48ee2b7b4b9cb9559bb3ec45c333ef4b06f49a581baf",
+      "approval": "Owner reviewed all four generated portfolio covers and explicitly authorized publication.",
+      "lossless": true
+    },
+    {
+      "projectId": "turzilla-logo-concept-2019",
+      "image": "../assets/projects/turzilla-logo-concept-2019/00-approved-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "a5b1594ec4899eba56a54251c8f64021bfeb530c53b49d1f1643100d517b73a3",
+      "sourceSha256": "2704e64c122b47952ac7422bd2d7e1f5ecd8b26f84ddae7c53510fdd37eb0836",
+      "approval": "Owner reviewed all four generated portfolio covers and explicitly authorized publication.",
+      "lossless": true
+    }
+  ],
+  "note": "Only project covers, cover alt text and captions changed. Original galleries and videos are preserved."
+}

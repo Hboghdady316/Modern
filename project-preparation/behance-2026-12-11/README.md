@@ -8,7 +8,7 @@
 - **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **١٣ مشروعًا** بانتظار الصور الأصلية.
 - صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
 - **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
-- **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. صورة اللوجو هي الغلاف.
+- **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. الغلاف الجديد معتمد من المالك.
 - **TurZilla Company Profile**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-company-profile-2019)، بالغلاف المعتمد و١٣ صورة للبروفايل، بدون زر تحميل PDF.
 - مشروع baabyy.com الحالي محفوظ كما هو.
 - التوزيع الأساسي: **١٠ Logos & Branding، و٤ Social Media، و٣ Magazines & Catalogues**.

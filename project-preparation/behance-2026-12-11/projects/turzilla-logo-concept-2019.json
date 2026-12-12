@@ -15,10 +15,11 @@
   "requestedMedia": "مكتمل: اللوجو وموكاب لافتة وموكاب كاب",
   "reviewNotes": [
     "Three original images supplied by the owner and visually reviewed: primary logo, wall-sign mockup and cap mockup, in that order.",
-    "The first image, the primary logo, is the cover.",
+    "The portfolio cover was replaced with the new generated cover after explicit owner review and approval.",
     "Lossless WebP exports preserve decoded RGB pixels and original dimensions. No artwork was generated, redrawn, cropped or recoloured.",
     "Explicitly labelled as an unofficial logo concept in the public title, description and context. Kept separate from the official company profile.",
-    "2019 comes from the original supplied project title. No client brief, industry or performance results have been inferred."
+    "2019 comes from the original supplied project title. No client brief, industry or performance results have been inferred.",
+    "New generated portfolio cover explicitly approved by the owner. Original gallery images, their order and any video remain unchanged."
   ],
   "project": {
     "id": "turzilla-logo-concept-2019",
@@ -37,9 +38,9 @@
     "outcomes": "",
     "deliverables": "Primary logo concept, wall-sign mockup and cap mockup.",
     "credits": "Design: Haitham Boghdady",
-    "image": "../assets/projects/turzilla-logo-concept-2019/01-logo-primary.webp",
-    "alt": "Unofficial TURZILLA logo in orange and blue with a blue dinosaur holding an orange umbrella on white.",
-    "caption": "TURZILLA: unofficial primary logo concept",
+    "image": "../assets/projects/turzilla-logo-concept-2019/00-approved-cover.webp",
+    "alt": "TURZILLA cover with the orange and blue logo and dinosaur holding an umbrella, labelled Unofficial Logo Concept, 2019.",
+    "caption": "TURZILLA: Unofficial Logo Concept, 2019",
     "galleryImages": [
       "../assets/projects/turzilla-logo-concept-2019/01-logo-primary.webp",
       "../assets/projects/turzilla-logo-concept-2019/02-wall-sign-mockup.webp",
@@ -85,7 +86,20 @@
         "sha256": "5102635178207888894732df52ac9131304c31104c1405dfe786278880899ef1",
         "sourceSha256": "3b9caace434323f4cfa99d1593964c835ab45ed4b646ba1f273db0b4af670646"
       }
-    ]
+    ],
+    "coverCount": 1,
+    "portfolioCover": {
+      "projectId": "turzilla-logo-concept-2019",
+      "image": "../assets/projects/turzilla-logo-concept-2019/00-approved-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "a5b1594ec4899eba56a54251c8f64021bfeb530c53b49d1f1643100d517b73a3",
+      "sourceSha256": "2704e64c122b47952ac7422bd2d7e1f5ecd8b26f84ddae7c53510fdd37eb0836",
+      "approval": "Owner reviewed all four generated portfolio covers and explicitly authorized publication.",
+      "lossless": true
+    }
   },
   "publicUrl": "https://hboghdady.com/project.html?id=turzilla-logo-concept-2019"
 }

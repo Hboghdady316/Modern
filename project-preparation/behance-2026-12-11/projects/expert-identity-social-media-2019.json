@@ -15,10 +15,11 @@
   "requestedMedia": "مكتمل: ٦ صور للهوية والمطبوعات و١٨ تصميم سوشيال ميديا",
   "reviewNotes": [
     "24 original images supplied by the owner and visually reviewed: 6 identity and stationery images, followed by 18 social media designs.",
-    "Gallery follows the supplied order. The first image, the primary logo, is the cover as requested by the owner.",
+    "Gallery follows the supplied order. The portfolio cover was replaced with the new generated cover after explicit owner review and approval.",
     "Lossless WebP exports preserve every decoded RGB pixel and the full source dimensions. No artwork was generated, redrawn, cropped or recoloured.",
     "Primary category: Social Media / Campaigns. Additional collections: Logos & Branding and Printings, sharing the same project ID.",
-    "2019 comes from the original supplied project title. No performance results or client brief have been inferred."
+    "2019 comes from the original supplied project title. No performance results or client brief have been inferred.",
+    "New generated portfolio cover explicitly approved by the owner. Original gallery images, their order and any video remain unchanged."
   ],
   "project": {
     "id": "expert-identity-social-media-2019",
@@ -37,9 +38,9 @@
     "outcomes": "",
     "deliverables": "Logo presentation, business card mockup, presentation folder mockup, stationery overview, letterhead mockup, spiral notebook mockup and 18 social media designs.",
     "credits": "Design: Haitham Boghdady",
-    "image": "../assets/projects/expert-identity-social-media-2019/01-logo-primary.webp",
-    "alt": "Expert Dental Center logo in white and gold on black, alongside the name Dr. Ramy Rashad.",
-    "caption": "Expert Dental Center: primary logo",
+    "image": "../assets/projects/expert-identity-social-media-2019/00-approved-cover.webp",
+    "alt": "Expert Dental Center cover in black, white and gold with the tooth logo and Dr. Ramy Rashad name, labelled Identity & Social Media, 2019.",
+    "caption": "Expert: Identity & Social Media, 2019",
     "galleryImages": [
       "../assets/projects/expert-identity-social-media-2019/01-logo-primary.webp",
       "../assets/projects/expert-identity-social-media-2019/02-business-cards.webp",
@@ -205,6 +206,19 @@
         "sha256": "57a99562757f7afc6497d9074111ab1fa59badcf8eff5524907f4f7518bd7402",
         "sourceSha256": "3f8978485698ae04a2fc5cfbb3f56d4f221d993e9f71e618b5fbc41da00e3641"
       }
-    ]
+    ],
+    "coverCount": 1,
+    "portfolioCover": {
+      "projectId": "expert-identity-social-media-2019",
+      "image": "../assets/projects/expert-identity-social-media-2019/00-approved-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "e1c8d3f5814aabbd7494f4af9a23bc1eb96838c9c3a2f338c3c56c884c91d57e",
+      "sourceSha256": "e4a1071137c81e0a338e48ee2b7b4b9cb9559bb3ec45c333ef4b06f49a581baf",
+      "approval": "Owner reviewed all four generated portfolio covers and explicitly authorized publication.",
+      "lossless": true
+    }
   }
 }
