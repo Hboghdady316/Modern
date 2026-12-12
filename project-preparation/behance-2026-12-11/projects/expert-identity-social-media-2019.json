@@ -15,7 +15,7 @@
   "requestedMedia": "مكتمل: ٦ صور للهوية والمطبوعات و١٨ تصميم سوشيال ميديا",
   "reviewNotes": [
     "24 original images supplied by the owner and visually reviewed: 6 identity and stationery images, followed by 18 social media designs.",
-    "Gallery follows the supplied order. The stationery suite is the cover.",
+    "Gallery follows the supplied order. The first image, the primary logo, is the cover as requested by the owner.",
     "Lossless WebP exports preserve every decoded RGB pixel and the full source dimensions. No artwork was generated, redrawn, cropped or recoloured.",
     "Primary category: Social Media / Campaigns. Additional collections: Logos & Branding and Printings, sharing the same project ID.",
     "2019 comes from the original supplied project title. No performance results or client brief have been inferred."
@@ -37,9 +37,9 @@
     "outcomes": "",
     "deliverables": "Logo presentation, business card mockup, presentation folder mockup, stationery overview, letterhead mockup, spiral notebook mockup and 18 social media designs.",
     "credits": "Design: Haitham Boghdady",
-    "image": "../assets/projects/expert-identity-social-media-2019/04-stationery-suite.webp",
-    "alt": "Expert Dental Center stationery suite with a gold and white tooth-shaped logo on black, including letterhead, folder, notebook and business cards.",
-    "caption": "Expert Dental Center: identity and stationery",
+    "image": "../assets/projects/expert-identity-social-media-2019/01-logo-primary.webp",
+    "alt": "Expert Dental Center logo in white and gold on black, alongside the name Dr. Ramy Rashad.",
+    "caption": "Expert Dental Center: primary logo",
     "galleryImages": [
       "../assets/projects/expert-identity-social-media-2019/01-logo-primary.webp",
       "../assets/projects/expert-identity-social-media-2019/02-business-cards.webp",
