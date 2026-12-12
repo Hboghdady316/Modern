@@ -18,7 +18,8 @@
     "Owner selected the second, pink-background logo as the preferred basis for a new portfolio cover, and authorized creation followed by publication.",
     "A separate landscape portfolio cover was generated from the second logo image. All six original images remain in the supplied order in the gallery, without cropping, recolouring or redrawing.",
     "Lossless WebP exports preserve source dimensions and decoded RGB pixels. The original composite print presentation remains intact as supplied.",
-    "Primary category is Logos & Branding / Logos, with Printings as an additional category using the same canonical project page. No claims about sales results, tools, photography or a full brand guidelines document are made."
+    "Primary category is Logos & Branding / Logos, with Printings as an additional category using the same canonical project page. No claims about sales results, tools, photography or a full brand guidelines document are made.",
+    "Owner requested a bolder, more legible category label on the portfolio cover. The revised cover uses a bold Logo & Print Design label; gallery artwork remains unchanged."
   ],
   "project": {
     "id": "touch-logo-prints-2020",
@@ -37,8 +38,8 @@
     "outcomes": "",
     "deliverables": "Logo colour applications, business card designs, opening offers flyer and print presentation mockups.",
     "credits": "Logo and print design: Haitham Boghdady",
-    "image": "../assets/projects/touch-logo-prints-2020/00-project-cover.webp",
-    "alt": "Touch Beauty Center portfolio cover featuring the cream logo on dusty pink, with flowing tonal curves and the label Logo & Print Design.",
+    "image": "../assets/projects/touch-logo-prints-2020/00-project-cover-bold.webp",
+    "alt": "Touch Beauty Center portfolio cover featuring the cream logo on dusty pink, with flowing tonal curves and the bold label Logo & Print Design.",
     "caption": "Touch: Logo & Print Design",
     "galleryImages": [
       "../assets/projects/touch-logo-prints-2020/01-logo-cream-background.webp",
@@ -66,13 +67,13 @@
     "publicationAuthorization": "Owner requested a cover based on the pink logo, followed by project publication.",
     "images": [
       {
-        "file": "00-project-cover.webp",
+        "file": "00-project-cover-bold.webp",
         "dimensions": [
           1672,
           941
         ],
-        "sha256": "5d36fcb662aa755515c64874155277c151745191dd35e0e948d892be4641391d",
-        "sourceSha256": "8c64f2f6445dcd2b2f79b2ded11b6ce57defe98a6c582144b18145e332c6a49f"
+        "sha256": "c1884a6ff6e813a6e94043c2a3e88d576bfa0ac661691793a3c9698acd5ae8f2",
+        "sourceSha256": "21e0dab90ec452a1f498060ff90b5934da885286b096849f831b4979ef1da51f"
       },
       {
         "file": "01-logo-cream-background.webp",
