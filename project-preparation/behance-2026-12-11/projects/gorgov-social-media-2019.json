@@ -1,53 +1,221 @@
 {
   "sequence": 5,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "social-media",
   "categoryName": "Social Media",
   "source": {
     "behanceId": "227700781",
     "url": "https://www.behance.net/gallery/227700781/Gorgov-SM-(Official)-2019",
     "titleFromUrl": "Gorgov SM (Official) 2019",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "15 original square social media designs and the separate logo supplied by the owner and visually reviewed. Generated portfolio cover approved by the owner before publication.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed from the supplied Gorgov Digital Marketing logo and social media artwork."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "تصميمات السوشيال ميديا كاملة",
+  "missing": [],
+  "requestedMedia": "مكتمل: الغلاف المعتمد و١٥ تصميم سوشيال ميديا",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Owner supplied 15 square social media designs and a separate logo image. The gallery contains the 15 original designs in the supplied order; the logo is the source for the portfolio cover.",
+    "A new portfolio cover was generated from the supplied logo, shown to the owner and explicitly approved before publication.",
+    "All WebP exports preserve decoded RGB pixels and original dimensions. Original social media artwork was not generated, redrawn, cropped or recoloured.",
+    "Digital marketing context is visible in the supplied artwork and logo. 2019 follows the owner-supplied project title. No performance outcomes or client brief have been inferred."
   ],
   "project": {
     "id": "gorgov-social-media-2019",
     "title": "Gorgov: Social Media Designs",
     "platform": "Campaigns",
     "format": "Social Media Design",
-    "description": "Social media design for Gorgov.",
-    "client": "Gorgov",
+    "description": "15 square social media designs for Gorgov Digital Marketing, covering content marketing, SEO, ecommerce, business topics and motivational quotes.",
+    "client": "Gorgov Digital Marketing",
     "year": "2019",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "industry": "Digital Marketing",
+    "context": "Official Gorgov social media project, 2019.",
     "objective": "",
     "audience": "",
     "role": "Social media design",
-    "approach": "",
+    "approach": "Photographic compositions, digital-service icon overlays and typographic quote cards share a recurring Gorgov logo. The square layouts cover content, SEO, ecommerce and business themes.",
     "outcomes": "",
-    "deliverables": "Social media artwork",
+    "deliverables": "15 square social media designs and an approved portfolio cover.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/gorgov-social-media-2019/00-approved-cover.webp",
+    "alt": "Gorgov Digital Marketing cover with the yellow, pink and blue geometric logo on white, labelled Social Media Design, 2019.",
+    "caption": "Gorgov: Social Media Designs, 2019",
+    "galleryImages": [
+      "../assets/projects/gorgov-social-media-2019/01-content-marketing.webp",
+      "../assets/projects/gorgov-social-media-2019/02-ecommerce-quote.webp",
+      "../assets/projects/gorgov-social-media-2019/03-seo.webp",
+      "../assets/projects/gorgov-social-media-2019/04-social-engagement.webp",
+      "../assets/projects/gorgov-social-media-2019/05-success-quote.webp",
+      "../assets/projects/gorgov-social-media-2019/06-digital-services.webp",
+      "../assets/projects/gorgov-social-media-2019/07-find-your-niche.webp",
+      "../assets/projects/gorgov-social-media-2019/08-business-model.webp",
+      "../assets/projects/gorgov-social-media-2019/09-ecommerce-growth.webp",
+      "../assets/projects/gorgov-social-media-2019/10-comfort-zones.webp",
+      "../assets/projects/gorgov-social-media-2019/11-ecommerce-tablet.webp",
+      "../assets/projects/gorgov-social-media-2019/12-communications.webp",
+      "../assets/projects/gorgov-social-media-2019/13-october-calendar.webp",
+      "../assets/projects/gorgov-social-media-2019/14-facts.webp",
+      "../assets/projects/gorgov-social-media-2019/15-success-journey.webp"
+    ],
     "processImages": [],
     "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "featuredOrder": 6,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
     "videoUrl": ""
-  }
+  },
+  "media": {
+    "assetDirectory": "portfolio/site/assets/projects/gorgov-social-media-2019/",
+    "galleryCount": 15,
+    "coverCount": 1,
+    "imagesLossless": true,
+    "coverApproval": "Owner reviewed the proposed cover and explicitly authorized publication.",
+    "images": [
+      {
+        "file": "00-approved-cover.webp",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "bc2d6e9d1818332b2a3ad6f66e66b2a0116114dbd6efcfdac88e9ed3a3fddcf5",
+        "sourceSha256": "ade8c21d182264c40ac16adec9e27c197e4b8156894aeeaea4e982c226de92cd"
+      },
+      {
+        "file": "01-content-marketing.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "94825c12a6f392bbc153ce44aa095c364b6351c1cab93110353dde9fb3d9511b",
+        "sourceSha256": "fb8612899aa1f1d6a1e5f14b592ebd5da753de574f23d3551e5ae26ef2ed409c"
+      },
+      {
+        "file": "02-ecommerce-quote.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "6bc532440505f268e43af1bab8060a0b21a7079bb4385eb710f82c3de2a0ded0",
+        "sourceSha256": "89e5b0644d702f7cef7b0429e21d90d7c9393f9270492df19394bb96b98f72e0"
+      },
+      {
+        "file": "03-seo.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "64ba8b788b25da80f68cf97e31a7f4e3e1a270b0f12618680f1de7316d88ead1",
+        "sourceSha256": "a83be9b405149be226990df37f66d0697075b7972e55d83ead6d476772a23894"
+      },
+      {
+        "file": "04-social-engagement.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "5c703c072ce5c81ea58cfe4e0801b54afe2469b2da47b9106fb7672f22c1392e",
+        "sourceSha256": "abfebb1254b7857da1694e32f666d184d3b7610460923323688b2b5903ea97c2"
+      },
+      {
+        "file": "05-success-quote.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "ad18627339d11a88574ae50d62c386572960dcb2df5019ec44cc3ee81d4856c0",
+        "sourceSha256": "cd6e38dca5070fa09579a864abdb74e10e9b5a8587d4e8d1c33154121d852ebc"
+      },
+      {
+        "file": "06-digital-services.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "8577b8075dbfa9bc1bc23e056d315b048e68a52538a008657a8eb080d5bb6efd",
+        "sourceSha256": "0f10fdfac54694afe7d7d609fa624d1d2263aa3928b18591c327d49769da64e5"
+      },
+      {
+        "file": "07-find-your-niche.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "b7292b42468a66563d5fdc2775f3de10533155861413a4a214202d5528c901c9",
+        "sourceSha256": "862b6d16c9b07d624976959a831cba34e43da6d837680cd7e6b105347b32e007"
+      },
+      {
+        "file": "08-business-model.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "67ab201a48b8b25cd9d1ecf805a2f9a450b0e00a5307e1f625c6886447cbfb75",
+        "sourceSha256": "72539abf3a564a5bb897a30b2db4d02b574c4df944fadefe8d4a55b5b6b2b442"
+      },
+      {
+        "file": "09-ecommerce-growth.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "56ea6a355e9acecff06d0a68dd919dfbf966af02bbc5f39ce850fac633afc9bd",
+        "sourceSha256": "a2cd7137cfc023fb79132a4363b88f9db840cfc513be85f09b261c45b99fca41"
+      },
+      {
+        "file": "10-comfort-zones.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "9ee816c383ef77c0839c68fb1830846bad01072ea8ff1c6b9e733796e81fb248",
+        "sourceSha256": "8b3aac6d524a142a56e4e2017ee8d96bf85fe10165181d8fdbc4ccc0d2b802f8"
+      },
+      {
+        "file": "11-ecommerce-tablet.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "92a3de4db7030e477b32dbe4503391c78571a7d4ad2cda5bf984ada486f3bb19",
+        "sourceSha256": "3caa4a05ae7441d5342b2786e03cb062a0dc44fe7a0b1a6a493096985022db44"
+      },
+      {
+        "file": "12-communications.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "63eb3871a1109224177a73c742d179d2df3d23d7751fe92aa35c5d028857ba7e",
+        "sourceSha256": "f87430749b712a92e3631c60f68d604253bb55a5c8aa10afcb09b82f50ad205c"
+      },
+      {
+        "file": "13-october-calendar.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "7de2e66aa061ac2d61c5a10235ce66ef340de4bfefefacb67e05ff197f2940ac",
+        "sourceSha256": "7743f502beaeceb6d9f8a4016b43b0cb4e5c1b1219377b6bc1b7f81bac16457d"
+      },
+      {
+        "file": "14-facts.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "62543fac986e237951695a89beb9bb6244f32db6d35694be5c4a9a1631bdb9a2",
+        "sourceSha256": "697b6568dd863315b1ee9a623665d5175b9793d8ede4f3077961e476f4a793d8"
+      },
+      {
+        "file": "15-success-journey.webp",
+        "dimensions": [
+          940,
+          940
+        ],
+        "sha256": "0be3731a8420a1c90d5e7831c693ab841416f69ba00915c538657d7eab5182ae",
+        "sourceSha256": "0a3ebb07a72ad1c9b2c4e9dbb52e6b38e852c324cd5aa1db70f569fab0925d34"
+      }
+    ]
+  },
+  "publicUrl": "https://hboghdady.com/project.html?id=gorgov-social-media-2019"
 }
