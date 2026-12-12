@@ -129,6 +129,13 @@ export function validateContent(input) {
                 string(book.headline, 'Brand headline', 300, true);
                 string(book.introduction, 'Brand introduction', 2000, true);
                 string(book.typeface, 'Brand typeface', 200, true);
+                if (book.theme !== undefined) {
+                    if (!book.theme || typeof book.theme !== 'object' || Array.isArray(book.theme)) fail('Invalid brand theme.');
+                    for (const [key, value] of Object.entries(book.theme)) {
+                        if (!['background', 'text', 'heading', 'copy', 'border'].includes(key)) fail('Invalid brand theme colour.');
+                        if (typeof value !== 'string' || !/^#[0-9a-f]{6}$/i.test(value)) fail('Brand theme colours must use six-digit hex values.');
+                    }
+                }
                 const imageIndex = value => {
                     if (!Number.isInteger(value) || value < 0 || value >= (project.galleryImages?.length || 0)) fail('Brand artwork must reference a gallery image.');
                 };

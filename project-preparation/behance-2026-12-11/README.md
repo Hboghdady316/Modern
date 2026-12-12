@@ -5,8 +5,8 @@
 ## الحالة
 
 - جاهز من ناحية العنوان والوصف المختصر واسم العميل والسنة المتاحة والتصنيف وحقول الجاليري: **١٧ مشروعًا**.
-- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **٧ مشاريع** بانتظار الصور الأصلية.
-- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ تمت مراجعة صور Touch أيضًا؛ تمت مراجعة صور Opals Store أيضًا؛ تمت مراجعة صور Creamy Dip وفكرة النظام اللوني أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **٦ مشاريع** بانتظار الصور الأصلية.
+- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ تمت مراجعة صور Touch أيضًا؛ تمت مراجعة صور Opals Store أيضًا؛ تمت مراجعة صور Creamy Dip وفكرة النظام اللوني أيضًا؛ تمت مراجعة صور YUKIDAMA وStoreHouse أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
 - **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
 - **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. الغلاف الجديد معتمد من المالك.
 - **TurZilla Company Profile**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-company-profile-2019)، بالغلاف المعتمد و١٣ صورة للبروفايل، بدون زر تحميل PDF.
@@ -34,7 +34,7 @@
 | 8 | [Opals Store: Logo & Print Design](https://www.behance.net/gallery/227701199/Opals-Store-Logo-Prints-%28Official%29-2021) | 2021 | Logos & Branding / Logos | Printings | مكتمل: كوفر المشروع و٤ صور أصلية للشعار والمطبوعات |
 | 9 | [Creamy Dip: Logo & Flavour Identity](https://www.behance.net/gallery/227701445/Creamy-Dip-Flavored-Logo-%28Official%29-2021) | 2021 | Logos & Branding / Logos | Printings | مكتمل: الكوفر و٨ نسخ لوجو و٨ موكابس وعرض النظام اللوني |
 | 10 | [YUKIDAMA: Logo & Brand Guidelines](https://www.behance.net/gallery/227701927/YUKIDAMA-Logo-Brand-Guidelines-%28Official%29-2021) | 2021 | Logos & Branding / Brand Guidelines | Printings | مكتمل: كوفر المشروع و١٨ صورة وعرض منظم للهوية والتطبيقات |
-| 11 | [StoreHouse: Brand Guidelines](https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-%28Official%29-2022) | 2022 | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
+| 11 | [StoreHouse: Brand Guidelines](https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-%28Official%29-2022) | 2022 | Logos & Branding / Brand Guidelines | - | مكتمل: كوفر المشروع و١٦ صورة وعرض منظم للشعار والأيقونات والمساحات والألوان والخطوط |
 | 12 | [Expert Pharaoh: Brand Guidelines](https://www.behance.net/gallery/227702475/Expert-Pharaoh-Brand-Guidelines-2023-%28Official%29) | 2023 | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
 | 13 | [Beit Tolba: Logo Design](https://www.behance.net/gallery/227702617/Beit-Tolba-Logo-2023-%28Official%29) | 2023 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
 | 14 | [Expert Pharaoh: Company Profile](https://www.behance.net/gallery/227702753/EXPERT-PHARAOH-Company-Profile-2024-%28Official%29) | 2024 | Magazines & Catalogues / Company Profiles | - | غلاف البروفايل والصفحات أو ملف PDF |
@@ -63,8 +63,14 @@
 
 ## التحقق
 
-كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي VOO CARS وExpert وTURZILLA وبروفايل TurZilla وGorgov وBeyoot وTouch وOpals Store وCreamy Dip مكتملين و٨ مسودات مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الأربعة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
+كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي ١١ مشروعًا مكتملًا من الدفعة و٦ مسودات مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الخمسة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
 
 ## YUKIDAMA, 2026-12-12
 
 نُشر المشروع بنفس أسلوب عرض Creamy Dip: غلاف مستقل وفصول للشعار والألوان والخط والباترن والمينيو واليونيفورم والتغليف. تم تجهيز ١٨ صورة من ١١ ملفًا أصليًا، مع تكبير الصور والتنقل بينها. أصبح إجمالي المنشور من الدفعة ١٠ من ١٧؛ يتبقى ٧ مشاريع.
+
+## الطريقة الافتراضية وStoreHouse، ١٣ ديسمبر ٢٠٢٦
+
+اعتمد المالك طريقة Creamy Dip وYUKIDAMA لكل المشاريع التالية، بدون تكرار التعليمات أو طلب موافقة إضافية إلا إذا طلب المراجعة أولًا. التعليمات الدائمة في [AGENTS.md](../../AGENTS.md) والتفاصيل في [PUBLISHING-WORKFLOW.md](../PUBLISHING-WORKFLOW.md).
+
+StoreHouse نُشر بغلاف مستقل و١٦ صورة أصلية موزعة على مقدمة و٨ فصول، بألوان الأخضر والأسود الخاصة بالهوية. تم فصل اللوحات من ٩ صور أصلية، مع إبقاء شرح الاستخدام وبناء الشعار. إجمالي الدفعة بعد هذا النشر ١١ من ١٧؛ يتبقى ٦، والجاي Expert Pharaoh: Brand Guidelines (2023).

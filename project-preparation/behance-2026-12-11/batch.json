@@ -4,13 +4,13 @@
   "repository": "Hboghdady316/Modern",
   "publicWebsite": "https://hboghdady.com/",
   "baselineCommit": "bfd40e14157e2872d0fa7e7ed829cb2c4e475923",
-  "instructions": "Preparation only. Keep outside portfolio/site. Merge into the latest editable content; never replace current content using a stale snapshot. Publish a project only after original artwork is available and reviewed.",
-  "galleryPreparation": "Follow baabyy.com: extract separate panels from composite presentations without changing original artwork, use web-optimized local assets, select a real cover, preserve panel order, and use the existing gallery viewer with mobile swipes.",
+  "instructions": "Merge reviewed projects into the latest content, preserving existing work. Publish only after supplied original artwork is reviewed and verification passes. Follow the standing owner-approved workflow in project-preparation/PUBLISHING-WORKFLOW.md.",
+  "galleryPreparation": "Default owner-approved Creamy Dip / YUKIDAMA workflow: separate landscape cover, project palette, introduction and meaningful chapters; preserve original artwork, use local web assets and existing enlargement / mobile swipe viewer. See project-preparation/PUBLISHING-WORKFLOW.md.",
   "counts": {
     "total": 17,
-    "published": 10,
+    "published": 11,
     "publishable": 0,
-    "awaitingArtwork": 7
+    "awaitingArtwork": 6
   },
   "projects": [
     {
@@ -2318,55 +2318,544 @@
     },
     {
       "sequence": 11,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "logos-branding",
       "categoryName": "Logos & Branding",
       "source": {
         "behanceId": "227702327",
         "url": "https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-(Official)-2022",
         "titleFromUrl": "StoreHouse Brand Guidelines (Official) 2022",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "Nine original JPEGs supplied by the owner and visually reviewed: primary logo and eight brand book pages.",
         "officialStatus": "official",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed brand guidelines covering logo variants, icon treatments, construction, clear space, palette and typography."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "دليل الهوية بالكامل",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر المشروع و١٦ صورة للشعار ودليل الهوية",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented."
+        "Nine original JPEGs supplied by the owner and visually reviewed.",
+        "Composite artwork separated at panel boundaries; meaningful usage and construction annotations retained. No original logos, icons or diagrams redrawn or recoloured.",
+        "Sixteen gallery images encoded as lossless WebP; decoded pixels verified against the prepared source panels.",
+        "Palette and typography names transcribed from the supplied guidelines. No industry or business outcome inferred.",
+        "The presentation follows the standing Creamy Dip / YUKIDAMA workflow established by the owner.",
+        "A separate portfolio cover was generated using the supplied logo and brand opening as references; it is not an original brand-book page."
       ],
       "project": {
         "id": "storehouse-brand-guidelines-2022",
         "title": "StoreHouse: Brand Guidelines",
         "platform": "Brand Guidelines",
         "format": "Brand Guidelines",
-        "description": "Brand guidelines for StoreHouse.",
+        "description": "A green and near-black identity built around an interlocking SH monogram and a rounded wordmark. The brand guidelines define logo lockups, colour treatments, app-style icons, clear space and typography.",
         "client": "StoreHouse",
         "year": "2022",
         "industry": "",
-        "context": "Official project, as labelled in the original portfolio title.",
+        "context": "Official StoreHouse brand guidelines, 2022.",
         "objective": "",
         "audience": "",
-        "role": "Brand guidelines design",
-        "approach": "",
+        "role": "Logo and brand guidelines design",
+        "approach": "The SH initials form a linked, curved symbol. Rounded lettering carries the same visual character into the wordmark, while a two-colour palette supports vertical, horizontal and icon treatments.",
         "outcomes": "",
-        "deliverables": "Brand guideline presentation",
+        "deliverables": "Primary logo, vertical and horizontal lockups, colour variants, icon treatments, logo construction, clear-space rules, typography and colour guidelines.",
         "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "image": "../assets/projects/storehouse-brand-guidelines-2022/00-project-cover.webp",
+        "alt": "StoreHouse green interlocking SH symbol and black rounded wordmark with a bold Brand Guidelines label",
+        "caption": "Logo system, icons, clear space, colour and typography guidelines.",
+        "galleryImages": [
+          "../assets/projects/storehouse-brand-guidelines-2022/01-logo-primary.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/02-brand-book-opening.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/03-logo-vertical.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/04-logo-horizontal.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/05-logo-usage.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/06-logo-black-on-green.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/07-logo-green-on-black.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/08-icon-white.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/09-icon-black.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/10-icon-green.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/11-logo-construction.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/12-safe-zone-vertical.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/13-safe-zone-horizontal.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/14-typography.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/15-colour-palette.webp",
+          "../assets/projects/storehouse-brand-guidelines-2022/16-brand-book-closing.webp"
+        ],
         "processImages": [],
         "extraCategories": [],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 12,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
-        "videoUrl": ""
+        "videoUrl": "",
+        "brandBook": {
+          "headline": "An SH monogram with a rounded character",
+          "introduction": "The interlocking SH symbol and curved wordmark establish the StoreHouse identity. Its brand book defines how the same mark appears across lockups, coloured backgrounds and icons, with clear-space and typography guidance.",
+          "masterIndex": 0,
+          "captions": [
+            "Primary logo",
+            "Original brand guidelines opening",
+            "Vertical logo lockup",
+            "Horizontal logo lockup",
+            "Full-colour logo and original usage guidance",
+            "Black logo on green",
+            "Green logo on black",
+            "Icon on white",
+            "Icon on black",
+            "Icon on green",
+            "SH monogram construction and rounded wordmark",
+            "Vertical logo clear space",
+            "Horizontal logo clear space",
+            "Arista Pro Alternate and Cabo Rounded typography",
+            "Original green and near-black colour specifications",
+            "Original brand book closing"
+          ],
+          "palette": [
+            {
+              "name": "Green",
+              "colour": "#45a638"
+            },
+            {
+              "name": "Near-black",
+              "colour": "#1a1a1a"
+            }
+          ],
+          "typeface": "Arista Pro Alternate (commercial); Cabo Rounded (official)",
+          "theme": {
+            "background": "#f4f7f1",
+            "text": "#1a1a1a",
+            "heading": "#24691b",
+            "copy": "#384334",
+            "border": "#c5d5c0"
+          },
+          "chapters": [
+            {
+              "title": "The brand book",
+              "description": "The original opening introduces the green and near-black visual system.",
+              "imageIndexes": [
+                1
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "From initials to symbol",
+              "description": "The original construction diagram connects the SH initials to the interlocking monogram and explains the rounded lettering.",
+              "imageIndexes": [
+                10
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Two logo lockups",
+              "description": "Vertical and horizontal arrangements pair the same symbol with the StoreHouse wordmark.",
+              "imageIndexes": [
+                2,
+                3
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Colour and background",
+              "description": "The original usage notes accompany the full-colour mark, followed by the two single-colour background treatments.",
+              "imageIndexes": [
+                4,
+                5,
+                6
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "The icon family",
+              "description": "The symbol appears in rounded-square icon treatments on white, black and green.",
+              "imageIndexes": [
+                7,
+                8,
+                9
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Room for the mark",
+              "description": "The original diagrams define the clear space around both logo lockups.",
+              "imageIndexes": [
+                11,
+                12
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Colour and typography",
+              "description": "Green and near-black form the core palette. The source guidelines name Arista Pro Alternate for commercial typography and Cabo Rounded for official typography.",
+              "imageIndexes": [
+                13,
+                14
+              ],
+              "layout": "grid",
+              "palette": true
+            },
+            {
+              "title": "The closing signature",
+              "description": "The original closing page returns to the symbol and its rounded geometry.",
+              "imageIndexes": [
+                15
+              ],
+              "layout": "wide"
+            }
+          ]
+        }
+      },
+      "publicUrl": "https://hboghdady.com/project.html?id=storehouse-brand-guidelines-2022",
+      "mediaPreparation": {
+        "assetDirectory": "portfolio/site/assets/projects/storehouse-brand-guidelines-2022/",
+        "galleryCount": 16,
+        "sourceFiles": 9,
+        "portfolioCoverCount": 1,
+        "images": [
+          {
+            "file": "01-logo-primary.webp",
+            "label": "Primary logo",
+            "source": "00.jpg",
+            "sourceDimensions": [
+              1600,
+              1600
+            ],
+            "crop": null,
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "bytes": 77340,
+            "losslessEncodingVerified": true,
+            "sha256": "d1639fb42b7e8c207891efb0bac8e3439b0634343699b8f8ed957d812e688122"
+          },
+          {
+            "file": "02-brand-book-opening.webp",
+            "label": "Original brand guidelines opening",
+            "source": "01.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": null,
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "bytes": 159442,
+            "losslessEncodingVerified": true,
+            "sha256": "b394417aacb7c482b2c33195d5f53b323a96a8cf4eefae0ce19df0207e84527e"
+          },
+          {
+            "file": "03-logo-vertical.webp",
+            "label": "Vertical logo lockup",
+            "source": "02.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              0,
+              0,
+              912,
+              1140
+            ],
+            "dimensions": [
+              912,
+              1140
+            ],
+            "bytes": 46992,
+            "losslessEncodingVerified": true,
+            "sha256": "6fd60395e29ea3ee249eb59e865551692db6a021f59c64137e910c9c57b6f8f2"
+          },
+          {
+            "file": "04-logo-horizontal.webp",
+            "label": "Horizontal logo lockup",
+            "source": "02.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              912,
+              0,
+              1824,
+              1140
+            ],
+            "dimensions": [
+              912,
+              1140
+            ],
+            "bytes": 38642,
+            "losslessEncodingVerified": true,
+            "sha256": "201344d4b8d128065fafb03bd45605328e86a12b95cdaf82c1512848414857b6"
+          },
+          {
+            "file": "05-logo-usage.webp",
+            "label": "Full-colour logo and original usage guidance",
+            "source": "03.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              0,
+              0,
+              1824,
+              570
+            ],
+            "dimensions": [
+              1824,
+              570
+            ],
+            "bytes": 123314,
+            "losslessEncodingVerified": true,
+            "sha256": "224ea15607eb83f5347f424fcb528adef8ab9861efe685aec92b01d7185f40ac"
+          },
+          {
+            "file": "06-logo-black-on-green.webp",
+            "label": "Black logo on green",
+            "source": "03.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              0,
+              570,
+              912,
+              1140
+            ],
+            "dimensions": [
+              912,
+              570
+            ],
+            "bytes": 51164,
+            "losslessEncodingVerified": true,
+            "sha256": "f300c0b7a06869a41861582e0237c187cd656eaa933bb19cc19a79c3370f72f2"
+          },
+          {
+            "file": "07-logo-green-on-black.webp",
+            "label": "Green logo on black",
+            "source": "03.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              912,
+              570,
+              1824,
+              1140
+            ],
+            "dimensions": [
+              912,
+              570
+            ],
+            "bytes": 50076,
+            "losslessEncodingVerified": true,
+            "sha256": "4f801819cf2f38dab3f5f5eb20961a241e01a1e048476dca0296161cc84151b3"
+          },
+          {
+            "file": "08-icon-white.webp",
+            "label": "Icon on white",
+            "source": "04.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              650,
+              50,
+              1174,
+              555
+            ],
+            "dimensions": [
+              524,
+              505
+            ],
+            "bytes": 35560,
+            "losslessEncodingVerified": true,
+            "sha256": "2cd727ed689840fda9042891941f3880e83a5fd086258e01b5026bf1be87549a"
+          },
+          {
+            "file": "09-icon-black.webp",
+            "label": "Icon on black",
+            "source": "04.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              180,
+              550,
+              700,
+              1060
+            ],
+            "dimensions": [
+              520,
+              510
+            ],
+            "bytes": 35440,
+            "losslessEncodingVerified": true,
+            "sha256": "040c9b994c5954642f4d601e1f28ef19f87bc76b2c0bdbd0ef9195ec8284bceb"
+          },
+          {
+            "file": "10-icon-green.webp",
+            "label": "Icon on green",
+            "source": "04.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              1124,
+              550,
+              1644,
+              1060
+            ],
+            "dimensions": [
+              520,
+              510
+            ],
+            "bytes": 38720,
+            "losslessEncodingVerified": true,
+            "sha256": "4376390e5532cdfb182e6ae248005b5c98b6e7eafc0d0d9e99844c1715a1e3d5"
+          },
+          {
+            "file": "11-logo-construction.webp",
+            "label": "SH monogram construction and rounded wordmark",
+            "source": "05.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              0,
+              0,
+              1824,
+              1140
+            ],
+            "dimensions": [
+              1824,
+              1140
+            ],
+            "bytes": 168124,
+            "losslessEncodingVerified": true,
+            "sha256": "404339de1962d788f265c174742739b0391493a5350076633ac22928e2c0008f"
+          },
+          {
+            "file": "12-safe-zone-vertical.webp",
+            "label": "Vertical logo clear space",
+            "source": "06.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              0,
+              0,
+              912,
+              1140
+            ],
+            "dimensions": [
+              912,
+              1140
+            ],
+            "bytes": 59948,
+            "losslessEncodingVerified": true,
+            "sha256": "2b621f0c089fe333d3314355bc05c6c3582d94ce1ad556a1d57ab2dbde15dc43"
+          },
+          {
+            "file": "13-safe-zone-horizontal.webp",
+            "label": "Horizontal logo clear space",
+            "source": "06.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              912,
+              0,
+              1824,
+              1140
+            ],
+            "dimensions": [
+              912,
+              1140
+            ],
+            "bytes": 51054,
+            "losslessEncodingVerified": true,
+            "sha256": "86d5d161e46cd4d3106bd5c035124c90f244d4431793141516f45c91e461a179"
+          },
+          {
+            "file": "14-typography.webp",
+            "label": "Arista Pro Alternate and Cabo Rounded typography",
+            "source": "07.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              0,
+              0,
+              912,
+              1140
+            ],
+            "dimensions": [
+              912,
+              1140
+            ],
+            "bytes": 160748,
+            "losslessEncodingVerified": true,
+            "sha256": "fd89b4e0d24e572560ab362515a0b303f364454c5ec92b2b780bee9b4f8f1abf"
+          },
+          {
+            "file": "15-colour-palette.webp",
+            "label": "Original green and near-black colour specifications",
+            "source": "07.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": [
+              912,
+              0,
+              1824,
+              1140
+            ],
+            "dimensions": [
+              912,
+              1140
+            ],
+            "bytes": 44024,
+            "losslessEncodingVerified": true,
+            "sha256": "bdf27ed861d8c2f20fc6cbe347200ace04eba65a9139a3c98e41a8696ff37ffb"
+          },
+          {
+            "file": "16-brand-book-closing.webp",
+            "label": "Original brand book closing",
+            "source": "08.jpg",
+            "sourceDimensions": [
+              1824,
+              1368
+            ],
+            "crop": null,
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "bytes": 195810,
+            "losslessEncodingVerified": true,
+            "sha256": "4d287ff4a2d2bb0d7b26b83eb7d02b0ee3c41e71bbe366f8c2f4655363713edd"
+          }
+        ],
+        "processing": "Original JPEG artwork split into complete panels and encoded as lossless WebP. No upscaling or recolouring.",
+        "cover": {
+          "file": "00-project-cover.webp",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "bytes": 59594,
+          "sha256": "58f32464563c1bec0f7308eb4ca960e8fc4ea3d48635b1308492a46858bfbfec",
+          "processing": "Portfolio cover generated from the owner-supplied StoreHouse logo and brand opening; gallery artwork uses only original source panels."
+        }
       }
     },
     {

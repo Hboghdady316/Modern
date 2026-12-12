@@ -69,6 +69,13 @@ test('brand chapters reject missing artwork, unsafe colours and unsupported layo
     project.brandBook.palette[0].colour = '#f38ba0';
     project.brandBook.chapters[0].layout = 'unsafe-layout';
     assert.throws(() => validateContent(content), /layout/);
+    project.brandBook.chapters[0].layout = 'wide';
+    project.brandBook.theme = { background: '#f4f7f1', heading: '#24691b' };
+    assert.doesNotThrow(() => validateContent(content));
+    project.brandBook.theme.heading = 'url(https://example.com/pixel)';
+    assert.throws(() => validateContent(content), /six-digit hex/);
+    project.brandBook.theme = { unknown: '#ffffff' };
+    assert.throws(() => validateContent(content), /theme colour/);
 });
 
 test('owner sign-in, drafts, publishing, private media, recovery and inbox delivery', async t => {

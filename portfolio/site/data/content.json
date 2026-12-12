@@ -679,6 +679,167 @@
               }
             ]
           }
+        },
+        {
+          "id": "storehouse-brand-guidelines-2022",
+          "title": "StoreHouse: Brand Guidelines",
+          "platform": "Brand Guidelines",
+          "format": "Brand Guidelines",
+          "description": "A green and near-black identity built around an interlocking SH monogram and a rounded wordmark. The brand guidelines define logo lockups, colour treatments, app-style icons, clear space and typography.",
+          "client": "StoreHouse",
+          "year": "2022",
+          "industry": "",
+          "context": "Official StoreHouse brand guidelines, 2022.",
+          "objective": "",
+          "audience": "",
+          "role": "Logo and brand guidelines design",
+          "approach": "The SH initials form a linked, curved symbol. Rounded lettering carries the same visual character into the wordmark, while a two-colour palette supports vertical, horizontal and icon treatments.",
+          "outcomes": "",
+          "deliverables": "Primary logo, vertical and horizontal lockups, colour variants, icon treatments, logo construction, clear-space rules, typography and colour guidelines.",
+          "credits": "Design: Haitham Boghdady",
+          "image": "../assets/projects/storehouse-brand-guidelines-2022/00-project-cover.webp",
+          "alt": "StoreHouse green interlocking SH symbol and black rounded wordmark with a bold Brand Guidelines label",
+          "caption": "Logo system, icons, clear space, colour and typography guidelines.",
+          "galleryImages": [
+            "../assets/projects/storehouse-brand-guidelines-2022/01-logo-primary.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/02-brand-book-opening.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/03-logo-vertical.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/04-logo-horizontal.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/05-logo-usage.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/06-logo-black-on-green.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/07-logo-green-on-black.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/08-icon-white.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/09-icon-black.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/10-icon-green.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/11-logo-construction.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/12-safe-zone-vertical.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/13-safe-zone-horizontal.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/14-typography.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/15-colour-palette.webp",
+            "../assets/projects/storehouse-brand-guidelines-2022/16-brand-book-closing.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [],
+          "featuredOrder": 12,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": "",
+          "brandBook": {
+            "headline": "An SH monogram with a rounded character",
+            "introduction": "The interlocking SH symbol and curved wordmark establish the StoreHouse identity. Its brand book defines how the same mark appears across lockups, coloured backgrounds and icons, with clear-space and typography guidance.",
+            "masterIndex": 0,
+            "captions": [
+              "Primary logo",
+              "Original brand guidelines opening",
+              "Vertical logo lockup",
+              "Horizontal logo lockup",
+              "Full-colour logo and original usage guidance",
+              "Black logo on green",
+              "Green logo on black",
+              "Icon on white",
+              "Icon on black",
+              "Icon on green",
+              "SH monogram construction and rounded wordmark",
+              "Vertical logo clear space",
+              "Horizontal logo clear space",
+              "Arista Pro Alternate and Cabo Rounded typography",
+              "Original green and near-black colour specifications",
+              "Original brand book closing"
+            ],
+            "palette": [
+              {
+                "name": "Green",
+                "colour": "#45a638"
+              },
+              {
+                "name": "Near-black",
+                "colour": "#1a1a1a"
+              }
+            ],
+            "typeface": "Arista Pro Alternate (commercial); Cabo Rounded (official)",
+            "theme": {
+              "background": "#f4f7f1",
+              "text": "#1a1a1a",
+              "heading": "#24691b",
+              "copy": "#384334",
+              "border": "#c5d5c0"
+            },
+            "chapters": [
+              {
+                "title": "The brand book",
+                "description": "The original opening introduces the green and near-black visual system.",
+                "imageIndexes": [
+                  1
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "From initials to symbol",
+                "description": "The original construction diagram connects the SH initials to the interlocking monogram and explains the rounded lettering.",
+                "imageIndexes": [
+                  10
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Two logo lockups",
+                "description": "Vertical and horizontal arrangements pair the same symbol with the StoreHouse wordmark.",
+                "imageIndexes": [
+                  2,
+                  3
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Colour and background",
+                "description": "The original usage notes accompany the full-colour mark, followed by the two single-colour background treatments.",
+                "imageIndexes": [
+                  4,
+                  5,
+                  6
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The icon family",
+                "description": "The symbol appears in rounded-square icon treatments on white, black and green.",
+                "imageIndexes": [
+                  7,
+                  8,
+                  9
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Room for the mark",
+                "description": "The original diagrams define the clear space around both logo lockups.",
+                "imageIndexes": [
+                  11,
+                  12
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Colour and typography",
+                "description": "Green and near-black form the core palette. The source guidelines name Arista Pro Alternate for commercial typography and Cabo Rounded for official typography.",
+                "imageIndexes": [
+                  13,
+                  14
+                ],
+                "layout": "grid",
+                "palette": true
+              },
+              {
+                "title": "The closing signature",
+                "description": "The original closing page returns to the symbol and its rounded geometry.",
+                "imageIndexes": [
+                  15
+                ],
+                "layout": "wide"
+              }
+            ]
+          }
         }
       ],
       "visible": true
