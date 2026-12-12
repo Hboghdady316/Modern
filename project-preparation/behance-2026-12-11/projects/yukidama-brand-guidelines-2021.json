@@ -1,53 +1,577 @@
 {
   "sequence": 10,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "logos-branding",
   "categoryName": "Logos & Branding",
   "source": {
     "behanceId": "227701927",
     "url": "https://www.behance.net/gallery/227701927/YUKIDAMA-Logo-Brand-Guidelines-(Official)-2021",
     "titleFromUrl": "YUKIDAMA Logo Brand Guidelines (Official) 2021",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "Eleven original JPEGs supplied by the owner and visually reviewed: primary logo and ten brand book pages.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed logo and brand guidelines with menu, uniforms and packaging applications."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "عرض الشعار ودليل الهوية بالكامل",
+  "missing": [],
+  "requestedMedia": "مكتمل: غلاف المشروع و١٨ صورة للشعار ودليل الهوية والتطبيقات",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Original artwork supplied by the owner. Composite logo, pattern and uniform pages were separated into individual panels without redrawing or recolouring.",
+    "Shared menu, apron, pouch and kraft bag mockup scenes remain intact.",
+    "Eighteen gallery images were resized for the web and encoded as lossless WebP. Decoded outputs match the prepared resized pixels; they are not native-size copies.",
+    "The portfolio cover combines the supplied logo and packaging mockup. No generated artwork was used.",
+    "Palette values and Big Noodle Titling Regular are taken from the supplied guidelines. The original name explanation is reproduced as artwork, without repeating its linguistic labels as editorial claims.",
+    "The year 2021 follows the owner-supplied original project title."
   ],
   "project": {
     "id": "yukidama-brand-guidelines-2021",
     "title": "YUKIDAMA: Logo & Brand Guidelines",
     "platform": "Brand Guidelines",
     "format": "Logo & Brand Guidelines",
-    "description": "Logo and brand guidelines for YUKIDAMA.",
+    "description": "A Japanese-inspired dessert identity built around a soft-serve emblem, a pastel colour palette and a family of food icons. The brand book brings the logo, typography and patterns into menus, uniforms and packaging.",
     "client": "YUKIDAMA",
     "year": "2021",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "industry": "Desserts & Ice Cream",
+    "context": "Official YUKIDAMA identity and brand guidelines, 2021.",
     "objective": "",
     "audience": "",
-    "role": "Logo and brand guidelines design",
-    "approach": "",
+    "role": "Logo, brand guidelines, packaging and print application design",
+    "approach": "A soft-serve cone and condensed wordmark anchor the identity. Pink and aqua lead the palette, supported by blush, mint and cream. Mochi, dango, taiyaki and soft-serve icons extend the system into a repeat pattern.",
     "outcomes": "",
-    "deliverables": "Logo and brand guideline presentation",
+    "deliverables": "Primary and monochrome logos, four badge colourways, colour and typography guidelines, repeat patterns, menu, apron and staff uniform mockups, Mochi Bites pouches and kraft bags.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/yukidama-brand-guidelines-2021/00-project-cover.webp",
+    "alt": "YUKIDAMA pastel soft-serve logo beside aqua and pink Mochi Bites packaging",
+    "caption": "Logo and brand guidelines with menu, uniform and packaging applications.",
+    "galleryImages": [
+      "../assets/projects/yukidama-brand-guidelines-2021/01-logo-primary.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/02-brand-book-opening.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/03-logo-monochrome.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/04-name-explanation.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/05-logo-pattern-badge.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/06-logo-aqua.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/07-logo-pink.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/08-logo-mint.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/09-logo-blush.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/10-colour-type-guidelines.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/11-pattern-aqua.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/12-pattern-pink.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/13-menu-mockup.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/14-apron-colourways.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/15-uniform-pink.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/16-uniform-aqua.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/17-mochi-packaging.webp",
+      "../assets/projects/yukidama-brand-guidelines-2021/18-kraft-bag-mockup.webp"
+    ],
     "processImages": [],
-    "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "extraCategories": [
+      "printings"
+    ],
+    "featuredOrder": 11,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
-    "videoUrl": ""
+    "videoUrl": "",
+    "brandBook": {
+      "headline": "A soft-serve identity in pastel colour",
+      "introduction": "The cone emblem pairs with Japanese characters and a tall, condensed wordmark. A consistent palette and a repeat pattern of dessert icons carry the identity from the logo into everyday brand applications.",
+      "masterIndex": 0,
+      "captions": [
+        "Primary logo",
+        "Brand book opening",
+        "Monochrome logo",
+        "Original name explanation",
+        "Logo on the brand pattern",
+        "Aqua badge",
+        "Pink badge",
+        "Mint badge",
+        "Blush badge",
+        "Original colour and typography guidelines",
+        "Aqua dessert pattern",
+        "Pink dessert pattern",
+        "Menu clipboard mockup",
+        "Three apron colourways",
+        "Pink shirt and aqua apron",
+        "Aqua shirt and pink apron",
+        "Mochi Bites pouch packaging",
+        "Kraft takeaway bags"
+      ],
+      "palette": [
+        {
+          "name": "Pink",
+          "colour": "#f38ba0"
+        },
+        {
+          "name": "Aqua",
+          "colour": "#b5eaea"
+        },
+        {
+          "name": "Blush",
+          "colour": "#ffbcbc"
+        },
+        {
+          "name": "Mint",
+          "colour": "#edf6e5"
+        },
+        {
+          "name": "Cream",
+          "colour": "#fcf5e3"
+        }
+      ],
+      "typeface": "Big Noodle Titling Regular",
+      "chapters": [
+        {
+          "title": "The brand foundations",
+          "description": "The opening presentation and original name explanation introduce the identity.",
+          "imageIndexes": [
+            1,
+            3
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The logo system",
+          "description": "The monochrome mark and patterned badge establish two core treatments.",
+          "imageIndexes": [
+            2,
+            4
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "The colour family",
+          "description": "Four badge colourways keep the same emblem and lettering across the pastel palette.",
+          "imageIndexes": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "layout": "logos"
+        },
+        {
+          "title": "Colour and typography",
+          "description": "Pink and aqua form the primary pair. Blush, mint and cream complete the supporting palette.",
+          "imageIndexes": [
+            9
+          ],
+          "layout": "wide",
+          "palette": true
+        },
+        {
+          "title": "Desserts become a pattern",
+          "description": "Mochi, dango, taiyaki and soft-serve icons repeat across two tonal colour treatments.",
+          "imageIndexes": [
+            10,
+            11
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "The menu and aprons",
+          "description": "The palette, logo badge and repeat pattern come together on the menu and three apron colourways.",
+          "imageIndexes": [
+            12,
+            13
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The staff uniform",
+          "description": "Pink and aqua reverse their roles across the two shirt and apron combinations.",
+          "imageIndexes": [
+            14,
+            15
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "The packaging",
+          "description": "Mochi Bites pouches carry the pastel system, while the kraft bags use a monochrome logo and icon pattern.",
+          "imageIndexes": [
+            16,
+            17
+          ],
+          "layout": "wide"
+        }
+      ]
+    }
+  },
+  "publicUrl": "https://hboghdady.com/project.html?id=yukidama-brand-guidelines-2021",
+  "mediaPreparation": {
+    "assetDirectory": "portfolio/site/assets/projects/yukidama-brand-guidelines-2021/",
+    "galleryCount": 18,
+    "sourceFiles": 11,
+    "portfolioCoverCount": 1,
+    "images": [
+      {
+        "file": "01-logo-primary.webp",
+        "label": "Primary logo",
+        "source": "YUKIDAMA Logo 1.0-01.jpg",
+        "sourceDimensions": [
+          6250,
+          6250
+        ],
+        "crop": null,
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "bytes": 48050,
+        "losslessEncodingVerified": true,
+        "sha256": "a82e9d17132cac769be34efdb5bff1ffb00027b576d95f9143dc5a500403fb77"
+      },
+      {
+        "file": "02-brand-book-opening.webp",
+        "label": "Brand book opening",
+        "source": "YUKIDAMA Brand Book 1.0-01.jpg",
+        "sourceDimensions": [
+          7085,
+          5314
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 1847536,
+        "losslessEncodingVerified": true,
+        "sha256": "25680dc7c43c6b0295974dd56e8e01048649bf1ef88fd16c52052bc35dccd946"
+      },
+      {
+        "file": "03-logo-monochrome.webp",
+        "label": "Monochrome logo",
+        "source": "YUKIDAMA Brand Book 1.0-02.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          7084,
+          3542
+        ],
+        "dimensions": [
+          2000,
+          1000
+        ],
+        "bytes": 41392,
+        "losslessEncodingVerified": true,
+        "sha256": "29ed562fd513443ef41ca5aab6ea9512f0430d355b81447f5fa194eab13a7e49"
+      },
+      {
+        "file": "04-name-explanation.webp",
+        "label": "Name explanation from the original brand book",
+        "source": "YUKIDAMA Brand Book 1.0-02.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          3543,
+          7084,
+          5313
+        ],
+        "dimensions": [
+          2200,
+          550
+        ],
+        "bytes": 31174,
+        "losslessEncodingVerified": true,
+        "sha256": "c5f54f03da18b0e2dd21b54475c0ee312886bd4c8e4cd6830a841536f8f7b2ab"
+      },
+      {
+        "file": "05-logo-pattern-badge.webp",
+        "label": "Primary badge and dessert pattern",
+        "source": "YUKIDAMA Brand Book 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          7084,
+          3542
+        ],
+        "dimensions": [
+          2200,
+          1100
+        ],
+        "bytes": 219704,
+        "losslessEncodingVerified": true,
+        "sha256": "ff88061a55c7ca6fe5197f3076aaa3fed71bfde44b271751f7468f0db391b8b4"
+      },
+      {
+        "file": "06-logo-aqua.webp",
+        "label": "Aqua badge",
+        "source": "YUKIDAMA Brand Book 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          3543,
+          1771,
+          5314
+        ],
+        "dimensions": [
+          1500,
+          1500
+        ],
+        "bytes": 100820,
+        "losslessEncodingVerified": true,
+        "sha256": "98056030ad9f7e80bab14f9a34cfee2d4e3d01e2873252845b7b58413dc47434"
+      },
+      {
+        "file": "07-logo-pink.webp",
+        "label": "Pink badge",
+        "source": "YUKIDAMA Brand Book 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          1771,
+          3543,
+          3542,
+          5314
+        ],
+        "dimensions": [
+          1500,
+          1500
+        ],
+        "bytes": 100820,
+        "losslessEncodingVerified": true,
+        "sha256": "f4a1e8c68d7d838fdb4f881d4b5ff6f70fed3277b10c5b490ac01dbb16890e4c"
+      },
+      {
+        "file": "08-logo-mint.webp",
+        "label": "Mint badge",
+        "source": "YUKIDAMA Brand Book 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          3543,
+          5313,
+          5314
+        ],
+        "dimensions": [
+          1500,
+          1500
+        ],
+        "bytes": 81986,
+        "losslessEncodingVerified": true,
+        "sha256": "60adf9f889ecdbc6929fe90089838d999a9a63df40719b19d888e8db16f02155"
+      },
+      {
+        "file": "09-logo-blush.webp",
+        "label": "Blush badge",
+        "source": "YUKIDAMA Brand Book 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          5313,
+          3543,
+          7084,
+          5314
+        ],
+        "dimensions": [
+          1500,
+          1500
+        ],
+        "bytes": 88520,
+        "losslessEncodingVerified": true,
+        "sha256": "fbf4b84103413a1300ff380a647de2cac6414ab1b1839a9f08f7fdc5f03012ff"
+      },
+      {
+        "file": "10-colour-type-guidelines.webp",
+        "label": "Colour palette and typography guidelines",
+        "source": "YUKIDAMA Brand Book 1.0-04.jpg",
+        "sourceDimensions": [
+          7085,
+          5314
+        ],
+        "crop": null,
+        "dimensions": [
+          2400,
+          1800
+        ],
+        "bytes": 200058,
+        "losslessEncodingVerified": true,
+        "sha256": "23ffabe8fa9bec1ec8cebc49a51d8aab1083e2d9039a16d6f1f88da1b6be89c4"
+      },
+      {
+        "file": "11-pattern-aqua.webp",
+        "label": "Dessert pattern on aqua",
+        "source": "YUKIDAMA Brand Book 1.0-05.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          3542,
+          5314
+        ],
+        "dimensions": [
+          1333,
+          2000
+        ],
+        "bytes": 222984,
+        "losslessEncodingVerified": true,
+        "sha256": "88672c94d8844be8425199c2cff45790f97b936aa80df12b0a79e0d90d21c517"
+      },
+      {
+        "file": "12-pattern-pink.webp",
+        "label": "Dessert pattern on pink",
+        "source": "YUKIDAMA Brand Book 1.0-05.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          0,
+          7084,
+          5314
+        ],
+        "dimensions": [
+          1333,
+          2000
+        ],
+        "bytes": 278938,
+        "losslessEncodingVerified": true,
+        "sha256": "5e264518d39461b2d940c44aad4ad7a101a2f683b7009ecd7100386cb0a74b38"
+      },
+      {
+        "file": "13-menu-mockup.webp",
+        "label": "Menu application",
+        "source": "YUKIDAMA Brand Book 1.0-06.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 1477508,
+        "losslessEncodingVerified": true,
+        "sha256": "cb260daae8046a0d067e77b9874ad707fe8a383b43897c80702461ec3fe474ca"
+      },
+      {
+        "file": "14-apron-colourways.webp",
+        "label": "Apron colourways",
+        "source": "YUKIDAMA Brand Book 1.0-07.jpg",
+        "sourceDimensions": [
+          7085,
+          5314
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 1126686,
+        "losslessEncodingVerified": true,
+        "sha256": "4308a770923fe283346b43dcef84fd369155375710aaa93692d907c19a71acdc"
+      },
+      {
+        "file": "15-uniform-pink.webp",
+        "label": "Pink uniform with aqua apron",
+        "source": "YUKIDAMA Brand Book 1.0-08.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          3522,
+          5314
+        ],
+        "dimensions": [
+          1326,
+          2000
+        ],
+        "bytes": 1135238,
+        "losslessEncodingVerified": true,
+        "sha256": "0e6b31ba660b9e984668ca85add8c45fa0a491eee60f2044d29d0857eee4809c"
+      },
+      {
+        "file": "16-uniform-aqua.webp",
+        "label": "Aqua uniform with pink apron",
+        "source": "YUKIDAMA Brand Book 1.0-08.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3522,
+          0,
+          7084,
+          5314
+        ],
+        "dimensions": [
+          1341,
+          2000
+        ],
+        "bytes": 1098328,
+        "losslessEncodingVerified": true,
+        "sha256": "e1ab908dc254c8f8a180119a3001baef9d56caebe1384c4ab90f3ee24329500f"
+      },
+      {
+        "file": "17-mochi-packaging.webp",
+        "label": "Mochi Bites packaging applications",
+        "source": "YUKIDAMA Brand Book 1.0-09.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 992844,
+        "losslessEncodingVerified": true,
+        "sha256": "be65fbbdccd4f71d4805dbeb1316cb49393d4d107a601a90a26d629fb742dbf4"
+      },
+      {
+        "file": "18-kraft-bag-mockup.webp",
+        "label": "Kraft bag application",
+        "source": "YUKIDAMA Brand Book 1.0-10.jpg",
+        "sourceDimensions": [
+          7085,
+          5313
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 1782182,
+        "losslessEncodingVerified": true,
+        "sha256": "0918f2e259427ba094a8fd2981b1947b708ec3fbec8464abb20aeddb56b1b8b2"
+      }
+    ],
+    "cover": {
+      "file": "00-project-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 239228
+    },
+    "processing": "Original artwork cropped at panel boundaries and resized for the web. WebP encoding is lossless against the prepared pixels. No logos or applications were generated, redrawn or recoloured."
   }
 }

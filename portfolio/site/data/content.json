@@ -505,6 +505,180 @@
               }
             ]
           }
+        },
+        {
+          "id": "yukidama-brand-guidelines-2021",
+          "title": "YUKIDAMA: Logo & Brand Guidelines",
+          "platform": "Brand Guidelines",
+          "format": "Logo & Brand Guidelines",
+          "description": "A Japanese-inspired dessert identity built around a soft-serve emblem, a pastel colour palette and a family of food icons. The brand book brings the logo, typography and patterns into menus, uniforms and packaging.",
+          "client": "YUKIDAMA",
+          "year": "2021",
+          "industry": "Desserts & Ice Cream",
+          "context": "Official YUKIDAMA identity and brand guidelines, 2021.",
+          "objective": "",
+          "audience": "",
+          "role": "Logo, brand guidelines, packaging and print application design",
+          "approach": "A soft-serve cone and condensed wordmark anchor the identity. Pink and aqua lead the palette, supported by blush, mint and cream. Mochi, dango, taiyaki and soft-serve icons extend the system into a repeat pattern.",
+          "outcomes": "",
+          "deliverables": "Primary and monochrome logos, four badge colourways, colour and typography guidelines, repeat patterns, menu, apron and staff uniform mockups, Mochi Bites pouches and kraft bags.",
+          "credits": "Design: Haitham Boghdady",
+          "image": "../assets/projects/yukidama-brand-guidelines-2021/00-project-cover.webp",
+          "alt": "YUKIDAMA pastel soft-serve logo beside aqua and pink Mochi Bites packaging",
+          "caption": "Logo and brand guidelines with menu, uniform and packaging applications.",
+          "galleryImages": [
+            "../assets/projects/yukidama-brand-guidelines-2021/01-logo-primary.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/02-brand-book-opening.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/03-logo-monochrome.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/04-name-explanation.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/05-logo-pattern-badge.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/06-logo-aqua.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/07-logo-pink.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/08-logo-mint.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/09-logo-blush.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/10-colour-type-guidelines.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/11-pattern-aqua.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/12-pattern-pink.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/13-menu-mockup.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/14-apron-colourways.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/15-uniform-pink.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/16-uniform-aqua.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/17-mochi-packaging.webp",
+            "../assets/projects/yukidama-brand-guidelines-2021/18-kraft-bag-mockup.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [
+            "printings"
+          ],
+          "featuredOrder": 11,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": "",
+          "brandBook": {
+            "headline": "A soft-serve identity in pastel colour",
+            "introduction": "The cone emblem pairs with Japanese characters and a tall, condensed wordmark. A consistent palette and a repeat pattern of dessert icons carry the identity from the logo into everyday brand applications.",
+            "masterIndex": 0,
+            "captions": [
+              "Primary logo",
+              "Brand book opening",
+              "Monochrome logo",
+              "Original name explanation",
+              "Logo on the brand pattern",
+              "Aqua badge",
+              "Pink badge",
+              "Mint badge",
+              "Blush badge",
+              "Original colour and typography guidelines",
+              "Aqua dessert pattern",
+              "Pink dessert pattern",
+              "Menu clipboard mockup",
+              "Three apron colourways",
+              "Pink shirt and aqua apron",
+              "Aqua shirt and pink apron",
+              "Mochi Bites pouch packaging",
+              "Kraft takeaway bags"
+            ],
+            "palette": [
+              {
+                "name": "Pink",
+                "colour": "#f38ba0"
+              },
+              {
+                "name": "Aqua",
+                "colour": "#b5eaea"
+              },
+              {
+                "name": "Blush",
+                "colour": "#ffbcbc"
+              },
+              {
+                "name": "Mint",
+                "colour": "#edf6e5"
+              },
+              {
+                "name": "Cream",
+                "colour": "#fcf5e3"
+              }
+            ],
+            "typeface": "Big Noodle Titling Regular",
+            "chapters": [
+              {
+                "title": "The brand foundations",
+                "description": "The opening presentation and original name explanation introduce the identity.",
+                "imageIndexes": [
+                  1,
+                  3
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The logo system",
+                "description": "The monochrome mark and patterned badge establish two core treatments.",
+                "imageIndexes": [
+                  2,
+                  4
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "The colour family",
+                "description": "Four badge colourways keep the same emblem and lettering across the pastel palette.",
+                "imageIndexes": [
+                  5,
+                  6,
+                  7,
+                  8
+                ],
+                "layout": "logos"
+              },
+              {
+                "title": "Colour and typography",
+                "description": "Pink and aqua form the primary pair. Blush, mint and cream complete the supporting palette.",
+                "imageIndexes": [
+                  9
+                ],
+                "layout": "wide",
+                "palette": true
+              },
+              {
+                "title": "Desserts become a pattern",
+                "description": "Mochi, dango, taiyaki and soft-serve icons repeat across two tonal colour treatments.",
+                "imageIndexes": [
+                  10,
+                  11
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "The menu and aprons",
+                "description": "The palette, logo badge and repeat pattern come together on the menu and three apron colourways.",
+                "imageIndexes": [
+                  12,
+                  13
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The staff uniform",
+                "description": "Pink and aqua reverse their roles across the two shirt and apron combinations.",
+                "imageIndexes": [
+                  14,
+                  15
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "The packaging",
+                "description": "Mochi Bites pouches carry the pastel system, while the kraft bags use a monochrome logo and icon pattern.",
+                "imageIndexes": [
+                  16,
+                  17
+                ],
+                "layout": "wide"
+              }
+            ]
+          }
         }
       ],
       "visible": true

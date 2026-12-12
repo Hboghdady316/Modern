@@ -123,6 +123,34 @@ export function validateContent(input) {
                 list(project[key], key, 30);
                 project[key].forEach(value => url(value, key, 'image'));
             }
+            if (project.brandBook !== undefined) {
+                const book = project.brandBook;
+                if (!book || typeof book !== 'object' || Array.isArray(book)) fail('Invalid brand presentation.');
+                string(book.headline, 'Brand headline', 300, true);
+                string(book.introduction, 'Brand introduction', 2000, true);
+                string(book.typeface, 'Brand typeface', 200, true);
+                const imageIndex = value => {
+                    if (!Number.isInteger(value) || value < 0 || value >= (project.galleryImages?.length || 0)) fail('Brand artwork must reference a gallery image.');
+                };
+                imageIndex(book.masterIndex);
+                strings(book.captions, 'Brand artwork captions');
+                if (book.captions.length !== project.galleryImages.length) fail('Provide a caption for every brand image.');
+                list(book.palette, 'Brand palette', 8);
+                for (const colour of book.palette) {
+                    string(colour.name, 'Brand colour name', 100, true);
+                    if (typeof colour.colour !== 'string' || !/^#[0-9a-f]{6}$/i.test(colour.colour)) fail('Brand colours must use six-digit hex values.');
+                }
+                list(book.chapters, 'Brand chapters', 16);
+                if (!book.chapters.length) fail('Include at least one brand chapter.');
+                for (const chapter of book.chapters) {
+                    string(chapter.title, 'Brand chapter title', 200, true);
+                    string(chapter.description, 'Brand chapter description', 2000);
+                    if (!['grid', 'wide', 'logos'].includes(chapter.layout)) fail('Invalid brand chapter layout.');
+                    if (chapter.palette !== undefined) bool(chapter.palette, 'Brand chapter palette');
+                    list(chapter.imageIndexes, 'Brand chapter images', 30);
+                    chapter.imageIndexes.forEach(imageIndex);
+                }
+            }
             if (project.captions !== undefined) url(project.captions, 'Video captions', 'image');
             if (project.flavourSystem !== undefined) {
                 const system = project.flavourSystem;

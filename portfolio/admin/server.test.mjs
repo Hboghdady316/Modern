@@ -50,6 +50,27 @@ test('flavour presentations use existing artwork and bounded colour palettes', (
     assert.throws(() => validateContent(content), /six-digit hex/);
 });
 
+test('brand chapters reject missing artwork, unsafe colours and unsupported layouts', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.galleryImages = ['../assets/placeholder.svg'];
+    project.brandBook = {
+        headline: 'A dessert identity', introduction: 'Logo and applications.', masterIndex: 0,
+        typeface: 'Example Regular', captions: ['Primary logo'],
+        palette: [{ name: 'Pink', colour: '#f38ba0' }],
+        chapters: [{ title: 'Logo', description: '', imageIndexes: [0], layout: 'wide' }],
+    };
+    assert.doesNotThrow(() => validateContent(content));
+    project.brandBook.chapters[0].imageIndexes = [1];
+    assert.throws(() => validateContent(content), /reference a gallery image/);
+    project.brandBook.chapters[0].imageIndexes = [0];
+    project.brandBook.palette[0].colour = 'url(https://example.com/pixel)';
+    assert.throws(() => validateContent(content), /six-digit hex/);
+    project.brandBook.palette[0].colour = '#f38ba0';
+    project.brandBook.chapters[0].layout = 'unsafe-layout';
+    assert.throws(() => validateContent(content), /layout/);
+});
+
 test('owner sign-in, drafts, publishing, private media, recovery and inbox delivery', async t => {
     const root = await mkdtemp(path.join(tmpdir(), 'galaxy-admin-test-'));
     await mkdir(path.join(root, 'portfolio/site/data'), { recursive: true });
