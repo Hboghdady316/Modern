@@ -8,9 +8,9 @@
   "galleryPreparation": "Follow baabyy.com: extract separate panels from composite presentations without changing original artwork, use web-optimized local assets, select a real cover, preserve panel order, and use the existing gallery viewer with mobile swipes.",
   "counts": {
     "total": 17,
-    "published": 5,
+    "published": 6,
     "publishable": 0,
-    "awaitingArtwork": 12
+    "awaitingArtwork": 11
   },
   "projects": [
     {
@@ -856,56 +856,317 @@
     },
     {
       "sequence": 6,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "magazines-catalogues",
       "categoryName": "Magazines & Catalogues",
       "source": {
         "behanceId": "227700915",
         "url": "https://www.behance.net/gallery/227700915/Beyoot-Furniture-Catalogue-Layout-(Official)-2019",
         "titleFromUrl": "Beyoot Furniture Catalogue Layout (Official) 2019",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "24 original catalogue cover and divider images supplied by the owner and visually reviewed. Owner confirmed the contribution scope and authorized creation of a portfolio cover followed by publication.",
         "officialStatus": "official",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed catalogue cover and divider work from supplied artwork and owner description."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "غلاف الكتالوج والصفحات أو ملف PDF",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر المشروع و٢٤ صورة أصلية للغلافين والفواصل",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented."
+        "Owner explicitly identified the contribution as catalogue cover and section divider design. Public title, role, description and credits reflect this scope, with no claim to full catalogue layout, logo design, furniture design or photography.",
+        "24 original images supplied: front cover, back cover and 22 section dividers. The first supplied cover remains the first gallery image; all originals retain supplied order.",
+        "A separate portfolio cover was generated from the brand mark in the first supplied image. Owner explicitly instructed creation followed by publication without a separate approval step.",
+        "All WebP exports preserve decoded RGB pixels and source dimensions. Original catalogue artwork was not generated, redrawn, cropped or recoloured.",
+        "The owner-supplied portfolio title lists 2019, retained in the project year and ID. The original back-cover artwork carries a 2017 copyright; this is not treated as independent proof of the design year. The newly generated cover intentionally has no date."
       ],
       "project": {
         "id": "beyoot-furniture-catalogue-2019",
-        "title": "Beyoot Furniture: Catalogue Layout",
+        "title": "Beyoot Furniture: Catalogue Cover & Dividers",
         "platform": "Catalogues",
-        "format": "Furniture Catalogue",
-        "description": "Furniture catalogue layout for Beyoot Furniture.",
+        "format": "Catalogue Cover & Section Dividers",
+        "description": "Catalogue cover and section divider designs for Beyoot Furniture. The presentation includes front and back cover artwork and 22 dividers for seating, tables, storage, bedrooms and living spaces.",
         "client": "Beyoot Furniture",
         "year": "2019",
-        "industry": "",
-        "context": "Official project, as labelled in the original portfolio title.",
+        "industry": "Furniture",
+        "context": "Selected cover and section divider work for the Beyoot Furniture catalogue.",
         "objective": "",
         "audience": "",
-        "role": "Catalogue layout design",
-        "approach": "",
+        "role": "Catalogue cover and section divider design",
+        "approach": "Furniture photographs are paired with enlarged, blurred background versions, charcoal footer panels, white serif category labels and a muted olive rule. The covers use the existing Beyoot wordmark and furniture imagery.",
         "outcomes": "",
-        "deliverables": "Catalogue layout and pages",
-        "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "deliverables": "Front cover, back cover, 22 catalogue section dividers and a portfolio project cover.",
+        "credits": "Catalogue cover and section divider design: Haitham Boghdady",
+        "image": "../assets/projects/beyoot-furniture-catalogue-2019/00-project-cover.webp",
+        "alt": "Beyoot Furniture portfolio cover with the tall white wordmark and olive roof symbol on charcoal, labelled Catalogue Cover & Dividers.",
+        "caption": "Beyoot Furniture: Catalogue Cover & Dividers",
+        "galleryImages": [
+          "../assets/projects/beyoot-furniture-catalogue-2019/01-catalogue-front-cover.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/02-catalogue-back-cover.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/03-sofa.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/04-l-shape-sofa.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/05-chaise-lounge.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/06-lounge-chair.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/07-accent-chair.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/08-dining-chair.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/09-ottoman.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/10-coffee-table.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/11-side-table.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/12-dining-table.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/13-tv-unit.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/14-buffet.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/15-cabinet.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/16-bed.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/17-nightstand.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/18-dresser.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/19-mirror.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/20-dining-room.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/21-salons.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/22-living-room.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/23-bedroom.webp",
+          "../assets/projects/beyoot-furniture-catalogue-2019/24-closet.webp"
+        ],
         "processImages": [],
         "extraCategories": [],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 7,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
         "videoUrl": ""
-      }
+      },
+      "media": {
+        "assetDirectory": "portfolio/site/assets/projects/beyoot-furniture-catalogue-2019/",
+        "galleryCount": 24,
+        "catalogueCoverCount": 2,
+        "sectionDividerCount": 22,
+        "portfolioCoverCount": 1,
+        "imagesLossless": true,
+        "publicationAuthorization": "Owner requested a new cover followed directly by publication.",
+        "images": [
+          {
+            "file": "00-project-cover.webp",
+            "dimensions": [
+              1672,
+              941
+            ],
+            "sha256": "714abb47cdc63a623ed4c9be6f18c45e85549e2b99ca1a2fd82a7ffa786f3be1",
+            "sourceSha256": "028654f2f05856498b91d47914006a8f1017c0c949b1205c5e77e8bcf8f310bb"
+          },
+          {
+            "file": "01-catalogue-front-cover.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "bef308dbf50a539ab7dd93a9b5b355fd239de567e8b0385956a5b5359e857fee",
+            "sourceSha256": "610603f4570c705ebbc9cbed31c4f1d654b89fb38686541560a6a42979bfeda4"
+          },
+          {
+            "file": "02-catalogue-back-cover.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "f22aec305d872073d71c24622f21c56dae252fec160b9662fde444f80387c885",
+            "sourceSha256": "e306fe5b5e4694dd80c85d88fad2938259b1a2bd3c3f57311b6fa7a2e1c570e0"
+          },
+          {
+            "file": "03-sofa.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "c4e9f3d6d11b18db0a76f66faa06dd466e0f14a64e01cbcb676b8b161b180912",
+            "sourceSha256": "5c0af4729f952e8d6eb921f53eface1162436be63eff0fa656104fa6df57b539"
+          },
+          {
+            "file": "04-l-shape-sofa.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "da1d67b846b51db7b75a030b60178d97b1ce0802c4071628394cd8ec6bbbf4c8",
+            "sourceSha256": "0e0c9751809c3a5247d1d26586b469c65aad53996b3ead87e6c01bfef3a95810"
+          },
+          {
+            "file": "05-chaise-lounge.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "0a91469bb5be9c73699a3ba247445ded0afa695728d5d8030cf92e13f130843a",
+            "sourceSha256": "6929977ac3dcebb4940a91e576621ab0f5d6bf30bbd8db1ef96848a152441415"
+          },
+          {
+            "file": "06-lounge-chair.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "1cdd5ae52e61731d14c1883b13b206fe227cbe975e4f5b46dcae87373580f8af",
+            "sourceSha256": "0f293001e51502a108bda759d896bd22268e8e459b1d21b21218034dca9cf765"
+          },
+          {
+            "file": "07-accent-chair.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "198bb2e48170c866e78bf563ef2bf3d63cfb28c96915aed63f81af563892d8b1",
+            "sourceSha256": "583d181b0b6508d040f46efbbf7635d0f77b6ca65808df87fcded6d738fce593"
+          },
+          {
+            "file": "08-dining-chair.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "3a48014fa7ba451780a97673bdd65ae0a5b6f253731354d73116f75e4079de1e",
+            "sourceSha256": "a404993bd127a7d12a38c772046485101d8a071ae12d34b79bfd3fa4ad501791"
+          },
+          {
+            "file": "09-ottoman.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "49c8678b061b80e1a289619ccb22f0c42e4c76fc7ab0a6e9194d43c405566607",
+            "sourceSha256": "7936b2c6f4bc4939f2d65353376cfb6ed3e5f9df64aa3c3e205cde519f77b06e"
+          },
+          {
+            "file": "10-coffee-table.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "6d831c6e5e0eaac02c85250f26469a4d3b31cdd3a5eb763182d15676ebbdd47b",
+            "sourceSha256": "15a1c0d50e329ba7a6112f9ba13f5b9741e0fa7eabd97541ab0f3b9fc8eeb3bd"
+          },
+          {
+            "file": "11-side-table.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "ee8d099f5c13fb856507b594db8e7f04657dd2822a094dc2569ded13669485aa",
+            "sourceSha256": "af375f30fe8c58c53248211b7eaf015e381efd5e787022ca085adb593e73ecf5"
+          },
+          {
+            "file": "12-dining-table.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "3979e3760b324f266751dcf19c4ca794ee0478866e2155367e323e8f78467e05",
+            "sourceSha256": "b4d9fa50d1342a40591db6d4e28df7c088fe28cfaaa2a8cdb876b02155ebdce4"
+          },
+          {
+            "file": "13-tv-unit.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "2635bbd02e3f7a82a86af8384e29e1406255a4a01b7401c3e4ff5c2dd17bd81b",
+            "sourceSha256": "10767f91e265c48403c6ea699f24c437b331b0637854ca9093f0941f6a222cf2"
+          },
+          {
+            "file": "14-buffet.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "8a31f54ad827113a002f0d141a442f5912487dd9d34f0d9efd2c95f6143816db",
+            "sourceSha256": "8387bc1ef225e76c2f3a5356e0a17e16da533b78d581e1a0cb7c22dea7d164d0"
+          },
+          {
+            "file": "15-cabinet.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "c82e5f67eb05c2b4c28c509116e180b61210d95874b370e3d2574f6362bc2a29",
+            "sourceSha256": "e77bd4de13a853d1cf3bf5863196a6a6f1922e1923c4c64d5d1a923c950c9440"
+          },
+          {
+            "file": "16-bed.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "28ebf41b4376ff68bfe6f61d554b1ad81d1b5f8145a605f5f1044e0fba9b4f97",
+            "sourceSha256": "8bc39691bd10d40d65d3c954d84c679a58b4e46e8c91f93bd3f2d14301468409"
+          },
+          {
+            "file": "17-nightstand.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "a83fa80721359c73ffc6b81b2c6747eabbcddecd0bdd0fff12269ca2ad85ded7",
+            "sourceSha256": "380d7c9c638a48a8dbc3caf0de5410f0dcf394c836b2625953ed5e27977d2f9c"
+          },
+          {
+            "file": "18-dresser.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "cc5e4f516aa0da01d369deb7145a6d0bfcd3d3d1bad962f8821132cba02ac7df",
+            "sourceSha256": "1c8833ca5e446bcc4ed00a796d1e60c860f48b5219f270d3094fa5b746f0b079"
+          },
+          {
+            "file": "19-mirror.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "1cf3e0a78a702527ab3814dddf195cd8201542061aef352d32707d556a49637c",
+            "sourceSha256": "a588b44312ab2ae070f2849b846d34476f695041e451f4cab89a47c6e69acff4"
+          },
+          {
+            "file": "20-dining-room.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "d25b5eb55c9f48c0242be032cd8d4dcd15a83c53d7d9b32efb1d684829652ce3",
+            "sourceSha256": "740140ec317cf4090a31df6bf8dee7295d15bc0685b17fee3c4fd0345b165061"
+          },
+          {
+            "file": "21-salons.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "2da92aa7fb783d4241d0ebbaf8567fcdb7279d4a64686e19472471b188f79f87",
+            "sourceSha256": "18247acb6cba59fc3ac2671908dcf83e292fc840ac137e56e0b4768b3eaa8463"
+          },
+          {
+            "file": "22-living-room.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "2b3bedde118d681cd1db1a44044746df1bf8a260a331934745c7b75018429a93",
+            "sourceSha256": "cbc28543abb9f7c5630f8f2e74d8db23c0cc5caa261ed6845356bc9c3cd59a6b"
+          },
+          {
+            "file": "23-bedroom.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "635bb4ad6559866d909aa218fcc86ae53c6fa132bcb09739e150adc75f006408",
+            "sourceSha256": "582b74882d6000d5a027633bce6b12eafd4d7653aa73409c270ab951e1ced7be"
+          },
+          {
+            "file": "24-closet.webp",
+            "dimensions": [
+              1824,
+              1368
+            ],
+            "sha256": "19d4b7eca92cee7f09f4dd1638eb9963c2d05da814b410206d825c5be744138b",
+            "sourceSha256": "ff92058447650d97a653e463ae35e45aa7a7faeb326ff69894a06d4bf0400b07"
+          }
+        ]
+      },
+      "publicUrl": "https://hboghdady.com/project.html?id=beyoot-furniture-catalogue-2019"
     },
     {
       "sequence": 7,
