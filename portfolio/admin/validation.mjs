@@ -118,6 +118,18 @@ export function validateContent(input) {
             }
             bool(project.placeholder, 'Placeholder status');
             bool(project.visible, 'Project visibility');
+            if (project.videos !== undefined) {
+                list(project.videos, 'Project videos', 12);
+                for (const video of project.videos) {
+                    if (!video || typeof video !== 'object' || Array.isArray(video)) fail('Invalid project video.');
+                    string(video.title, 'Video title', 200, true);
+                    string(video.description, 'Video description', 2000);
+                    string(video.src, 'Video source', 2000, true);
+                    url(video.src, 'Video source', 'image');
+                    if (!/\.(mp4|webm)(?:[?#].*)?$/i.test(video.src)) fail('Project videos must use MP4 or WebM.');
+                    if (video.poster !== undefined) url(video.poster, 'Video poster', 'image');
+                }
+            }
             for (const key of ['galleryImages','processImages']) {
                 if (project[key] === undefined) continue;
                 list(project[key], key, key === 'galleryImages' ? 60 : 30);

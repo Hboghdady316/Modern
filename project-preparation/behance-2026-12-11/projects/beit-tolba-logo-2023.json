@@ -1,53 +1,874 @@
 {
   "sequence": 13,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "logos-branding",
   "categoryName": "Logos & Branding",
   "source": {
     "behanceId": "227702617",
     "url": "https://www.behance.net/gallery/227702617/Beit-Tolba-Logo-2023-(Official)",
     "titleFromUrl": "Beit Tolba Logo 2023 (Official)",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "Twenty-five original media files reviewed: seven identity/print JPEGs, thirteen additional JPEGs, one animated GIF and four silent MP4s. The second Qibla colourway was reviewed from the matching source folder.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed identity, print applications, branded accessories, social media and motion design. One shared project across four relevant collections."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "الشعار وعرضه الأصلي",
+  "missing": [],
+  "requestedMedia": "مكتمل: كوفر و٢٥ صورة وجيف متحرك ضمنها و٤ فيديوهات في مشروع موحد",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Preserved the owner’s sequence: logo, stamp, square stickers, Qibla stickers and restaurant meal mat, followed by the additional branded applications and social work.",
+    "Twenty-one original still/animated image sources and four new AI-generated sticker mockups form the 25-image gallery. Original designs remain whole; no original artwork redrawn or recoloured.",
+    "The original New Year GIF is copied byte-for-byte, retaining all 46 frames, its 5010 ms animation and loop setting. No static replacement.",
+    "All four MP4s were inspected with Video Understanding. They have no audio. Full durations and formats retained; native controls and posters selected at two seconds support playback without autoplay.",
+    "The 2025 square animation is encoded for web delivery at its original dimensions, 30 fps and duration using H.264 CRF 24. The other three videos retain their original bytes.",
+    "The 2023 source title dates the original identity. Supplied dated visuals extend the combined project through 2025; no unverified launch success or business outcome is claimed.",
+    "A separate portfolio cover and four sticker presentation mockups use built-in image_gen with supplied designs as references. They are distinguished from original supplied artwork.",
+    "Displayed palette sampled from the supplied primary logo artwork; no official colour specification sheet supplied."
   ],
   "project": {
     "id": "beit-tolba-logo-2023",
-    "title": "Beit Tolba: Logo Design",
-    "platform": "Logos",
-    "format": "Logo Design",
-    "description": "Logo design for Beit Tolba.",
+    "title": "Beit Tolba: Identity & Social Media",
+    "platform": "Visual Identity",
+    "format": "Identity, Print & Social Media",
+    "description": "A house-shaped Arabic logotype in brown and cream, carried across print applications, branded accessories and social media. The project combines the identity with opening announcements, seasonal greetings, solidarity artwork and four short animations.",
     "client": "Beit Tolba",
-    "year": "2023",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "year": "2023–2025",
+    "industry": "Hospitality",
+    "context": "Beit Tolba identity from 2023, with supplied print and social media applications through 2025.",
     "objective": "",
     "audience": "",
-    "role": "Logo design",
-    "approach": "",
+    "role": "Logo, print applications, social media design and motion graphics",
+    "approach": "A geometric Arabic mark forms a house silhouette and pairs with a Latin wordmark. Reversed brown and cream treatments establish the identity, while coastal imagery, seasonal illustration and animated typography adapt it to social formats.",
     "outcomes": "",
-    "deliverables": "Logo artwork and presentation",
+    "deliverables": "Logo, stamp mockup, two 10 x 10 cm sticker designs, two 10 x 15 cm Qibla direction stickers, A3 restaurant table mat, umbrella mockup, two profile cards, Facebook cover, opening announcements, seasonal and solidarity posts, one animated GIF and four motion posts and stories.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/beit-tolba-logo-2023/00-project-cover.webp",
+    "alt": "Beit Tolba brown house-shaped Arabic logo with branded umbrella and coastal artwork, labelled Identity & Social Media",
+    "caption": "One identity across print, branded applications, social posts and motion.",
+    "galleryImages": [
+      "../assets/projects/beit-tolba-logo-2023/01-logo-primary.webp",
+      "../assets/projects/beit-tolba-logo-2023/02-stamp-mockup.webp",
+      "../assets/projects/beit-tolba-logo-2023/03-square-sticker-cream-artwork.webp",
+      "../assets/projects/beit-tolba-logo-2023/04-square-sticker-cream-mockup.webp",
+      "../assets/projects/beit-tolba-logo-2023/05-square-sticker-brown-artwork.webp",
+      "../assets/projects/beit-tolba-logo-2023/06-square-sticker-brown-mockup.webp",
+      "../assets/projects/beit-tolba-logo-2023/07-qibla-cream-artwork.webp",
+      "../assets/projects/beit-tolba-logo-2023/08-qibla-cream-mockup.webp",
+      "../assets/projects/beit-tolba-logo-2023/09-qibla-brown-artwork.webp",
+      "../assets/projects/beit-tolba-logo-2023/10-qibla-brown-mockup.webp",
+      "../assets/projects/beit-tolba-logo-2023/11-restaurant-placemat.webp",
+      "../assets/projects/beit-tolba-logo-2023/12-umbrella-mockup.webp",
+      "../assets/projects/beit-tolba-logo-2023/13-profile-card-colour.webp",
+      "../assets/projects/beit-tolba-logo-2023/14-profile-card-monochrome.webp",
+      "../assets/projects/beit-tolba-logo-2023/15-facebook-cover.webp",
+      "../assets/projects/beit-tolba-logo-2023/16-nuweiba-coming-soon.webp",
+      "../assets/projects/beit-tolba-logo-2023/17-soft-opening-post.webp",
+      "../assets/projects/beit-tolba-logo-2023/18-eid-al-adha.webp",
+      "../assets/projects/beit-tolba-logo-2023/19-easter.webp",
+      "../assets/projects/beit-tolba-logo-2023/20-christmas.webp",
+      "../assets/projects/beit-tolba-logo-2023/21-new-year-facebook.gif",
+      "../assets/projects/beit-tolba-logo-2023/22-national-police-day.webp",
+      "../assets/projects/beit-tolba-logo-2023/23-palestine-portrait.webp",
+      "../assets/projects/beit-tolba-logo-2023/24-palestine-landscape.webp",
+      "../assets/projects/beit-tolba-logo-2023/25-syria.webp"
+    ],
     "processImages": [],
-    "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "extraCategories": [
+      "printings",
+      "social-media",
+      "videos"
+    ],
+    "featuredOrder": 14,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
-    "videoUrl": ""
+    "videoUrl": "",
+    "aiProcess": "AI-generated portfolio cover and four presentation mockups for the supplied square and Qibla sticker designs. Original supplied artwork is retained separately in the gallery. The supplied social designs, umbrella and stamp mockups, GIF and animations are the original work.",
+    "videos": [
+      {
+        "title": "New Year 2025 / Instagram post",
+        "description": "A square greeting with animated gold sparks and typography. Silent animation.",
+        "src": "../assets/projects/beit-tolba-logo-2023/motion-01-new-year-2025.mp4",
+        "poster": "../assets/projects/beit-tolba-logo-2023/motion-01-new-year-2025-poster.webp"
+      },
+      {
+        "title": "Coming soon in Dahab / Instagram story",
+        "description": "A vertical typographic announcement in the brown and cream identity. Silent animation.",
+        "src": "../assets/projects/beit-tolba-logo-2023/motion-02-dahab-story.mp4",
+        "poster": "../assets/projects/beit-tolba-logo-2023/motion-02-dahab-story-poster.webp"
+      },
+      {
+        "title": "New Year greeting / Facebook post",
+        "description": "Animated lettering and gold seasonal graphics. Silent animation.",
+        "src": "../assets/projects/beit-tolba-logo-2023/motion-03-new-year-facebook.mp4",
+        "poster": "../assets/projects/beit-tolba-logo-2023/motion-03-new-year-facebook-poster.webp"
+      },
+      {
+        "title": "Nuweiba soft opening / Instagram story",
+        "description": "A vertical opening announcement over the supplied coastal imagery. Silent animation.",
+        "src": "../assets/projects/beit-tolba-logo-2023/motion-04-soft-opening-story.mp4",
+        "poster": "../assets/projects/beit-tolba-logo-2023/motion-04-soft-opening-story-poster.webp"
+      }
+    ],
+    "brandBook": {
+      "headline": "A house-shaped identity, from print to social",
+      "introduction": "The geometric Arabic logo and Latin wordmark give Beit Tolba a recognisable house silhouette. Brown and cream connect the printed applications and branded accessories to opening announcements, seasonal graphics and short social animations.",
+      "masterIndex": 0,
+      "captions": [
+        "Primary logo",
+        "Original stamp mockup",
+        "Cream square sticker / Original 10 x 10 cm artwork",
+        "Cream square sticker / AI presentation mockup",
+        "Brown square sticker / Original 10 x 10 cm artwork",
+        "Brown square sticker / AI presentation mockup",
+        "Cream Qibla direction sticker / Original 10 x 15 cm artwork",
+        "Cream Qibla direction sticker / AI presentation mockup",
+        "Brown Qibla direction sticker / Original 10 x 15 cm artwork",
+        "Brown Qibla direction sticker / AI presentation mockup",
+        "Restaurant table meal mat / Original A3 artwork",
+        "Original branded umbrella mockup",
+        "Profile card with coloured social platform icons",
+        "Profile card with monochrome social platform icons",
+        "Coastal Facebook cover",
+        "Coming soon in Nuweiba / Facebook post",
+        "Nuweiba soft opening / Square post",
+        "Eid Al-Adha greeting / 2024",
+        "Easter greeting / 2024",
+        "Christmas greeting / 2024",
+        "New Year greeting / Original animated GIF",
+        "Egyptian National Police Day and Revolution Day / January 2025",
+        "Palestine solidarity / Portrait artwork",
+        "Palestine solidarity / Landscape artwork",
+        "Syria solidarity artwork"
+      ],
+      "palette": [
+        {
+          "name": "Brown",
+          "colour": "#3c2922"
+        },
+        {
+          "name": "Cream",
+          "colour": "#d5cea2"
+        }
+      ],
+      "typeface": "Geometric Arabic logotype with a Latin sans serif wordmark",
+      "theme": {
+        "background": "#eee9d3",
+        "text": "#3c291f",
+        "heading": "#3c291f",
+        "copy": "#554536",
+        "border": "#c7bd95"
+      },
+      "chapters": [
+        {
+          "title": "The stamp",
+          "description": "The supplied stamp mockup shows the mark in a single-colour application.",
+          "imageIndexes": [
+            1
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Square stickers / 10 x 10 cm",
+          "description": "Two reversed colourways, each shown as original artwork followed by a new presentation mockup.",
+          "imageIndexes": [
+            2,
+            3,
+            4,
+            5
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "Qibla direction stickers / 10 x 15 cm",
+          "description": "The brown and cream direction designs are retained as original artwork, accompanied by two new wall sticker mockups.",
+          "imageIndexes": [
+            6,
+            7,
+            8,
+            9
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "The restaurant table mat",
+          "description": "The original A3 layout combines the house mark, a geometric pattern and a dining illustration.",
+          "imageIndexes": [
+            10
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The branded umbrella",
+          "description": "The supplied umbrella mockup extends the reversed logo onto a brown fabric surface.",
+          "imageIndexes": [
+            11
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Profile cards",
+          "description": "Two card treatments bring the brand mark together with social contact QR graphics.",
+          "imageIndexes": [
+            12,
+            13
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "The social profile",
+          "description": "The Facebook cover pairs the mark with a coastal photographic background.",
+          "imageIndexes": [
+            14
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Opening announcements",
+          "description": "Coming-soon and soft-opening posts use coastal photography and bold typographic layouts.",
+          "imageIndexes": [
+            15,
+            16
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "Seasonal greetings",
+          "description": "Eid, Easter, Christmas and New Year visuals adapt the identity through illustration, lettering and an original animated GIF.",
+          "imageIndexes": [
+            17,
+            18,
+            19,
+            20
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "Community and solidarity artwork",
+          "description": "The supplied civic and solidarity designs explore occasion-specific imagery and flag-colour adaptations of the mark.",
+          "imageIndexes": [
+            21,
+            22,
+            23,
+            24
+          ],
+          "layout": "wide"
+        }
+      ]
+    }
+  },
+  "preparationStage": "complete",
+  "mediaPreparation": {
+    "sourceFilesReviewed": 25,
+    "generatedMockups": 4,
+    "galleryCountPrepared": 25,
+    "assetDirectory": "portfolio/site/assets/projects/beit-tolba-logo-2023/",
+    "images": [
+      {
+        "file": "01-logo-primary.webp",
+        "caption": "Primary logo",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Logo\\Beit Tolba Logo 1.0-01.jpg",
+        "sourceDimensions": [
+          6250,
+          6250
+        ],
+        "dimensions": [
+          1800,
+          1800
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 21606,
+        "sha256": "28e7dd36b9303b4784ed632f62c4bc0dc191c37342b32a6d1b413d4728d48241"
+      },
+      {
+        "file": "02-stamp-mockup.webp",
+        "caption": "Original stamp mockup",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Beit Tolba Stamp 1.0 Mockup 1.0.jpg",
+        "sourceDimensions": [
+          4000,
+          3000
+        ],
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1623284,
+        "sha256": "f43032fb002c3d243609648a0187a0755eee7ed91e7904831a7ebc76da3ca74a"
+      },
+      {
+        "file": "03-square-sticker-cream-artwork.webp",
+        "caption": "Cream square sticker / Original 10 x 10 cm artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Prints\\Stickers\\Beit Tolba Paper Stickers 1.0 (10x10)-01.jpg",
+        "sourceDimensions": [
+          1181,
+          1181
+        ],
+        "dimensions": [
+          1181,
+          1181
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 24470,
+        "sha256": "c37e1fad60aa104f21a491321e3bd14e4d9c6cd68e7b2b620766c287571ae002"
+      },
+      {
+        "file": "04-square-sticker-cream-mockup.webp",
+        "caption": "Cream square sticker / AI presentation mockup",
+        "kind": "generated-mockup",
+        "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-642fa5ba-472b-4135-84f1-785c8135ba5a.png",
+        "sourceDimensions": [
+          1448,
+          1086
+        ],
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1452358,
+        "sha256": "ff09f9791f07b3e04455a54cab2b4e3a68538f047f615bdfb4b0799d5b323a00"
+      },
+      {
+        "file": "05-square-sticker-brown-artwork.webp",
+        "caption": "Brown square sticker / Original 10 x 10 cm artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Prints\\Stickers\\Beit Tolba Paper Stickers 1.0 (10x10)-02.jpg",
+        "sourceDimensions": [
+          1181,
+          1181
+        ],
+        "dimensions": [
+          1181,
+          1181
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 24566,
+        "sha256": "84aedd685058707bb5a7053da12e6477665da55753d84ab9abdfa9f2c193a61e"
+      },
+      {
+        "file": "06-square-sticker-brown-mockup.webp",
+        "caption": "Brown square sticker / AI presentation mockup",
+        "kind": "generated-mockup",
+        "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-a10aa206-ac23-40b9-9789-c907f42fdb71.png",
+        "sourceDimensions": [
+          1448,
+          1086
+        ],
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1428862,
+        "sha256": "196ff63f721d835e72ac1b447eeeb609f6a1fa09f200013cb75b2406cf198d31"
+      },
+      {
+        "file": "07-qibla-cream-artwork.webp",
+        "caption": "Cream Qibla direction sticker / Original 10 x 15 cm artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Prints\\Qibla Compass\\Beit Tolba Qibla Compass 1.0 (10x15)-01.jpg",
+        "sourceDimensions": [
+          1181,
+          1772
+        ],
+        "dimensions": [
+          1181,
+          1772
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 58152,
+        "sha256": "49ca19e9af761643f06f43e1925820561b76f8922f54d88358b2479c93f5a7b9"
+      },
+      {
+        "file": "08-qibla-cream-mockup.webp",
+        "caption": "Cream Qibla direction sticker / AI presentation mockup",
+        "kind": "generated-mockup",
+        "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-868fcca6-230f-47f5-ba97-9650d56756b0.png",
+        "sourceDimensions": [
+          1448,
+          1086
+        ],
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1495946,
+        "sha256": "7978f68274209e80dc347d42638b9407ff1c018c66203b232dd9fa95bec236d1"
+      },
+      {
+        "file": "09-qibla-brown-artwork.webp",
+        "caption": "Brown Qibla direction sticker / Original 10 x 15 cm artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Prints\\Qibla Compass\\Beit Tolba Qibla Compass 1.0 (10x15)-02.jpg",
+        "sourceDimensions": [
+          1181,
+          1772
+        ],
+        "dimensions": [
+          1181,
+          1772
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 58180,
+        "sha256": "c16ac5844ecb09143601ce7ce71e3cec92e024c6d0e77b7964873fd5da915a54"
+      },
+      {
+        "file": "10-qibla-brown-mockup.webp",
+        "caption": "Brown Qibla direction sticker / AI presentation mockup",
+        "kind": "generated-mockup",
+        "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-ae3e5891-a63d-4431-a23a-600bae89c52d.png",
+        "sourceDimensions": [
+          1448,
+          1086
+        ],
+        "dimensions": [
+          1448,
+          1086
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1512268,
+        "sha256": "c0cef9c0b89387b72562a88d9b24ec3c077a8d6bbb3cbf4dc949a4d6eea1cc64"
+      },
+      {
+        "file": "11-restaurant-placemat.webp",
+        "caption": "Restaurant table meal mat / Original A3 artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Prints\\Paper Placment\\Beit Tolba Paper Placement 1.0 (A3)-01.jpg",
+        "sourceDimensions": [
+          4961,
+          3508
+        ],
+        "dimensions": [
+          2600,
+          1839
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 676618,
+        "sha256": "21d14400f3847ae11dd10b30312fe1a43930a1dcc9b3d24e0e03de3ee4ba67d5"
+      },
+      {
+        "file": "12-umbrella-mockup.webp",
+        "caption": "Original branded umbrella mockup",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Umbrella 1.0 Mockup 1.0.jpg",
+        "sourceDimensions": [
+          6000,
+          4500
+        ],
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 487024,
+        "sha256": "828b47f6af801d9d56b9a31b38a90d2dcde7dcf2a3abc32a2817130638e7e054"
+      },
+      {
+        "file": "13-profile-card-colour.webp",
+        "caption": "Profile card with coloured social platform icons",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Profile Card 1.0-01.jpg",
+        "sourceDimensions": [
+          4500,
+          4500
+        ],
+        "dimensions": [
+          2000,
+          2000
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 171198,
+        "sha256": "366c46228098d62b56e0e2cca0d407d69cb348b6af6a47d574755a28008eb213"
+      },
+      {
+        "file": "14-profile-card-monochrome.webp",
+        "caption": "Profile card with monochrome social platform icons",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Profile Card 1.0-02.jpg",
+        "sourceDimensions": [
+          4500,
+          4500
+        ],
+        "dimensions": [
+          2000,
+          2000
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 160500,
+        "sha256": "134f64e506cd4d996662fc0e698d6b42457823c97b688c040e129d77945d9828"
+      },
+      {
+        "file": "15-facebook-cover.webp",
+        "caption": "Coastal Facebook cover",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Facebook Cover.jpg",
+        "sourceDimensions": [
+          6251,
+          2744
+        ],
+        "dimensions": [
+          2400,
+          1054
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1043512,
+        "sha256": "60df85e9cc0be6b8709ab19615c857eea07b5e715b604dec54c7215caafadf2c"
+      },
+      {
+        "file": "16-nuweiba-coming-soon.webp",
+        "caption": "Coming soon in Nuweiba / Facebook post",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba - Facebook Post 1.0.jpg",
+        "sourceDimensions": [
+          940,
+          788
+        ],
+        "dimensions": [
+          940,
+          788
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 436622,
+        "sha256": "18fb2b753e2b264e4634f7e65b75571a39fce1183aca9fce9a66655638bfc06f"
+      },
+      {
+        "file": "17-soft-opening-post.webp",
+        "caption": "Nuweiba soft opening / Square post",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Soft Opening Post 1.jpg",
+        "sourceDimensions": [
+          1200,
+          1200
+        ],
+        "dimensions": [
+          1200,
+          1200
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 554406,
+        "sha256": "bedc6a3d06809ddb23f63a012f23dace70902a8bdcad54012927a90cce72447b"
+      },
+      {
+        "file": "18-eid-al-adha.webp",
+        "caption": "Eid Al-Adha greeting / 2024",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba - Eid Al-Adha 2024 Post.jpg",
+        "sourceDimensions": [
+          1080,
+          1080
+        ],
+        "dimensions": [
+          1080,
+          1080
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 283920,
+        "sha256": "b17d9dc09452dd5c8db38e5e079e3868d3ec4a2dc7595ec9d7433184d8d6c435"
+      },
+      {
+        "file": "19-easter.webp",
+        "caption": "Easter greeting / 2024",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba - Happy Easter Day Post 2024.jpg",
+        "sourceDimensions": [
+          1080,
+          1080
+        ],
+        "dimensions": [
+          1080,
+          1080
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 469236,
+        "sha256": "39d1c108d8059f62dd041aaf2ba39ee82197825d6656fb4445078278c92eb890"
+      },
+      {
+        "file": "20-christmas.webp",
+        "caption": "Christmas greeting / 2024",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba 2024 Christmas - SM Post.jpg",
+        "sourceDimensions": [
+          1080,
+          1080
+        ],
+        "dimensions": [
+          1080,
+          1080
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 278144,
+        "sha256": "75fa1af7e64044ad5831e4539c4da02eb816cbe58f8018e7d8ceb127cb72e23b"
+      },
+      {
+        "file": "21-new-year-facebook.gif",
+        "caption": "New Year greeting / Original animated GIF",
+        "kind": "original-animation",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba New Year Facebook Post.gif",
+        "sourceDimensions": [
+          940,
+          788
+        ],
+        "dimensions": [
+          940,
+          788
+        ],
+        "frames": 46,
+        "durationMs": 5010,
+        "originalBytesPreserved": true,
+        "bytes": 2330181,
+        "sha256": "1a54385659a038394e1f9bf506ef0f4e6d7d11aeb0ed1b7d38ae9cea6675f3e3"
+      },
+      {
+        "file": "22-national-police-day.webp",
+        "caption": "Egyptian National Police Day and Revolution Day / January 2025",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\25-Jan-25_-Social-Media-Post-1.0.jpg",
+        "sourceDimensions": [
+          1080,
+          1080
+        ],
+        "dimensions": [
+          1080,
+          1080
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 160792,
+        "sha256": "ee5197431dd9caef23a330a10ce6858c25b930dab47e177ac55b2f21cf4cf0c9"
+      },
+      {
+        "file": "23-palestine-portrait.webp",
+        "caption": "Palestine solidarity / Portrait artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba - Palestine 1.0-01.jpg",
+        "sourceDimensions": [
+          6250,
+          6250
+        ],
+        "dimensions": [
+          2200,
+          2200
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1175518,
+        "sha256": "47f71739c9587eb5fed36aa068f198d894189be06823bd90d04c6d062297802b"
+      },
+      {
+        "file": "24-palestine-landscape.webp",
+        "caption": "Palestine solidarity / Landscape artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba - Palestine 2.0-01.jpg",
+        "sourceDimensions": [
+          6250,
+          2744
+        ],
+        "dimensions": [
+          2400,
+          1054
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1623482,
+        "sha256": "7420de2a6c302ad22643fc2530c6801972e670896a3d180fd5088dba51470cd5"
+      },
+      {
+        "file": "25-syria.webp",
+        "caption": "Syria solidarity artwork",
+        "kind": "original",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba - Syria 1.0.jpg",
+        "sourceDimensions": [
+          6250,
+          6250
+        ],
+        "dimensions": [
+          2200,
+          2200
+        ],
+        "crop": null,
+        "losslessEncodingVerified": true,
+        "bytes": 1383600,
+        "sha256": "2544054394794c97b54eb187f86c4e6a6d6efdcb249f376648cde65bc6a74c8f"
+      }
+    ],
+    "pending": [],
+    "publication": "Ready for full presentation validation and browser review.",
+    "videos": [
+      {
+        "file": "motion-01-new-year-2025.mp4",
+        "poster": "motion-01-new-year-2025-poster.webp",
+        "title": "New Year 2025 / Instagram post",
+        "description": "A square greeting with animated gold sparks and typography.",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba 2025 Happy New Year Instagram Post.mp4",
+        "duration": 9.6,
+        "dimensions": [
+          1080,
+          1080
+        ],
+        "hasAudio": false,
+        "posterTimestamp": 2,
+        "transcoded": true,
+        "encoding": "H.264 / yuv420p / CRF 24 / original dimensions and duration",
+        "bytes": 1711364,
+        "sha256": "37bfc9d64c5cdb3fc19d6783c407a78eb60663e9b73728e13ee3d05585bfe1dc"
+      },
+      {
+        "file": "motion-02-dahab-story.mp4",
+        "poster": "motion-02-dahab-story-poster.webp",
+        "title": "Coming soon in Dahab / Instagram story",
+        "description": "A vertical typographic announcement in the brown and cream identity.",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Dahab 2 - Story.mp4",
+        "duration": 5,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "hasAudio": false,
+        "posterTimestamp": 2,
+        "transcoded": false,
+        "encoding": "Original bytes preserved",
+        "bytes": 399962,
+        "sha256": "d9ad8944d002d65c2044e00962de2a2ee752830d1f424e706c4e353a124245e5"
+      },
+      {
+        "file": "motion-03-new-year-facebook.mp4",
+        "poster": "motion-03-new-year-facebook-poster.webp",
+        "title": "New Year greeting / Facebook post",
+        "description": "Animated lettering and gold seasonal graphics.",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba New Year Facebook Post.mp4",
+        "duration": 5,
+        "dimensions": [
+          940,
+          788
+        ],
+        "hasAudio": false,
+        "posterTimestamp": 2,
+        "transcoded": false,
+        "encoding": "Original bytes preserved",
+        "bytes": 410939,
+        "sha256": "e65556b1ffe0ef478cf480edab02f05ca5a68f869eef5336e82fd31cbe5f6826"
+      },
+      {
+        "file": "motion-04-soft-opening-story.mp4",
+        "poster": "motion-04-soft-opening-story-poster.webp",
+        "title": "Nuweiba soft opening / Instagram story",
+        "description": "A vertical opening announcement over the supplied coastal imagery.",
+        "source": "D:\\New Portfolio\\Tabei\\Beit Tolba\\Visuals\\Beit Tolba Soft Opening  Instagram Story.mp4",
+        "duration": 5,
+        "dimensions": [
+          1080,
+          1920
+        ],
+        "hasAudio": false,
+        "posterTimestamp": 2,
+        "transcoded": false,
+        "encoding": "Original bytes preserved",
+        "bytes": 1092282,
+        "sha256": "a9b4042632975225e9fe7cdff1f052582771a6c372d9a0add9d759f48c1fc19b"
+      }
+    ],
+    "cover": {
+      "file": "00-project-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-392c7098-1a07-4eb1-8414-bd55729c4ef6.png",
+      "generationMode": "Built-in image_gen using supplied logo, umbrella and coastal Facebook cover as references. New portfolio cover only."
+    }
+  },
+  "mockupGeneration": {
+    "tool": "built-in image_gen",
+    "transparentBackground": false,
+    "prompts": [
+      {
+        "id": "03-square-sticker-cream-mockup",
+        "source": "D:/New Portfolio/Tabei/Beit Tolba/Prints/Stickers/Beit Tolba Paper Stickers 1.0 (10x10)-01.jpg",
+        "prompt": "Create one premium photorealistic portfolio mockup photograph, landscape 4:3. The supplied image is the exact print artwork for a SQUARE 10 x 10 cm matte paper adhesive sticker: brown outer border, cream inner field, brown house-shaped Arabic Beit Tolba logo, exact BEIT TOLBA English wordmark. Apply the ENTIRE supplied square image as the printed surface of ONE square sticker on pale release paper resting on a warm off-white tabletop. Camera almost directly overhead, minimal perspective so the artwork remains clearly readable, sticker occupies about 65 percent of frame height. Tiny realistic paper edge, subtle daylight shadows, a small blank backing corner can show. Preserve every Arabic letter shape, line, layout, spelling, border, proportions and original brown/cream colours exactly. Treat the artwork as an immutable printed image, do not reinterpret or redesign the logo. Restrained elegant product photography, clean cream studio setting, no props, no additional text, no watermark, no duplicated logos, no invented packaging."
+      },
+      {
+        "id": "04-square-sticker-brown-mockup",
+        "source": "D:/New Portfolio/Tabei/Beit Tolba/Prints/Stickers/Beit Tolba Paper Stickers 1.0 (10x10)-02.jpg",
+        "prompt": "Create one premium photorealistic portfolio mockup photograph, landscape 4:3. The supplied image is the exact print artwork for a SQUARE 10 x 10 cm matte paper adhesive sticker: cream outer border, brown inner field, cream house-shaped Arabic Beit Tolba logo, exact BEIT TOLBA English wordmark. Apply the ENTIRE supplied square image as the printed surface of ONE square sticker on pale release paper resting on a warm off-white tabletop. Camera almost directly overhead, minimal perspective so the artwork remains clearly readable, sticker occupies about 65 percent of frame height. Tiny realistic paper edge, subtle daylight shadows, a small blank backing corner can show. Preserve every Arabic letter shape, line, layout, spelling, border, proportions and original brown/cream colours exactly. Treat the artwork as an immutable printed image, do not reinterpret or redesign the logo. Restrained elegant product photography, clean cream studio setting, no props, no additional text, no watermark, no duplicated logos, no invented packaging."
+      },
+      {
+        "id": "05-qibla-cream-mockup",
+        "source": "D:/New Portfolio/Tabei/Beit Tolba/Prints/Qibla Compass/Beit Tolba Qibla Compass 1.0 (10x15)-01.jpg",
+        "prompt": "Create one clean photorealistic portfolio application mockup, landscape 4:3. The supplied reference is immutable print artwork for a RECTANGULAR portrait 10 cm wide x 15 cm high Qibla-direction adhesive sticker. Print the ENTIRE reference rectangle faithfully onto ONE thin matte sticker adhered flat to a warm off-white subtly textured interior wall. Keep its cream background, brown upward arrow, arch detail, original Beit Tolba Arabic mark, exact BEIT TOLBA wordmark and exact Arabic text 'اتجاه القبلة' at bottom. Preserve the full rectangular artwork with its 2:3 proportions, all margins, arrow, typography and original colours. The sticker is NOT an arrow-shaped cutout; the complete cream rectangle is visible. Straight-on near frontal product photograph with gentle daylight from upper left and restrained edge shadow. Sticker occupies about 70 percent of frame height, generous surrounding wall. No frame, no compass device, no extra symbols, no furniture, no prayer mat, no additional text, no watermarks. Treat supplied graphics as a pasted print texture; never redesign, rewrite, mirror or rotate them. This is a design presentation only."
+      },
+      {
+        "id": "06-qibla-brown-mockup",
+        "source": "D:/New Portfolio/Tabei/Beit Tolba/Prints/Qibla Compass/Beit Tolba Qibla Compass 1.0 (10x15)-02.jpg",
+        "prompt": "Create one clean photorealistic portfolio application mockup, landscape 4:3. The supplied reference is immutable print artwork for a RECTANGULAR portrait 10 cm wide x 15 cm high Qibla-direction adhesive sticker. Print the ENTIRE reference rectangle faithfully onto ONE thin matte sticker adhered flat to a warm off-white subtly textured interior wall. Keep its brown background, cream upward arrow, arch detail, original Beit Tolba Arabic mark, exact BEIT TOLBA wordmark and exact Arabic text 'اتجاه القبلة' at bottom. Preserve the full rectangular artwork with its 2:3 proportions, all margins, arrow, typography and original colours. The sticker is NOT an arrow-shaped cutout; the complete brown rectangle is visible. Straight-on near frontal product photograph with gentle daylight from upper left and restrained edge shadow. Sticker occupies about 70 percent of frame height, generous surrounding wall. No frame, no compass device, no extra symbols, no furniture, no prayer mat, no additional text, no watermarks. Treat supplied graphics as a pasted print texture; never redesign, rewrite, mirror or rotate them. This is a design presentation only."
+      }
+    ]
+  },
+  "coverGeneration": {
+    "tool": "built-in image_gen",
+    "prompt": "Create one elegant landscape 16:9 graphic-design portfolio cover for BEIT TOLBA. Reference image 1 is the existing brand logo: preserve its house-shaped geometric Arabic lettering and exact BEIT TOLBA wordmark. Reference 2 is the supplied original brown umbrella mockup as supporting artwork, and reference 3 is the supplied social-media cover showing the coastal brand atmosphere. Use the existing brown and muted cream palette, a clean cream background, generous breathing space. Place the large original house logo on the left, a carefully arranged preview of the umbrella and one simple cropped coastal social artwork on the right, retaining their original design. At the bottom, set an extremely bold, clearly readable dark-brown category title exactly 'IDENTITY & SOCIAL MEDIA'. Smaller optional brand name exactly 'BEIT TOLBA' at top. A confident minimal editorial cover, legible at thumbnail scale. No invented merchandise, no additional logo designs, no QR codes, no dates, no business claims, no designer signature. Original artwork within the references is the fixed identity, not an invitation to redesign its Arabic lettering.",
+    "references": [
+      "Logo/Beit Tolba Logo 1.0-01.jpg",
+      "Visuals/Beit Tolba Umbrella 1.0 Mockup 1.0.jpg",
+      "Visuals/Beit Tolba Facebook Cover.jpg"
+    ]
+  },
+  "publicUrl": "https://hboghdady.com/project.html?id=beit-tolba-logo-2023",
+  "verification": {
+    "testCommand": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs",
+    "workingDirectory": "Modern",
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "localBrowser": {
+      "galleryLoaded": 26,
+      "uniqueImages": 26,
+      "includesCover": true,
+      "includesOriginalGif": true,
+      "wraparound": true,
+      "enlargement": true,
+      "close": true,
+      "videosDecoded": 4,
+      "videoDurations": [
+        9.6,
+        5,
+        5,
+        5
+      ],
+      "videosPlayedToEnd": 4,
+      "autoplay": false,
+      "mobileViewportWidths": [
+        390,
+        320
+      ],
+      "horizontalOverflow": false,
+      "earlierPresentationsReviewed": [
+        "Creamy Dip",
+        "Expert Pharaoh"
+      ],
+      "touchSwipe": "Existing swipe retained; no touch input available in browser automation."
+    }
   }
 }

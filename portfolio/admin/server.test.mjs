@@ -5,6 +5,8 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { createAdminServer } from './server.mjs';
 import { validateContent } from './validation.mjs';
+import { publicContent, mediaReferences } from './store.mjs';
+import { renderProjectVideos } from '../site/js/project-videos.js';
 const original = JSON.parse(await readFile(new URL('../site/data/content.json', import.meta.url), 'utf8'));
 
 function privateProjectFixture() {
@@ -98,6 +100,47 @@ test('combined identity and profile galleries allow sixty captioned images and r
     assert.throws(() => validateContent(content), /chapter images.*60/);
     project.brandBook.chapters[0].imageIndexes = [60];
     assert.throws(() => validateContent(content), /reference a gallery image/);
+});
+
+test('video collections validate media, protect private references and keep playback user-controlled', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.videos = [{ title: 'Opening story', description: 'Silent vertical animation.', src: '../assets/uploads/story.mp4', poster: '../assets/uploads/story.webp' }];
+    assert.doesNotThrow(() => validateContent(content));
+    assert(!mediaReferences(publicContent(JSON.stringify(content))).has('assets/uploads/story.mp4'));
+    project.placeholder = false;
+    const references = mediaReferences(publicContent(JSON.stringify(content)));
+    assert(references.has('assets/uploads/story.mp4'));
+    assert(references.has('assets/uploads/story.webp'));
+    project.archived = true;
+    assert(!mediaReferences(publicContent(JSON.stringify(content))).has('assets/uploads/story.webp'));
+    project.archived = false;
+    const video = project.videos[0];
+    video.src = 'javascript:alert(1).mp4';
+    assert.throws(() => validateContent(content), /HTTP/);
+    video.src = '../assets/uploads/story.svg';
+    assert.throws(() => validateContent(content), /MP4 or WebM/);
+    video.src = '../assets/uploads/story.mp4';
+    video.poster = '../assets/../private.webp';
+    assert.throws(() => validateContent(content), /HTTP/);
+    video.poster = '../assets/uploads/story.webp';
+    project.videos = Array(13).fill(video);
+    assert.throws(() => validateContent(content), /videos.*12/);
+    project.videos = [video];
+    const make = (tag, className, text = '') => ({tag, className, text, children: [], attributes: {}, append(...items) {this.children.push(...items);}, setAttribute(key, value) {this.attributes[key] = value;}});
+    const panel = make('section', '');
+    const section = (id, title) => {panel.id = id; panel.title = title; return panel;};
+    assert.equal(renderProjectVideos(project, {section, make, asset: value => value.replace(/^\.\.\//, '')}), true);
+    const player = panel.children[0].children[0].children[0];
+    assert.equal(player.tag, 'video');
+    assert.equal(player.src, 'assets/uploads/story.mp4');
+    assert.equal(player.poster, 'assets/uploads/story.webp');
+    assert.equal(player.controls, true);
+    assert.equal(player.playsInline, true);
+    assert.equal(player.preload, 'none');
+    assert.equal(player.autoplay, undefined);
+    assert.equal(player.attributes['aria-label'], 'Opening story');
+    assert.equal(renderProjectVideos({}, {section: () => assert.fail('No empty motion section')}), false);
 });
 
 test('owner sign-in, drafts, publishing, private media, recovery and inbox delivery', async t => {

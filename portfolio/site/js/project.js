@@ -2,6 +2,7 @@ import { markProjectTransition } from './transition-elements.js';
 import { createProjectGalleryViewer } from './project-gallery-viewer.js';
 import { renderFlavourPresentation } from './flavour-presentation.js';
 import { renderBrandPresentation } from './brand-presentation.js?v=0a691836a68a';
+import { renderProjectVideos } from './project-videos.js?v=04e760da98ac';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
@@ -123,6 +124,7 @@ if (!project) {
         images.forEach((src, index) => gallery.append(artwork(src, `${project.title} / ${heading.toLowerCase()} ${index + 1}`)));
         panel.append(gallery);
     }
+    renderProjectVideos(project, { section, make, asset });
     const groups = [
         ['Project at a glance', { client: 'Client', year: 'Year', industry: 'Industry', context: 'Context', role: 'My role' }],
         ['The brief', { objective: 'Objective', audience: 'Audience', deliverables: 'Deliverables' }],

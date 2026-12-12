@@ -99,3 +99,8 @@
 .contact-form label { display: grid; gap: .4rem; }
 .galaxy-page .contact-form a { color: #b6ebfd; }
 .home-services { scroll-margin-top: 6rem; }
+.project-video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; align-items: start; }
+.project-video-item { margin: 0; min-width: 0; }
+.project-motion-video { display: block; width: 100%; height: auto; max-height: 38rem; background: #211a14; border-radius: .55rem; object-fit: contain; }
+.project-video-item h3 { font-size: 1.05rem; line-height: 1.4; margin: .75rem 0 .4rem; }
+@media (max-width: 700px) { .project-video-grid { grid-template-columns: minmax(0, 1fr); } }
