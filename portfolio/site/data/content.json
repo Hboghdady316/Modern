@@ -370,6 +370,141 @@
           "visible": true,
           "archived": false,
           "videoUrl": ""
+        },
+        {
+          "id": "creamy-dip-flavored-logo-2021",
+          "title": "Creamy Dip: Logo & Flavour Identity",
+          "platform": "Logos",
+          "format": "Logo & Flavour Identity",
+          "description": "A logo and flavour colour system for Creamy Dip, a healthy dessert and ice cream brand. One recognisable identity adapts across eight colour applications, each paired with its own palette and tub mockup.",
+          "client": "Creamy Dip",
+          "year": "2021",
+          "industry": "Desserts & Ice Cream",
+          "context": "A master logo and a family of colour applications for a healthy dessert and ice cream brand.",
+          "objective": "Keep a consistent brand identity while giving different flavours distinct colour palettes.",
+          "audience": "",
+          "role": "Logo design, flavour colour system and packaging applications",
+          "approach": "The master red logo establishes the lettering, white outline and dessert emblem. Colour variations adapt this structure to the range. Enlarged letterforms create a tonal pattern around the tubs, while matching accent colours connect each logo with its packaging.",
+          "outcomes": "",
+          "deliverables": "Master logo, eight logo colour applications, colour palettes and eight tub mockup applications.",
+          "credits": "Logo and flavour identity design: Haitham Boghdady",
+          "image": "../assets/projects/creamy-dip-flavored-logo-2021/00-project-cover.webp",
+          "alt": "Creamy Dip project cover with the master red logo and green, orange and purple tubs, labelled Logo & Flavour Identity in bold.",
+          "caption": "Creamy Dip: Logo & Flavour Identity",
+          "galleryImages": [
+            "../assets/projects/creamy-dip-flavored-logo-2021/01-logo-brown-red.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/02-logo-brown-gold.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/03-logo-green.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/04-logo-orange.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/05-logo-purple.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/06-logo-red.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/07-logo-ice-blue.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/08-logo-yellow.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/09-tub-brown-red.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/10-tub-brown-gold.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/11-tub-green.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/12-tub-orange.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/13-tub-purple.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/14-tub-red.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/15-tub-ice-blue.webp",
+            "../assets/projects/creamy-dip-flavored-logo-2021/16-tub-yellow.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [
+            "printings"
+          ],
+          "featuredOrder": 10,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": "",
+          "flavourSystem": {
+            "headline": "One recognisable logo. A colour for every flavour.",
+            "introduction": "Creamy Dip brings a playful identity to healthy desserts and ice cream. The same lettering and dessert emblem connect the range, while a dedicated palette gives each flavour its own colour expression.",
+            "masterIndex": 5,
+            "variants": [
+              {
+                "name": "Brown / Red",
+                "logoIndex": 0,
+                "tubIndex": 8,
+                "palette": [
+                  "#462715",
+                  "#ff294c",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Brown / Gold",
+                "logoIndex": 1,
+                "tubIndex": 9,
+                "palette": [
+                  "#5b2b14",
+                  "#bda31a",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Green",
+                "logoIndex": 2,
+                "tubIndex": 10,
+                "palette": [
+                  "#74b74d",
+                  "#a79aa1",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Orange",
+                "logoIndex": 3,
+                "tubIndex": 11,
+                "palette": [
+                  "#ec963f",
+                  "#e1bd36",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Purple",
+                "logoIndex": 4,
+                "tubIndex": 12,
+                "palette": [
+                  "#3b0a5c",
+                  "#8978ff",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Red",
+                "logoIndex": 5,
+                "tubIndex": 13,
+                "palette": [
+                  "#f73047",
+                  "#c9a024",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Ice Blue",
+                "logoIndex": 6,
+                "tubIndex": 14,
+                "palette": [
+                  "#b8d0dd",
+                  "#c1ad76",
+                  "#ffffff"
+                ]
+              },
+              {
+                "name": "Yellow",
+                "logoIndex": 7,
+                "tubIndex": 15,
+                "palette": [
+                  "#e7c617",
+                  "#9d7d09",
+                  "#ffffff"
+                ]
+              }
+            ]
+          }
         }
       ],
       "visible": true

@@ -34,6 +34,22 @@ test('content validation rejects unsafe URLs and duplicate project IDs', () => {
     assert.throws(() => validateContent(duplicate), /unique/);
 });
 
+test('flavour presentations use existing artwork and bounded colour palettes', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.galleryImages = ['../assets/placeholder.svg', '../assets/placeholder.svg'];
+    project.flavourSystem = {
+        headline: 'One identity, many flavours', introduction: 'A colour system for the range.', masterIndex: 0,
+        variants: [{ name: 'Red', logoIndex: 0, tubIndex: 1, palette: ['#ff3047', '#ffffff'] }],
+    };
+    assert.doesNotThrow(() => validateContent(content));
+    project.flavourSystem.variants[0].tubIndex = 2;
+    assert.throws(() => validateContent(content), /reference a gallery image/);
+    project.flavourSystem.variants[0].tubIndex = 1;
+    project.flavourSystem.variants[0].palette = ['url(https://example.com/pixel)'];
+    assert.throws(() => validateContent(content), /six-digit hex/);
+});
+
 test('owner sign-in, drafts, publishing, private media, recovery and inbox delivery', async t => {
     const root = await mkdtemp(path.join(tmpdir(), 'galaxy-admin-test-'));
     await mkdir(path.join(root, 'portfolio/site/data'), { recursive: true });

@@ -1,5 +1,6 @@
 import { markProjectTransition } from './transition-elements.js';
 import { createProjectGalleryViewer } from './project-gallery-viewer.js';
+import { renderFlavourPresentation } from './flavour-presentation.js';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
@@ -113,7 +114,8 @@ if (!project) {
         } else panel.append(action(asset(project.videoUrl), 'Open video', true));
         actions.append(action('#project-film', videoTitle, true));
     }
-    for (const [id, heading, images] of [['project-gallery', 'Final artwork', project.galleryImages], ['project-process', 'Behind the work', project.processImages]]) {
+    const hasFlavourPresentation = renderFlavourPresentation(project, { section, make, artwork });
+    for (const [id, heading, images] of [['project-gallery', 'Final artwork', hasFlavourPresentation ? [] : project.galleryImages], ['project-process', 'Behind the work', project.processImages]]) {
         if (!images?.length) continue;
         const panel = section(id, heading);
         const gallery = make('div', 'project-gallery');

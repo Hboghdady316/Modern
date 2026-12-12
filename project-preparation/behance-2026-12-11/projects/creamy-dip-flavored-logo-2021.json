@@ -1,53 +1,324 @@
 {
   "sequence": 9,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "logos-branding",
   "categoryName": "Logos & Branding",
   "source": {
     "behanceId": "227701445",
     "url": "https://www.behance.net/gallery/227701445/Creamy-Dip-Flavored-Logo-(Official)-2021",
     "titleFromUrl": "Creamy Dip Flavored Logo (Official) 2021",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "Owner supplied the master logo, eight logo colour applications and eight tub mockups, explained the flavour colour system, and authorized the proposed presentation for publication and live review.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed logo, flavour colour system and packaging applications from the supplied artwork and owner’s description."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "الشعار وعرضه الأصلي",
+  "missing": [],
+  "requestedMedia": "مكتمل: كوفر المشروع و٨ نسخ لوجو و٨ موكابس للعلب، مع عرض النظام اللوني",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Owner explained the concept: a master logo and flavour-specific colour versions for a healthy dessert and ice cream brand. Owner authorized publication of the proposed presentation for live review and later revision.",
+    "The separately supplied red master is pixel-identical to the sixth logo in the later batch, so it is included once among 16 unique original gallery images: eight logos and eight corresponding tubs.",
+    "Flavour names have not been provided. The presentation uses colour application names only, with no invented ingredient or flavour labels. Red is shown as the master logo and as one supplied colour application, without assigning it a flavour.",
+    "The responsive presentation includes a master logo introduction, eight-logo family, four boards pairing two colour applications each, a CSS detail view of the original typographic pattern, and an eight-tub closing gallery. Swatches are presentation colours sampled or matched to the supplied artwork, not production colour specifications.",
+    "A separate AI-assisted portfolio cover combines the supplied master logo with green, orange and purple tub references. The original gallery artwork remains unchanged and available to enlarge.",
+    "All WebP exports preserve source dimensions and decoded RGB pixels. Original images were not redrawn or recoloured. The display layout references existing gallery images rather than generating replacement logo or packaging artwork.",
+    "Healthy dessert positioning comes from the owner’s brief. No nutritional, ingredient, certification or performance claims were added."
   ],
   "project": {
     "id": "creamy-dip-flavored-logo-2021",
-    "title": "Creamy Dip Flavored: Logo Design",
+    "title": "Creamy Dip: Logo & Flavour Identity",
     "platform": "Logos",
-    "format": "Logo Design",
-    "description": "Logo design for Creamy Dip Flavored.",
-    "client": "Creamy Dip Flavored",
+    "format": "Logo & Flavour Identity",
+    "description": "A logo and flavour colour system for Creamy Dip, a healthy dessert and ice cream brand. One recognisable identity adapts across eight colour applications, each paired with its own palette and tub mockup.",
+    "client": "Creamy Dip",
     "year": "2021",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
-    "objective": "",
+    "industry": "Desserts & Ice Cream",
+    "context": "A master logo and a family of colour applications for a healthy dessert and ice cream brand.",
+    "objective": "Keep a consistent brand identity while giving different flavours distinct colour palettes.",
     "audience": "",
-    "role": "Logo design",
-    "approach": "",
+    "role": "Logo design, flavour colour system and packaging applications",
+    "approach": "The master red logo establishes the lettering, white outline and dessert emblem. Colour variations adapt this structure to the range. Enlarged letterforms create a tonal pattern around the tubs, while matching accent colours connect each logo with its packaging.",
     "outcomes": "",
-    "deliverables": "Logo artwork and presentation",
-    "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "deliverables": "Master logo, eight logo colour applications, colour palettes and eight tub mockup applications.",
+    "credits": "Logo and flavour identity design: Haitham Boghdady",
+    "image": "../assets/projects/creamy-dip-flavored-logo-2021/00-project-cover.webp",
+    "alt": "Creamy Dip project cover with the master red logo and green, orange and purple tubs, labelled Logo & Flavour Identity in bold.",
+    "caption": "Creamy Dip: Logo & Flavour Identity",
+    "galleryImages": [
+      "../assets/projects/creamy-dip-flavored-logo-2021/01-logo-brown-red.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/02-logo-brown-gold.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/03-logo-green.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/04-logo-orange.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/05-logo-purple.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/06-logo-red.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/07-logo-ice-blue.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/08-logo-yellow.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/09-tub-brown-red.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/10-tub-brown-gold.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/11-tub-green.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/12-tub-orange.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/13-tub-purple.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/14-tub-red.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/15-tub-ice-blue.webp",
+      "../assets/projects/creamy-dip-flavored-logo-2021/16-tub-yellow.webp"
+    ],
     "processImages": [],
-    "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "extraCategories": [
+      "printings"
+    ],
+    "featuredOrder": 10,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
-    "videoUrl": ""
+    "videoUrl": "",
+    "flavourSystem": {
+      "headline": "One recognisable logo. A colour for every flavour.",
+      "introduction": "Creamy Dip brings a playful identity to healthy desserts and ice cream. The same lettering and dessert emblem connect the range, while a dedicated palette gives each flavour its own colour expression.",
+      "masterIndex": 5,
+      "variants": [
+        {
+          "name": "Brown / Red",
+          "logoIndex": 0,
+          "tubIndex": 8,
+          "palette": [
+            "#462715",
+            "#ff294c",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Brown / Gold",
+          "logoIndex": 1,
+          "tubIndex": 9,
+          "palette": [
+            "#5b2b14",
+            "#bda31a",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Green",
+          "logoIndex": 2,
+          "tubIndex": 10,
+          "palette": [
+            "#74b74d",
+            "#a79aa1",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Orange",
+          "logoIndex": 3,
+          "tubIndex": 11,
+          "palette": [
+            "#ec963f",
+            "#e1bd36",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Purple",
+          "logoIndex": 4,
+          "tubIndex": 12,
+          "palette": [
+            "#3b0a5c",
+            "#8978ff",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Red",
+          "logoIndex": 5,
+          "tubIndex": 13,
+          "palette": [
+            "#f73047",
+            "#c9a024",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Ice Blue",
+          "logoIndex": 6,
+          "tubIndex": 14,
+          "palette": [
+            "#b8d0dd",
+            "#c1ad76",
+            "#ffffff"
+          ]
+        },
+        {
+          "name": "Yellow",
+          "logoIndex": 7,
+          "tubIndex": 15,
+          "palette": [
+            "#e7c617",
+            "#9d7d09",
+            "#ffffff"
+          ]
+        }
+      ]
+    }
+  },
+  "media": {
+    "assetDirectory": "portfolio/site/assets/projects/creamy-dip-flavored-logo-2021/",
+    "galleryCount": 16,
+    "logoCount": 8,
+    "tubCount": 8,
+    "portfolioCoverCount": 1,
+    "imagesLossless": true,
+    "publicationAuthorization": "Owner requested publication of the proposed presentation for review on the live site.",
+    "images": [
+      {
+        "file": "00-project-cover.webp",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "9c174657c6b1eee409f0afc467d48a2a9471eeacd559afb7e4a70a26d116b59e",
+        "sourceSha256": "5aace0da1524ea6518b90e59356b2a035742f89bb68bd30ca09ccddd9579793c"
+      },
+      {
+        "file": "01-logo-brown-red.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "76bd0e94c6c541510a61ff3ccaf98a7d2fbf6f161ee8d368ad16f9b95a6b95c1",
+        "sourceSha256": "8f731275a97b00f99643ccd64b23e26057cac7fd3d5167f64a35e297f683e5ed"
+      },
+      {
+        "file": "02-logo-brown-gold.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "ce06ece3f89ac6af80293364ce9abc570b723635baf608dda41087039e5d514e",
+        "sourceSha256": "cfad48cc0c13afbc57a9f6662dec158236bbff22dc79b771a3af6d9dc3f8df22"
+      },
+      {
+        "file": "03-logo-green.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "3c01a0876d5b0c3ccd54a264d9b21a52dc9b2d9db50790be33f9ea687247e880",
+        "sourceSha256": "eddab7596d9b571dcb2a2cf3209d8e974fbbaf608712f20467bd9ccfcdac7715"
+      },
+      {
+        "file": "04-logo-orange.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "1b974cd8ac0c38ecc5224c82fe79adf2fd24525d26eb6d9fec6e858044c8f9dc",
+        "sourceSha256": "3b0a587bdf2c68b967175e2d3646577b8a1cc997064f3467d63da0111ae0a28d"
+      },
+      {
+        "file": "05-logo-purple.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "f5b2e23ddfdb56f888c565b543908ce9ec1639d474ea8dc1fd5f790e852337f4",
+        "sourceSha256": "c85677b1170c01fbc3cfd1189a0a6b2798fa005c8a96f488a337ed4941e7f0bf"
+      },
+      {
+        "file": "06-logo-red.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "3b8b86c31ea3e5a5d01a00ae6e15c9d44bd350b10cca14c7e8a359a120227a4b",
+        "sourceSha256": "c5b87772cc970c7b4726ebc6b7368ee8f7bc651917951b002a938f388cf2cbc5"
+      },
+      {
+        "file": "07-logo-ice-blue.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "a0fe40f71f31ad852ee1a10886a8a14f50900f5cb068f0a19dcf6fe9786e4897",
+        "sourceSha256": "14d9b6869a2cf0ebb15b89384374a82a57435e2e89885253d5f4d7efc2082c39"
+      },
+      {
+        "file": "08-logo-yellow.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "a65978292ddbb92ad6504a6ae6b5ffd0dea6e7e7a66f30890b9bc526c25a4a35",
+        "sourceSha256": "6c067527c0582148e53fd7b67e1fe5de70e399c87efad11ed2d3b1e16a4c5d0b"
+      },
+      {
+        "file": "09-tub-brown-red.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "475c038544effe4722de3be8a1508d8a55e4729fb35d9f6fc7da0f178b3267b3",
+        "sourceSha256": "ca6ad41f920ad474917cfe5723e1edb073ec4037dac762b20ab0625b33484856"
+      },
+      {
+        "file": "10-tub-brown-gold.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "51045d41124c38f12a684c7099e7c32457b518ded7e2450323ee2fca9fee4a00",
+        "sourceSha256": "83032ff0ef5ee3fa96698dc352a995b803e2d1ef069501c8ec866904b04f7a8b"
+      },
+      {
+        "file": "11-tub-green.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "c58cb8071e0cd2b0f19b597421d85847af1b225da2a9b6e3694a545c7e936601",
+        "sourceSha256": "88b5fcf9538d309e9d30673de7656fa0f3519eddb21447de0da23bf5bb2692e9"
+      },
+      {
+        "file": "12-tub-orange.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "2a40d78960a75507dfad5086a170e39e6ad63543b64cde5b45bd711a5ba304f5",
+        "sourceSha256": "9c99b1db7e7d06b46845feab164f4af2f081d45dcf71ed3eda0b88157c7eb7c4"
+      },
+      {
+        "file": "13-tub-purple.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "fc33ba7343deaa63e0a6b152fa67d53df8bc9453daea315b92751a6a2182cfaf",
+        "sourceSha256": "f57dbde4f872d5819f33382ce0dd5fad3c28bc10db492fe7815fe3e060cedb80"
+      },
+      {
+        "file": "14-tub-red.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "06a361ff289cffb9ca20560aff9bf205ff39c1bd98db8bff302eee30ad458253",
+        "sourceSha256": "8f9c215cf7c3fd9a5a0b5a8919bc0461cec6d1a00b8d91e7073275d2b5f65c73"
+      },
+      {
+        "file": "15-tub-ice-blue.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "2203032433fccb7860c5c810e850999cae7b7bf43f3ae9c2781b61a4cd32dd77",
+        "sourceSha256": "f28b1e1906efccfae3d4119f0d45a955ddb556267ed5178aa794021a83c14825"
+      },
+      {
+        "file": "16-tub-yellow.webp",
+        "dimensions": [
+          1600,
+          1600
+        ],
+        "sha256": "3734457567f2ce40227657f6bf15279ddccabe4c44def911aceedb4f9d81110e",
+        "sourceSha256": "5a05f3cbcdcc72f88ef151195156bd945cf21df48c69f129e4352ddefa9e784a"
+      }
+    ]
   }
 }

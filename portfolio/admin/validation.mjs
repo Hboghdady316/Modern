@@ -124,6 +124,25 @@ export function validateContent(input) {
                 project[key].forEach(value => url(value, key, 'image'));
             }
             if (project.captions !== undefined) url(project.captions, 'Video captions', 'image');
+            if (project.flavourSystem !== undefined) {
+                const system = project.flavourSystem;
+                if (!system || typeof system !== 'object' || Array.isArray(system)) fail('Invalid flavour presentation.');
+                string(system.headline, 'Flavour headline', 300, true);
+                string(system.introduction, 'Flavour introduction', 2000, true);
+                const imageIndex = value => {
+                    if (!Number.isInteger(value) || value < 0 || value >= (project.galleryImages?.length || 0)) fail('Flavour artwork must reference a gallery image.');
+                };
+                imageIndex(system.masterIndex);
+                list(system.variants, 'Flavour variants', 16);
+                if (!system.variants.length) fail('Include at least one flavour variant.');
+                for (const variant of system.variants) {
+                    string(variant.name, 'Colour application name', 150, true);
+                    imageIndex(variant.logoIndex);
+                    imageIndex(variant.tubIndex);
+                    list(variant.palette, 'Flavour palette', 8);
+                    if (!variant.palette.length || variant.palette.some(colour => typeof colour !== 'string' || !/^#[0-9a-f]{6}$/i.test(colour))) fail('Palette colours must use six-digit hex values.');
+                }
+            }
             url(project.image, 'Project image', 'image');
             url(project.videoUrl, 'Video URL', 'image');
         }

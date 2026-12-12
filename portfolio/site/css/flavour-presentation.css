@@ -1,0 +1,27 @@
+.flavour-story { background: #fff8ee; color: #3c2118; border-color: #e0cab8; }
+.flavour-story h2 { color: #492318; }
+.flavour-copy, .flavour-intro-copy > p:not(.flavour-eyebrow) { color: #62483d; line-height: 1.75; max-width: 70ch; margin-bottom: 1.4rem; }
+.flavour-intro { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: clamp(1.2rem,3vw,2.5rem); align-items: center; }
+.flavour-intro-copy h3 { font-size: clamp(1.65rem,3.2vw,2.8rem); line-height: 1.2; margin-bottom: 1rem; color: #8b1d2c; }
+.flavour-eyebrow { color: #b5283b; font-weight: 800; letter-spacing: .16em; font-size: .8rem; margin-bottom: .8rem; }
+.flavour-story .project-artwork { border-radius: .55rem; background: transparent; }
+.flavour-story .project-artwork img { aspect-ratio: 1; object-fit: contain; }
+.flavour-logo-grid, .flavour-range-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 1rem; }
+.flavour-family-item { min-width: 0; margin: 0; }
+.flavour-family-item figcaption { font-size: .85rem; font-weight: 700; line-height: 1.4; padding: .65rem .2rem 0; }
+.flavour-boards { display: grid; gap: 1.4rem; }
+.flavour-pair-board { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); border: 1px solid #ddc7b8; border-radius: .8rem; overflow: hidden; }
+.flavour-variant { min-width: 0; padding: clamp(.8rem,2vw,1.4rem); background: #fffcf6; }
+.flavour-variant + .flavour-variant { border-left: 1px solid #ddc7b8; }
+.flavour-variant h3 { font-size: 1.15rem; line-height: 1.35; margin-bottom: .8rem; }
+.flavour-swatches { display: flex; list-style: none; padding: 0; margin: 0 0 1rem; overflow: hidden; border-radius: .4rem; border: 1px solid #bfae9b; }
+.flavour-swatch { flex: 1; height: 1.6rem; }
+.flavour-variant-images { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .6rem; }
+.flavour-pattern-detail { height: clamp(13rem,35vw,26rem); }
+.flavour-story .flavour-pattern-detail img { height: 100%; aspect-ratio: auto; object-fit: cover; object-position: center 54%; transform: scale(1.65); }
+@media (max-width: 700px) {
+  .flavour-intro { grid-template-columns: minmax(0,1fr); }
+  .flavour-logo-grid, .flavour-range-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: .9rem .65rem; }
+  .flavour-pair-board { grid-template-columns: minmax(0,1fr); }
+  .flavour-variant + .flavour-variant { border-left: 0; border-top: 1px solid #ddc7b8; }
+}
