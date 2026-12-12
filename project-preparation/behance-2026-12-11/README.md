@@ -1,11 +1,11 @@
 # تجهيز مشاريع Behance للنشر
 
-تم تجهيز ١٧ مشروعًا بناءً على الروابط المرسلة يوم ١١ ديسمبر ٢٠٢٦، بنفس حقول مشروع baabyy.com الموجود على الموقع.
+الدفعة بدأت بـ١٧ رابطًا يوم ١١ ديسمبر ٢٠٢٦. بعد دمج Expert Pharaoh أصبحت ١٦ مشروعًا مستقلًا؛ ١٢ منشورًا و٤ بانتظار الصور.
 
 ## الحالة
 
-- جاهز من ناحية العنوان والوصف المختصر واسم العميل والسنة المتاحة والتصنيف وحقول الجاليري: **١٧ مشروعًا**.
-- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **٦ مشاريع** بانتظار الصور الأصلية.
+- الحالة الحالية: **١٢ مشروعًا منشورًا من ١٦**، مع **٤ مشاريع بانتظار الصور**. المصدران الخاصان بـExpert Pharaoh مدمجان في صفحة واحدة.
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **٤ مشاريع** بانتظار الصور الأصلية.
 - صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ تمت مراجعة صور Touch أيضًا؛ تمت مراجعة صور Opals Store أيضًا؛ تمت مراجعة صور Creamy Dip وفكرة النظام اللوني أيضًا؛ تمت مراجعة صور YUKIDAMA وStoreHouse أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
 - **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
 - **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. الغلاف الجديد معتمد من المالك.
@@ -16,7 +16,7 @@
 - **Opals Store**: [منشور على الموقع](https://hboghdady.com/project.html?id=opals-store-logo-prints-2021)، بكوفر جديد من اللوجو ذي الخلفية الرمادي و٤ صور أصلية للشعار والكروت والفاتورة. يظهر في Logos & Branding وPrintings بنفس صفحة المشروع.
 - **Creamy Dip**: [منشور للمراجعة على الموقع](https://hboghdady.com/project.html?id=creamy-dip-flavored-logo-2021)، بكوفر جديد وعرض مخصص يربط ٨ نسخ لوجو بباليتاتها و٨ موكابس للعلب. تُستخدم أسماء الألوان مؤقتًا لحين وصول أسماء النكهات.
 - مشروع baabyy.com الحالي محفوظ كما هو.
-- التوزيع الأساسي: **١٠ Logos & Branding، و٤ Social Media، و٣ Magazines & Catalogues**.
+- التوزيع الأساسي بعد الدمج: **١٠ Logos & Branding، و٤ Social Media، و٢ Magazines & Catalogues**.
 
 ## قائمة الصور المطلوبة
 
@@ -35,9 +35,8 @@
 | 9 | [Creamy Dip: Logo & Flavour Identity](https://www.behance.net/gallery/227701445/Creamy-Dip-Flavored-Logo-%28Official%29-2021) | 2021 | Logos & Branding / Logos | Printings | مكتمل: الكوفر و٨ نسخ لوجو و٨ موكابس وعرض النظام اللوني |
 | 10 | [YUKIDAMA: Logo & Brand Guidelines](https://www.behance.net/gallery/227701927/YUKIDAMA-Logo-Brand-Guidelines-%28Official%29-2021) | 2021 | Logos & Branding / Brand Guidelines | Printings | مكتمل: كوفر المشروع و١٨ صورة وعرض منظم للهوية والتطبيقات |
 | 11 | [StoreHouse: Brand Guidelines](https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-%28Official%29-2022) | 2022 | Logos & Branding / Brand Guidelines | - | مكتمل: كوفر المشروع و١٦ صورة وعرض منظم للشعار والأيقونات والمساحات والألوان والخطوط |
-| 12 | [Expert Pharaoh: Brand Guidelines](https://www.behance.net/gallery/227702475/Expert-Pharaoh-Brand-Guidelines-2023-%28Official%29) | 2023 | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
+| 12 | [Expert Pharaoh: Brand Identity & Company Profile](https://hboghdady.com/project.html?id=expert-pharaoh-brand-guidelines-2023) | 2023–2024 | Logos & Branding / Brand Guidelines | Printings، Magazines & Catalogues | مكتمل: كوفر و٣٥ صورة من ٢٦ أصلًا، منها ١٢ صفحة بروفايل |
 | 13 | [Beit Tolba: Logo Design](https://www.behance.net/gallery/227702617/Beit-Tolba-Logo-2023-%28Official%29) | 2023 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
-| 14 | [Expert Pharaoh: Company Profile](https://www.behance.net/gallery/227702753/EXPERT-PHARAOH-Company-Profile-2024-%28Official%29) | 2024 | Magazines & Catalogues / Company Profiles | - | غلاف البروفايل والصفحات أو ملف PDF |
 | 15 | [ONE MORE: Brand Guidelines](https://www.behance.net/gallery/227704775/ONE-MORE-Brand-Guidelines-Official) | غير محددة | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
 | 16 | [RankPlore: August 2024 Social Media Calendar](https://www.behance.net/gallery/227704997/RankPlore-AUG-24-Social-Media-Calendar) | 2024 | Social Media / Campaigns | - | كل تصميمات كاليندر أغسطس 2024 |
 | 17 | [Aman Holding: 2025 Social Media Calendar](https://www.behance.net/gallery/243304073/Aman-Holding-Social-Media-25-Calendar) | 2025 | Social Media / Campaigns | - | كل تصميمات كاليندر 2025 |
@@ -63,7 +62,7 @@
 
 ## التحقق
 
-كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي ١١ مشروعًا مكتملًا من الدفعة و٦ مسودات مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الخمسة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
+كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي محدث بأحدث المشاريع العامة و٤ مسودات مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الستة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
 
 ## YUKIDAMA, 2026-12-12
 
@@ -74,3 +73,11 @@
 اعتمد المالك طريقة Creamy Dip وYUKIDAMA لكل المشاريع التالية، بدون تكرار التعليمات أو طلب موافقة إضافية إلا إذا طلب المراجعة أولًا. التعليمات الدائمة في [AGENTS.md](../../AGENTS.md) والتفاصيل في [PUBLISHING-WORKFLOW.md](../PUBLISHING-WORKFLOW.md).
 
 StoreHouse نُشر بغلاف مستقل و١٦ صورة أصلية موزعة على مقدمة و٨ فصول، بألوان الأخضر والأسود الخاصة بالهوية. تم فصل اللوحات من ٩ صور أصلية، مع إبقاء شرح الاستخدام وبناء الشعار. إجمالي الدفعة بعد هذا النشر ١١ من ١٧؛ يتبقى ٦، والجاي Expert Pharaoh: Brand Guidelines (2023).
+
+## Expert Pharaoh الموحد، ١٣ ديسمبر ٢٠٢٦
+
+تم دمج الشعار ودليل الهوية (٢٠٢٣) وبروفايل الشركة (٢٠٢٤) بطلب المالك. المشروع له كوفر مستقل و٣٥ صورة من ٢٦ أصلًا، في ١٤ فصلًا بألوان الهوية. يظهر بنفس الصفحة في Logos & Branding وPrintings وMagazines & Catalogues. المصدر رقم ١٤ محفوظ كسجل مدمج خارج قائمة المشاريع المستقلة.
+
+الحالة الحالية: **١٢ من ١٦ مشروعًا منشورًا، و٤ بانتظار الصور**. التالي **Beit Tolba: Logo Design (2023)**، ثم ONE MORE، RankPlore وAman Holding. ملفات المشاريع السابقة وbaabyy.com محفوظة.
+
+التحقق المحلي للمشروع الموحد: ٦ اختبارات ناجحة، و٣٦ صورة في عارض التكبير شاملة الكوفر، والتنقل والعودة للبداية والإغلاق. عرضا 390 و320 بكسل بدون تجاوز أفقي. إيماءة اللمس الفعلية لم تُحاكَ لعدم توفر إدخال لمس في أداة المراجعة؛ تنفيذ السوايب الحالي محفوظ.

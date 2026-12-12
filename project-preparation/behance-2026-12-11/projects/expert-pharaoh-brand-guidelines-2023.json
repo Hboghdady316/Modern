@@ -1,53 +1,1044 @@
 {
   "sequence": 12,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "logos-branding",
   "categoryName": "Logos & Branding",
   "source": {
     "behanceId": "227702475",
     "url": "https://www.behance.net/gallery/227702475/Expert-Pharaoh-Brand-Guidelines-2023-(Official)",
     "titleFromUrl": "Expert Pharaoh Brand Guidelines 2023 (Official)",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "Twenty-six original JPEGs supplied by the owner and visually reviewed: one logo, thirteen guidelines pages and twelve company profile pages.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Combined identity, guidelines, stationery, packaging and company profile, as requested by the owner."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "دليل الهوية بالكامل",
+  "missing": [],
+  "requestedMedia": "مكتمل: كوفر مستقل و٣٥ صورة تجمع الشعار ودليل الهوية والمطبوعات و١٢ صفحة بروفايل",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "The owner requested one combined project for the logo, brand guidelines and company profile. The existing identity ID is retained; no second public card is created.",
+    "All 26 supplied files are represented. Independent guideline panels are separated at their boundaries; meaningful construction and usage annotations remain visible. Shared business card and box scenes stay intact.",
+    "Thirty-five gallery assets are resized originals with lossless WebP encoding verified against the prepared pixels. The twelve profile pages remain whole and in source order.",
+    "Palette values and Fira Sans Display styles are transcribed from the supplied guidelines. The box is correctly captioned as packaging despite its source presentation header.",
+    "The profile is shown as design artwork. Its client lists, contact details, projections and business claims are not repeated as independently verified outcomes.",
+    "A separate AI-generated portfolio cover uses the supplied identity as reference; it is identified separately from the original gallery artwork."
   ],
   "project": {
     "id": "expert-pharaoh-brand-guidelines-2023",
-    "title": "Expert Pharaoh: Brand Guidelines",
+    "title": "Expert Pharaoh: Brand Identity & Company Profile",
     "platform": "Brand Guidelines",
-    "format": "Brand Guidelines",
-    "description": "Brand guidelines for Expert Pharaoh.",
+    "format": "Brand Identity & Company Profile",
+    "description": "A gold, black and cream identity built around a geometric pharaoh mask and an upward arrow. The project brings the logo, brand guidelines, stationery and packaging together with a twelve-page company profile.",
     "client": "Expert Pharaoh",
-    "year": "2023",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "year": "2023–2024",
+    "industry": "Export & International Trade",
+    "context": "Expert Pharaoh brand identity and guidelines (2023), combined with the company profile (2024).",
     "objective": "",
     "audience": "",
-    "role": "Brand guidelines design",
-    "approach": "",
+    "role": "Logo, brand guidelines, stationery, packaging application and company profile design",
+    "approach": "The angular pharaoh emblem and arrow establish a geometric visual language. Gold, black and cream, Fira Sans Display, hieroglyph-inspired patterns and directional arrows connect the identity applications to the profile layouts.",
     "outcomes": "",
-    "deliverables": "Brand guideline presentation",
+    "deliverables": "Primary logo, vertical and horizontal lockups, colour variants, construction and clear-space rules, colour and typography guidelines, three pattern treatments, stamps, letterhead, envelopes, business cards, shipping box mockup and twelve company profile pages.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/expert-pharaoh-brand-guidelines-2023/00-project-cover.webp",
+    "alt": "Expert Pharaoh gold emblem and cream wordmark on a dark architectural background with Brand Identity & Company Profile title",
+    "caption": "One identity across the logo, brand guidelines, print applications and company profile.",
+    "galleryImages": [
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/01-logo-primary.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/02-guidelines-opening.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/03-logo-vertical.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/04-logo-horizontal.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/05-logo-usage.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/06-logo-black-on-cream.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/07-logo-cream-on-gold.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/08-logo-construction.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/09-clear-space-vertical.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/10-clear-space-horizontal.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/11-typography.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/12-colour-palette.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/13-pattern-black.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/14-pattern-cream.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/15-pattern-gold.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/16-stamp-vertical.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/17-stamp-horizontal.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/18-letterhead.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/19-envelopes-front.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/20-envelopes-perspective.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/21-business-cards.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/22-shipping-box.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/23-guidelines-closing.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/24-company-profile-01.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/25-company-profile-02.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/26-company-profile-03.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/27-company-profile-04.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/28-company-profile-05.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/29-company-profile-06.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/30-company-profile-07.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/31-company-profile-08.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/32-company-profile-09.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/33-company-profile-10.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/34-company-profile-11.webp",
+      "../assets/projects/expert-pharaoh-brand-guidelines-2023/35-company-profile-12.webp"
+    ],
     "processImages": [],
-    "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "extraCategories": [
+      "printings",
+      "magazines-catalogues"
+    ],
+    "featuredOrder": 13,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
-    "videoUrl": ""
+    "videoUrl": "",
+    "aiProcess": "AI-generated portfolio cover using the supplied identity as reference. The gallery uses the original supplied design artwork.",
+    "brandBook": {
+      "headline": "From an Egyptian emblem to a complete company presentation",
+      "introduction": "A geometric pharaoh mask and upward arrow anchor Expert Pharaoh. The same gold, black and cream palette carries through its brand guidelines, corporate stationery, shipping box and 2024 company profile.",
+      "masterIndex": 0,
+      "captions": [
+        "Primary gold and cream logo",
+        "Original brand guidelines opening",
+        "Vertical logo lockup",
+        "Horizontal logo lockup",
+        "Full-colour logo and original background guidance",
+        "Black logo on cream",
+        "Cream logo on gold",
+        "Pharaoh mask, upward arrow and wordmark construction",
+        "Vertical logo clear-space rules",
+        "Horizontal logo clear-space rules",
+        "Fira Sans Display Light, Book and Bold",
+        "Original gold, black and cream specifications",
+        "Hieroglyph-inspired pattern on black",
+        "Hieroglyph-inspired pattern on cream",
+        "Hieroglyph-inspired pattern on gold",
+        "Vertical logo stamp mockup",
+        "Horizontal logo stamp mockup",
+        "Letterhead mockup with oversized emblem detail",
+        "Envelope front and back artwork",
+        "Envelope perspective mockup",
+        "Business card front and back mockup",
+        "Kraft shipping box mockup",
+        "Original brand guidelines closing",
+        "Company profile / Front cover",
+        "Company profile / Contents",
+        "Company profile / About the company",
+        "Company profile / Vision and mission",
+        "Company profile / Services layout",
+        "Company profile / Exported products layout",
+        "Company profile / Destinations infographic",
+        "Company profile / Export growth chart and projection",
+        "Company profile / Why Expert Pharaoh layout",
+        "Company profile / Client list layout",
+        "Company profile / Contact information layout",
+        "Company profile / Back cover"
+      ],
+      "palette": [
+        {
+          "name": "Gold",
+          "colour": "#b39124"
+        },
+        {
+          "name": "Black",
+          "colour": "#080808"
+        },
+        {
+          "name": "Cream",
+          "colour": "#f5eac9"
+        }
+      ],
+      "typeface": "Fira Sans Display Light, Book and Bold",
+      "theme": {
+        "background": "#f5eac9",
+        "text": "#080808",
+        "heading": "#66500c",
+        "copy": "#40381f",
+        "border": "#d1bf87"
+      },
+      "chapters": [
+        {
+          "title": "The brand guidelines",
+          "description": "The original opening sets the visual tone for the identity.",
+          "imageIndexes": [
+            1
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The emblem and its construction",
+          "description": "The original diagram brings a pharaoh mask and an upward arrow into one angular symbol, paired with a simple sans serif wordmark.",
+          "imageIndexes": [
+            7
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Two logo arrangements",
+          "description": "Vertical and horizontal lockups adapt the same emblem and wordmark to different spaces.",
+          "imageIndexes": [
+            2,
+            3
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "Colour and background",
+          "description": "Original usage guidance accompanies the full-colour mark, with black on cream and cream on gold alternatives.",
+          "imageIndexes": [
+            4,
+            5,
+            6
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Room around the mark",
+          "description": "The supplied clear-space diagrams define the spacing around both logo arrangements.",
+          "imageIndexes": [
+            8,
+            9
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "The palette and typography",
+          "description": "Three core colours and Fira Sans Display establish a consistent foundation for the identity and document layouts.",
+          "imageIndexes": [
+            10,
+            11
+          ],
+          "layout": "grid",
+          "palette": true
+        },
+        {
+          "title": "A pattern drawn from Egyptian forms",
+          "description": "Hieroglyph-inspired line drawings repeat across black, cream and gold backgrounds.",
+          "imageIndexes": [
+            12,
+            13,
+            14
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The stamps",
+          "description": "Two stamp mockups show how the vertical and horizontal marks work in a single colour.",
+          "imageIndexes": [
+            15,
+            16
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "Letterhead and business cards",
+          "description": "Large emblem details, fine lettering and gold accents connect the stationery applications.",
+          "imageIndexes": [
+            17,
+            20
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "The envelopes",
+          "description": "The envelope artwork and perspective mockup extend the same system across correspondence.",
+          "imageIndexes": [
+            18,
+            19
+          ],
+          "layout": "grid"
+        },
+        {
+          "title": "Packaging and the brand book close",
+          "description": "A kraft shipping box applies the identity in a practical format. The original closing board completes the guidelines.",
+          "imageIndexes": [
+            21,
+            22
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Company profile / The introduction",
+          "description": "The twelve-page 2024 company profile follows in its original order. The cover, contents, company introduction and vision establish the document structure.",
+          "imageIndexes": [
+            23,
+            24,
+            25,
+            26
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Company profile / Services and information",
+          "description": "A service mosaic, product list, destinations infographic and chart bring different information formats into the brand system.",
+          "imageIndexes": [
+            27,
+            28,
+            29,
+            30
+          ],
+          "layout": "wide"
+        },
+        {
+          "title": "Company profile / The closing pages",
+          "description": "The remaining layouts cover company strengths, the client list and contact details, followed by the branded back cover.",
+          "imageIndexes": [
+            31,
+            32,
+            33,
+            34
+          ],
+          "layout": "wide"
+        }
+      ]
+    }
+  },
+  "mergedSources": [
+    {
+      "sequence": 14,
+      "projectId": "expert-pharaoh-company-profile-2024",
+      "behanceId": "227702753",
+      "url": "https://www.behance.net/gallery/227702753/EXPERT-PHARAOH-Company-Profile-2024-(Official)",
+      "titleFromUrl": "EXPERT PHARAOH Company Profile 2024 (Official)",
+      "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+      "officialStatus": "official",
+      "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    }
+  ],
+  "publicUrl": "https://hboghdady.com/project.html?id=expert-pharaoh-brand-guidelines-2023",
+  "mediaPreparation": {
+    "assetDirectory": "portfolio/site/assets/projects/expert-pharaoh-brand-guidelines-2023/",
+    "galleryCount": 35,
+    "sourceFiles": 26,
+    "portfolioCoverCount": 1,
+    "images": [
+      {
+        "file": "01-logo-primary.webp",
+        "label": "Primary gold and cream logo",
+        "source": "Logo\\Expert Pharaoh Logo 1.0-01.jpg",
+        "sourceDimensions": [
+          6250,
+          6251
+        ],
+        "crop": null,
+        "dimensions": [
+          1800,
+          1800
+        ],
+        "bytes": 59676,
+        "losslessEncodingVerified": true,
+        "sha256": "dd4f9b083da7058614a3458f3a962a00c0ec8e69b6d6d286e3cebb04e33a4b46"
+      },
+      {
+        "file": "02-guidelines-opening.webp",
+        "label": "Original brand guidelines opening",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-01.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 959790,
+        "losslessEncodingVerified": true,
+        "sha256": "cdfbb4a70e5660f90bde9d351387ef8cb1dba81e03268922b8e0783c4310db42"
+      },
+      {
+        "file": "03-logo-vertical.webp",
+        "label": "Vertical logo lockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-02.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": [
+          0,
+          0,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1270,
+          1600
+        ],
+        "bytes": 104496,
+        "losslessEncodingVerified": true,
+        "sha256": "4ea08b7c7b2ad0694022bf9f77f49db0e8f96238adde6bf3baf05a6f011b295d"
+      },
+      {
+        "file": "04-logo-horizontal.webp",
+        "label": "Horizontal logo lockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-02.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": [
+          3542,
+          0,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1270,
+          1600
+        ],
+        "bytes": 101800,
+        "losslessEncodingVerified": true,
+        "sha256": "5473b69bf8daa3fd37edb94f67e50e5ff1d126fd7e1f6ece2d8d04a2c0b1e074"
+      },
+      {
+        "file": "05-logo-usage.webp",
+        "label": "Full-colour logo and original background guidance",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": [
+          0,
+          0,
+          7084,
+          2213
+        ],
+        "dimensions": [
+          2400,
+          750
+        ],
+        "bytes": 104124,
+        "losslessEncodingVerified": true,
+        "sha256": "7302fcb7312f53b40ba99bbd5070e877389ded3efe5e487a8aa46a7291bc7d06"
+      },
+      {
+        "file": "06-logo-black-on-cream.webp",
+        "label": "Black logo on cream",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": [
+          0,
+          2214,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1800,
+          1143
+        ],
+        "bytes": 71974,
+        "losslessEncodingVerified": true,
+        "sha256": "1fbcaa849a5c6104580daeda75badce642ece5d00711ba778cca33371ab70ef1"
+      },
+      {
+        "file": "07-logo-cream-on-gold.webp",
+        "label": "Cream logo on gold",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-03.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": [
+          3542,
+          2214,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1800,
+          1143
+        ],
+        "bytes": 80476,
+        "losslessEncodingVerified": true,
+        "sha256": "42492465aac0e1d5cc9b9808978dd143462367487d2c8b09f3fac03f07224f14"
+      },
+      {
+        "file": "08-logo-construction.webp",
+        "label": "Pharaoh mask, upward arrow and wordmark construction",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-04.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": [
+          0,
+          0,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          2400,
+          1512
+        ],
+        "bytes": 123284,
+        "losslessEncodingVerified": true,
+        "sha256": "8dc61ea1eea4fe20e0a9b1865655863ffe646f5e8d9e1d7bdb4b9b4ad651c6ce"
+      },
+      {
+        "file": "09-clear-space-vertical.webp",
+        "label": "Vertical logo clear-space rules",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-05.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1428,
+          1800
+        ],
+        "bytes": 61074,
+        "losslessEncodingVerified": true,
+        "sha256": "3b20329b8ad1ef9ad2e80f189d5101e7e818513f29bf8284cb1c4620753ed14d"
+      },
+      {
+        "file": "10-clear-space-horizontal.webp",
+        "label": "Horizontal logo clear-space rules",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-05.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          0,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1428,
+          1800
+        ],
+        "bytes": 56622,
+        "losslessEncodingVerified": true,
+        "sha256": "1e778772099c72b03a812f74d5e595f266b2d837a810fba28b6d382ea01f85e7"
+      },
+      {
+        "file": "11-typography.webp",
+        "label": "Fira Sans Display Light, Book and Bold",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-06.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1587,
+          2000
+        ],
+        "bytes": 142476,
+        "losslessEncodingVerified": true,
+        "sha256": "a1801b75c0cd16966133a742ff5b0343883b9c99ffef8ff05da1ceb13624182f"
+      },
+      {
+        "file": "12-colour-palette.webp",
+        "label": "Original gold, black and cream specifications",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-06.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          0,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1428,
+          1800
+        ],
+        "bytes": 46186,
+        "losslessEncodingVerified": true,
+        "sha256": "93507192d62095a3fcf842c878deb15a076df880afa0089c28bc475d2c5217c9"
+      },
+      {
+        "file": "13-pattern-black.webp",
+        "label": "Hieroglyph-inspired pattern on black",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-07.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          0,
+          7084,
+          2213
+        ],
+        "dimensions": [
+          2200,
+          687
+        ],
+        "bytes": 37746,
+        "losslessEncodingVerified": true,
+        "sha256": "58420dd61ebbd27f8490633e571e430cd189f4250001aa6c51423f0a4a208219"
+      },
+      {
+        "file": "14-pattern-cream.webp",
+        "label": "Hieroglyph-inspired pattern on cream",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-07.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          2215,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1800,
+          1143
+        ],
+        "bytes": 76966,
+        "losslessEncodingVerified": true,
+        "sha256": "a529e81a1a1e60c968e9589d691099b462dd97912ec1bff1964f4ed7eb68bcdf"
+      },
+      {
+        "file": "15-pattern-gold.webp",
+        "label": "Hieroglyph-inspired pattern on gold",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-07.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          2215,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1800,
+          1143
+        ],
+        "bytes": 113716,
+        "losslessEncodingVerified": true,
+        "sha256": "2a0bb31d8ea195b883076a3178904a07a765fa391c56010b4be34d5bb3dd1e59"
+      },
+      {
+        "file": "16-stamp-vertical.webp",
+        "label": "Vertical logo stamp mockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-08.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          710,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1698,
+          1800
+        ],
+        "bytes": 1793066,
+        "losslessEncodingVerified": true,
+        "sha256": "5b1d9c0da142b8e7d1b6604e85e0d6c594c77f63412dcc7c59b482f6c0e875ce"
+      },
+      {
+        "file": "17-stamp-horizontal.webp",
+        "label": "Horizontal logo stamp mockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-08.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          710,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1698,
+          1800
+        ],
+        "bytes": 1906890,
+        "losslessEncodingVerified": true,
+        "sha256": "e2cc2312b27e2cc012dfac911a02b3ae8faa62e1237b830c927984a3fc8b1e23"
+      },
+      {
+        "file": "18-letterhead.webp",
+        "label": "Letterhead mockup with oversized emblem detail",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-09.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          710,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          2400,
+          1272
+        ],
+        "bytes": 217892,
+        "losslessEncodingVerified": true,
+        "sha256": "b758ae18131765e45cdf733f7346397da9c327827db9de9960ce186364b55c3c"
+      },
+      {
+        "file": "19-envelopes-front.webp",
+        "label": "Envelope front and back artwork",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-10.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          710,
+          3542,
+          4464
+        ],
+        "dimensions": [
+          1698,
+          1800
+        ],
+        "bytes": 989668,
+        "losslessEncodingVerified": true,
+        "sha256": "261aac54aa000e34802b0c0d5a19a28bbd21453fb2197281a57736a6006b8751"
+      },
+      {
+        "file": "20-envelopes-perspective.webp",
+        "label": "Envelope perspective mockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-10.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          3542,
+          710,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          1698,
+          1800
+        ],
+        "bytes": 1434096,
+        "losslessEncodingVerified": true,
+        "sha256": "3b9afc37d7588aec961b0a386369f97bef33dbe392d2e1e7384cd1ffb2f9a962"
+      },
+      {
+        "file": "21-business-cards.webp",
+        "label": "Business card front and back mockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-11.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          710,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          2400,
+          1272
+        ],
+        "bytes": 2241068,
+        "losslessEncodingVerified": true,
+        "sha256": "447e90f03dd1e8e4605693b14c519aefb28a03941c5c3678d8a7532c9abdacc7"
+      },
+      {
+        "file": "22-shipping-box.webp",
+        "label": "Kraft shipping box mockup",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-12.jpg",
+        "sourceDimensions": [
+          7084,
+          5314
+        ],
+        "crop": [
+          0,
+          710,
+          7084,
+          4464
+        ],
+        "dimensions": [
+          2400,
+          1272
+        ],
+        "bytes": 1038782,
+        "losslessEncodingVerified": true,
+        "sha256": "9d46872bc26830915c769a8a670433994c8841a81dc5546d3ddc611b13b0005b"
+      },
+      {
+        "file": "23-guidelines-closing.webp",
+        "label": "Original brand guidelines closing",
+        "source": "Brand Guidelines\\Brand Guidelines 1.0-13.jpg",
+        "sourceDimensions": [
+          7084,
+          5313
+        ],
+        "crop": null,
+        "dimensions": [
+          2200,
+          1650
+        ],
+        "bytes": 151716,
+        "losslessEncodingVerified": true,
+        "sha256": "20fd7958f42e5c70953f458a196a0b5e0549c2b632f3965b8c0496490ecfe545"
+      },
+      {
+        "file": "24-company-profile-01.webp",
+        "label": "Company profile / Front cover",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-01.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 1121610,
+        "losslessEncodingVerified": true,
+        "sha256": "1a75bf5fdc516c09a9d00ffb60b15ba3e4ee678d8b035745b52cd8eb8b649a36"
+      },
+      {
+        "file": "25-company-profile-02.webp",
+        "label": "Company profile / Contents",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-02.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 238148,
+        "losslessEncodingVerified": true,
+        "sha256": "27f56655fccd6236c2e55185b72f208180314fe3a031daa87b056b682af7017c"
+      },
+      {
+        "file": "26-company-profile-03.webp",
+        "label": "Company profile / About the company",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-03.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 2488120,
+        "losslessEncodingVerified": true,
+        "sha256": "55f86d6559c4fbc3012689213bfe10284fdafdf0b155eaa7eca61148672acfdc"
+      },
+      {
+        "file": "27-company-profile-04.webp",
+        "label": "Company profile / Vision and mission",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-04.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 230390,
+        "losslessEncodingVerified": true,
+        "sha256": "f679012e8acc99204b4eccc9b270a0cb9c46dc9ee693c9759afb3994bc0f3656"
+      },
+      {
+        "file": "28-company-profile-05.webp",
+        "label": "Company profile / Services layout",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-05.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 2260902,
+        "losslessEncodingVerified": true,
+        "sha256": "84186261ac3b5536abdcfba96b81c1285b794d5b73858d56906888eb11e1cda7"
+      },
+      {
+        "file": "29-company-profile-06.webp",
+        "label": "Company profile / Exported products layout",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-06.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 1824788,
+        "losslessEncodingVerified": true,
+        "sha256": "fefcc7fcebac54444002ce017a309761c9cbaa609f9e582ec4df1081dd4de694"
+      },
+      {
+        "file": "30-company-profile-07.webp",
+        "label": "Company profile / Destinations infographic",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-07.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 1301352,
+        "losslessEncodingVerified": true,
+        "sha256": "64676a69e230a6a1333eb6c02d205ef7da3d1ce0db120a6bc35e6b07f364d16d"
+      },
+      {
+        "file": "31-company-profile-08.webp",
+        "label": "Company profile / Export growth chart and projection",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-08.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 261476,
+        "losslessEncodingVerified": true,
+        "sha256": "25f1e657c47c8d8682e07bbf7b9245d23302533d5ff8c84cc25c65f62dfde87a"
+      },
+      {
+        "file": "32-company-profile-09.webp",
+        "label": "Company profile / Why Expert Pharaoh layout",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-09.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 199600,
+        "losslessEncodingVerified": true,
+        "sha256": "22725143c5bf6e3eb3f0c635f0477ff330199ce6c8fcfc459b8383c21f41dd09"
+      },
+      {
+        "file": "33-company-profile-10.webp",
+        "label": "Company profile / Client list layout",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-10.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 193068,
+        "losslessEncodingVerified": true,
+        "sha256": "81333ef4cbce727f16da9806e87c815bd8968cb9b0e6c4197c0ff833ebc1b5d2"
+      },
+      {
+        "file": "34-company-profile-11.webp",
+        "label": "Company profile / Contact information layout",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-11.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 240126,
+        "losslessEncodingVerified": true,
+        "sha256": "85d2a195584dfa8c754239df2312512b5c9080e5a99b325ce3be2d4e4d99033f"
+      },
+      {
+        "file": "35-company-profile-12.webp",
+        "label": "Company profile / Back cover",
+        "source": "Company Profile\\Expert Pharaoh Company Profile 1.0-12.jpg",
+        "sourceDimensions": [
+          8000,
+          4500
+        ],
+        "crop": null,
+        "dimensions": [
+          2800,
+          1575
+        ],
+        "bytes": 1073614,
+        "losslessEncodingVerified": true,
+        "sha256": "3f5d82564e79803842a85f774495c059e776f370c332a723ab9240b47ee03284"
+      }
+    ],
+    "cover": {
+      "file": "00-project-cover.webp",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "bytes": 1158028,
+      "generationMode": "Built-in image_gen; supplied logo and brand guidelines opening used as references. New portfolio cover only.",
+      "prompt": "Create one polished landscape 16:9 portfolio project cover for Expert Pharaoh, an Egyptian export company's identity and company profile design. Use reference 1 as the EXACT existing logo to preserve: angular gold pharaoh mask with upward arrow, cream EXPERT wordmark and gold PHARAOH below. Keep all its geometry and proportions intact; no invented logo. Reference 2 is supporting brand atmosphere only: deep warm brown, near-black, restrained gold #B39124 and cream #F5EAC9. New editorial cover composition: generous margins, very large original logo lockup on left half, elegant subtle architectural shadow texture extending across background, on right half bold readable cream sans-serif typography EXACTLY 'BRAND IDENTITY' then '& COMPANY PROFILE' beneath in gold. Smaller line 'EXPERT PHARAOH' above this category label. Minimal confident premium composition, high contrast, beautifully balanced at thumbnail size. No extra logos, no designer credits, no invented products, no company performance claims, no books or mockups.",
+      "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-b022928f-0755-4368-be27-bcd0287ad2b6.png",
+      "sha256": "3eb241256cd666672f84e65779ff6609890598267c28b427c63ccc25a945cc8e"
+    },
+    "processing": "Twenty-six supplied originals represented in 35 gallery assets. Complete guideline panels cropped at their boundaries; repetitive presentation bars excluded from application crops. Construction and usage guidance retained. All twelve company profile pages preserved whole and in order. Gallery artwork resized and encoded as lossless WebP, verified against prepared pixels; no redrawing or recolouring."
+  },
+  "verification": {
+    "testCommand": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs",
+    "workingDirectory": "Modern",
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "publicAndEditableContentValidated": true,
+    "priorPublicContentUnchanged": true,
+    "localBrowser": {
+      "galleryImagesLoaded": 36,
+      "uniqueGalleryImages": 36,
+      "wraparound": true,
+      "enlargement": true,
+      "chapterLinks": true,
+      "closePreview": true,
+      "viewportWidthsTested": [
+        390,
+        320
+      ],
+      "horizontalOverflow": false,
+      "touchSwipe": "Existing pointer-based swipe implementation retained. Browser automation exposes no touch input, so an actual finger swipe was not simulated."
+    }
   }
 }

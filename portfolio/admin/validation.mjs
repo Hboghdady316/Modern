@@ -28,7 +28,7 @@ function url(value, label, kind = 'web') {
     if (!['https:', 'http:'].includes(parsed.protocol) || parsed.username || parsed.password)
         fail(`${label} must use HTTP(S), without embedded credentials.`);
 }
-function strings(value, label) { list(value, label, 30); value.forEach(v => string(v, label, 300)); }
+function strings(value, label, max = 30) { list(value, label, max); value.forEach(v => string(v, label, 300)); }
 export function validateContent(input) {
     // Reject special keys before copying or merging imported JSON.
     function inspect(value) { if (value && typeof value === 'object')
@@ -120,7 +120,7 @@ export function validateContent(input) {
             bool(project.visible, 'Project visibility');
             for (const key of ['galleryImages','processImages']) {
                 if (project[key] === undefined) continue;
-                list(project[key], key, 30);
+                list(project[key], key, key === 'galleryImages' ? 60 : 30);
                 project[key].forEach(value => url(value, key, 'image'));
             }
             if (project.brandBook !== undefined) {
@@ -140,7 +140,7 @@ export function validateContent(input) {
                     if (!Number.isInteger(value) || value < 0 || value >= (project.galleryImages?.length || 0)) fail('Brand artwork must reference a gallery image.');
                 };
                 imageIndex(book.masterIndex);
-                strings(book.captions, 'Brand artwork captions');
+                strings(book.captions, 'Brand artwork captions', 60);
                 if (book.captions.length !== project.galleryImages.length) fail('Provide a caption for every brand image.');
                 list(book.palette, 'Brand palette', 8);
                 for (const colour of book.palette) {
@@ -154,7 +154,7 @@ export function validateContent(input) {
                     string(chapter.description, 'Brand chapter description', 2000);
                     if (!['grid', 'wide', 'logos'].includes(chapter.layout)) fail('Invalid brand chapter layout.');
                     if (chapter.palette !== undefined) bool(chapter.palette, 'Brand chapter palette');
-                    list(chapter.imageIndexes, 'Brand chapter images', 30);
+                    list(chapter.imageIndexes, 'Brand chapter images', 60);
                     chapter.imageIndexes.forEach(imageIndex);
                 }
             }

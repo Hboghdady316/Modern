@@ -78,6 +78,28 @@ test('brand chapters reject missing artwork, unsafe colours and unsupported layo
     assert.throws(() => validateContent(content), /theme colour/);
 });
 
+test('combined identity and profile galleries allow sixty captioned images and reject overflow', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.galleryImages = Array(60).fill('../assets/placeholder.svg');
+    project.brandBook = {
+        headline: 'Identity and company profile', introduction: 'A complete project.', masterIndex: 0,
+        typeface: 'Fira Sans Display', captions: Array(60).fill('Original artwork'), palette: [],
+        chapters: [{ title: 'All artwork', description: '', imageIndexes: Array.from({length: 60}, (_, i) => i), layout: 'wide' }],
+    };
+    assert.doesNotThrow(() => validateContent(content));
+    project.galleryImages.push('../assets/placeholder.svg');
+    assert.throws(() => validateContent(content), /galleryImages.*60/);
+    project.galleryImages.pop();
+    project.brandBook.captions.push('Overflow');
+    assert.throws(() => validateContent(content), /captions.*60/);
+    project.brandBook.captions.pop();
+    project.brandBook.chapters[0].imageIndexes.push(60);
+    assert.throws(() => validateContent(content), /chapter images.*60/);
+    project.brandBook.chapters[0].imageIndexes = [60];
+    assert.throws(() => validateContent(content), /reference a gallery image/);
+});
+
 test('owner sign-in, drafts, publishing, private media, recovery and inbox delivery', async t => {
     const root = await mkdtemp(path.join(tmpdir(), 'galaxy-admin-test-'));
     await mkdir(path.join(root, 'portfolio/site/data'), { recursive: true });

@@ -1,25 +1,20 @@
 {
   "sequence": 14,
-  "status": "awaiting-original-artwork",
+  "status": "merged",
   "categoryId": "magazines-catalogues",
   "categoryName": "Magazines & Catalogues",
   "source": {
     "behanceId": "227702753",
     "url": "https://www.behance.net/gallery/227702753/EXPERT-PHARAOH-Company-Profile-2024-(Official)",
     "titleFromUrl": "EXPERT PHARAOH Company Profile 2024 (Official)",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "All twelve original company profile JPEGs supplied by the owner and reviewed.",
     "officialStatus": "official",
     "classification": "Prepared from the title; confirm visual details when original artwork arrives."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "غلاف البروفايل والصفحات أو ملف PDF",
+  "missing": [],
+  "requestedMedia": "مكتمل: مدمج ضمن مشروع Expert Pharaoh الموحد",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Merged into expert-pharaoh-brand-guidelines-2023 at the owner’s request. This record preserves the original source link and sequence; it is not a separate public project."
   ],
   "project": {
     "id": "expert-pharaoh-company-profile-2024",
@@ -49,5 +44,7 @@
     "visible": false,
     "archived": false,
     "videoUrl": ""
-  }
+  },
+  "mergedInto": "expert-pharaoh-brand-guidelines-2023",
+  "publicUrl": "https://hboghdady.com/project.html?id=expert-pharaoh-brand-guidelines-2023"
 }
