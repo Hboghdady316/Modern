@@ -70,7 +70,10 @@
 .project-viewer-stage:has(#viewer-next[hidden]) { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr); }
 .project-viewer-stage:has(#viewer-next[hidden]) .project-viewer-image { grid-column: 1; }
 .project-page:has(.project-viewer[open]) { overflow: hidden; }
-@media (max-width: 760px) { .project-hero { grid-template-columns: minmax(0,1fr); } }
+@media (max-width: 900px) {
+  .project-hero { grid-template-columns: minmax(0,1fr); }
+  .project-hero > #project-showcase { order: -1; }
+}
 
 .galaxy-page { background: radial-gradient(ellipse at 76% 0, #241341 0%, transparent 49rem), #070a17; }
 .galaxy-main { padding-bottom: clamp(2rem, 6vw, 5rem); }
