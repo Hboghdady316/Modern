@@ -49,6 +49,19 @@ async function loadSiteContent() {
 const initialContent = document.getElementById('initial-site-content');
 const navigationContent = takeNavigationContent();
 export const siteContent = initialContent ? JSON.parse(initialContent.textContent) : navigationContent || await loadSiteContent();
+// Static content keeps one editable project; include it in its additional collections.
+const sharedProjects = siteContent.categories.filter(category => category.visible !== false)
+    .flatMap(category => category.projects.filter(project => project.visible !== false && !project.archived && !project.placeholder));
+for (const category of siteContent.categories) {
+    if (category.visible === false) continue;
+    const ids = new Set(category.projects.map(project => project.id));
+    for (const project of sharedProjects) {
+        if (project.extraCategories?.includes(category.id) && !ids.has(project.id)) {
+            category.projects.push(project);
+            ids.add(project.id);
+        }
+    }
+}
 if (!isPreview) window.addEventListener('pageswap', event => {
     const destination = event.activation?.entry?.url;
     if (destination) offerNavigationContent(siteContent, destination);

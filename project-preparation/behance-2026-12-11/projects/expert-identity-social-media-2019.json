@@ -1,56 +1,210 @@
 {
   "sequence": 2,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "social-media",
   "categoryName": "Social Media",
   "source": {
     "behanceId": "227700293",
     "url": "https://www.behance.net/gallery/227700293/Expert-Identity-SM-(Official)-2019",
     "titleFromUrl": "Expert Identity SM (Official) 2019",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "24 original project images supplied by the owner and visually reviewed on 12 December 2026.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed from the supplied logo, stationery mockups and social media artwork."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "عرض الهوية وتصميمات السوشيال ميديا",
+  "missing": [],
+  "requestedMedia": "مكتمل: ٦ صور للهوية والمطبوعات و١٨ تصميم سوشيال ميديا",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented.",
-    "Main category follows SM in the title; Identity also suggests Logos & Branding. Confirm scope from artwork."
+    "24 original images supplied by the owner and visually reviewed: 6 identity and stationery images, followed by 18 social media designs.",
+    "Gallery follows the supplied order. The stationery suite is the cover.",
+    "Lossless WebP exports preserve every decoded RGB pixel and the full source dimensions. No artwork was generated, redrawn, cropped or recoloured.",
+    "Primary category: Social Media / Campaigns. Additional collections: Logos & Branding and Printings, sharing the same project ID.",
+    "2019 comes from the original supplied project title. No performance results or client brief have been inferred."
   ],
   "project": {
     "id": "expert-identity-social-media-2019",
     "title": "Expert: Identity & Social Media",
     "platform": "Campaigns",
     "format": "Identity & Social Media",
-    "description": "Identity and social media design for Expert.",
-    "client": "Expert",
+    "description": "A black, white and gold identity for Expert Dental Center and Dr. Ramy Rashad, extended across stationery and 18 social media designs for launch teasers, dental care, offers and seasonal content.",
+    "client": "Expert Dental Center / Dr. Ramy Rashad",
     "year": "2019",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "industry": "Dental care",
+    "context": "Official identity and social media project, 2019.",
     "objective": "",
     "audience": "",
-    "role": "Identity and social media design",
-    "approach": "",
+    "role": "Logo, stationery and social media design",
+    "approach": "A tooth-shaped mark integrates a gold X into the Expert name. Enlarged curves carry the identity across business cards, folders, letterhead and notebooks. Social artwork combines the same logo with photographic compositions, visual metaphors and bold headlines.",
     "outcomes": "",
-    "deliverables": "Identity and social media artwork",
+    "deliverables": "Logo presentation, business card mockup, presentation folder mockup, stationery overview, letterhead mockup, spiral notebook mockup and 18 social media designs.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/expert-identity-social-media-2019/04-stationery-suite.webp",
+    "alt": "Expert Dental Center stationery suite with a gold and white tooth-shaped logo on black, including letterhead, folder, notebook and business cards.",
+    "caption": "Expert Dental Center: identity and stationery",
+    "galleryImages": [
+      "../assets/projects/expert-identity-social-media-2019/01-logo-primary.webp",
+      "../assets/projects/expert-identity-social-media-2019/02-business-cards.webp",
+      "../assets/projects/expert-identity-social-media-2019/03-presentation-folder.webp",
+      "../assets/projects/expert-identity-social-media-2019/04-stationery-suite.webp",
+      "../assets/projects/expert-identity-social-media-2019/05-letterhead.webp",
+      "../assets/projects/expert-identity-social-media-2019/06-spiral-notebooks.webp",
+      "../assets/projects/expert-identity-social-media-2019/07-coming-soon-smile.webp",
+      "../assets/projects/expert-identity-social-media-2019/08-yellow-retirement.webp",
+      "../assets/projects/expert-identity-social-media-2019/09-crusher-teeth.webp",
+      "../assets/projects/expert-identity-social-media-2019/10-family-smile-offers.webp",
+      "../assets/projects/expert-identity-social-media-2019/11-couple-of-smiles.webp",
+      "../assets/projects/expert-identity-social-media-2019/12-only-kids.webp",
+      "../assets/projects/expert-identity-social-media-2019/13-implant-stability.webp",
+      "../assets/projects/expert-identity-social-media-2019/14-never-rots.webp",
+      "../assets/projects/expert-identity-social-media-2019/15-can-you-imagine.webp",
+      "../assets/projects/expert-identity-social-media-2019/16-meet-our-team.webp",
+      "../assets/projects/expert-identity-social-media-2019/17-just-smile.webp",
+      "../assets/projects/expert-identity-social-media-2019/18-did-you-know.webp",
+      "../assets/projects/expert-identity-social-media-2019/19-help-your-teeth.webp",
+      "../assets/projects/expert-identity-social-media-2019/20-teeth-caring-tips.webp",
+      "../assets/projects/expert-identity-social-media-2019/21-contest.webp",
+      "../assets/projects/expert-identity-social-media-2019/22-keep-it-white.webp",
+      "../assets/projects/expert-identity-social-media-2019/23-fluoride.webp",
+      "../assets/projects/expert-identity-social-media-2019/24-halloween.webp"
+    ],
     "processImages": [],
     "extraCategories": [
-      "logos-branding"
+      "logos-branding",
+      "printings"
     ],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "featuredOrder": 3,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
     "videoUrl": ""
+  },
+  "publicUrl": "https://hboghdady.com/project.html?id=expert-identity-social-media-2019",
+  "media": {
+    "assetDirectory": "portfolio/site/assets/projects/expert-identity-social-media-2019/",
+    "galleryCount": 24,
+    "identityAndStationeryCount": 6,
+    "socialMediaCount": 18,
+    "imagesLossless": true,
+    "images": [
+      {
+        "file": "01-logo-primary.webp",
+        "sha256": "150c3336ce9e7aa15576163d3d7b39fbff35f75cc72654349912aa46a3ddc7e8",
+        "sourceSha256": "2f742b822d3101b34245d55a7f004e5c17fc087c52a4147474a20c754ce3b587"
+      },
+      {
+        "file": "02-business-cards.webp",
+        "sha256": "d12174ff08aff50ed5c220d73a77b01f54ca600e29f11ebfad70df367ec7f911",
+        "sourceSha256": "4561ffe1136f58600ed2dcdc0f572eb6ae7d490b1c0740176145222fd7d4bbdc"
+      },
+      {
+        "file": "03-presentation-folder.webp",
+        "sha256": "75d1729c8d888c2db15894dd295f0b9ab98406e60d3cf7751bea0d32655e11dd",
+        "sourceSha256": "9b2a69b3a0b024208a9643022c5b47b91528a0f38c8cb6514d5e5a8a5b977583"
+      },
+      {
+        "file": "04-stationery-suite.webp",
+        "sha256": "b2b4dd3083bc3043256d01dd7f5e69a3fdaa1d020b0b60713f0671cb44b74c1a",
+        "sourceSha256": "62fc6c0342264fd148273190c2df098487f99180962c6f59d6aa632569dbdd61"
+      },
+      {
+        "file": "05-letterhead.webp",
+        "sha256": "5a9e27e62a9546da0629566a2b7e5e0d9432380e0e3c9ea61cd2313c00478779",
+        "sourceSha256": "6fcceda1c94a862ef17b1e35d384c6ad2d5bd5f5678dd9a39c1decf3045edf10"
+      },
+      {
+        "file": "06-spiral-notebooks.webp",
+        "sha256": "d9f9fc3ccd51967996c46ef6c46a62ff6181174360cb71a9e7d54991713ba725",
+        "sourceSha256": "b5afa0a831ea26558ac0aa0404d9d2e5132edd6c55e156daac87eb90fd1b6a54"
+      },
+      {
+        "file": "07-coming-soon-smile.webp",
+        "sha256": "0745b496663539298fc93050db8a45771d383386642dddedd82a67d14c84d3ab",
+        "sourceSha256": "208d32169ed0b310363a14bb7aa12ef0d26bb58b58477fe4b6b1c7e40e10880e"
+      },
+      {
+        "file": "08-yellow-retirement.webp",
+        "sha256": "cbabd8eca2d360361fa30269b34bf5e63bb7b242ab6f0675e1d453fdc848a194",
+        "sourceSha256": "bc1d5e65e26a50efe4c6c097c98a310f7151612021ad6f58683c3b015c59d064"
+      },
+      {
+        "file": "09-crusher-teeth.webp",
+        "sha256": "c3045c06546a89468cb1fbba3c287ef0769d91c971fc0da8db1c105f731e12e0",
+        "sourceSha256": "624a62f16d09587ad2e8cf932e52e1f2c21f665a079ef925b0a196f8d27a32ab"
+      },
+      {
+        "file": "10-family-smile-offers.webp",
+        "sha256": "b6f19b35969298c93b74631290b8a10e67228ad53b1529500d48d0958ca0e703",
+        "sourceSha256": "b3b440f37f756247407a064508c9fa1b3494bb348d0024d812c627265acdabd6"
+      },
+      {
+        "file": "11-couple-of-smiles.webp",
+        "sha256": "49fc6390602d125a536be4e68a60756b2f1a6d2f5fee47b1543d443bd93d3a7f",
+        "sourceSha256": "b0526c23494186c003d95ea2b1055a3e443e288d56f84179f7d582c81bce30a6"
+      },
+      {
+        "file": "12-only-kids.webp",
+        "sha256": "d06cd1162e31edabba207e913f7a412aae91f6ddb1f2efe7070c5fb217a301d9",
+        "sourceSha256": "589d7074d11f9d4571a4c4cc9c324e52a748087a74c04274f88ee08a0b95a957"
+      },
+      {
+        "file": "13-implant-stability.webp",
+        "sha256": "f522c1d33eb49a4f2aa16b6140eee6d53752187dc6be1b6f107efd123e81cf2c",
+        "sourceSha256": "fe19946e4d008854a9f6620e3724732fb305e9d975de404c9e332bce99136589"
+      },
+      {
+        "file": "14-never-rots.webp",
+        "sha256": "478ca2bba88ad19f29b3b77ad4e140813c5b41a376d46e67c96b9610bd41379d",
+        "sourceSha256": "b5c386347250a8d172b2570b792f25ac7abb88d2ad848446d6d3fd99bc0ce9b5"
+      },
+      {
+        "file": "15-can-you-imagine.webp",
+        "sha256": "15b4a7bafcd21b9280973e8521c0d2c9d0479c87112dcef339bd4e094b81ce9b",
+        "sourceSha256": "6614589ab371f8a0e80af55684e57cff7ea33c9c62547690e040984b147d689e"
+      },
+      {
+        "file": "16-meet-our-team.webp",
+        "sha256": "48efbb28c3bb4a11e5e1aa44861dd524846c0ac0ede3467648e5196b95f726d7",
+        "sourceSha256": "d32d2e1d7ab5c941569a5609ffe9b858059c0e34b6578c97aa5862c3a85a17c2"
+      },
+      {
+        "file": "17-just-smile.webp",
+        "sha256": "6c6ab5252ea2f1c32013f389a951e3bc37965c7fd6dcd5b45de027fff0464129",
+        "sourceSha256": "9172a700b07dbc06239ba7248cf1dfd4dee33b774d9dda6fe2965c8ff2f78d18"
+      },
+      {
+        "file": "18-did-you-know.webp",
+        "sha256": "7bb714cb6eeac540b38f288cea0a508b82ffb6dcaa52a579d373c9804ee332d4",
+        "sourceSha256": "db643a844b4a69055e8952dd186104b8e88cd06f2156355c50aae58ce0ce43bd"
+      },
+      {
+        "file": "19-help-your-teeth.webp",
+        "sha256": "984934c1732b64333ed7004a48ae32ddc17203ff895a0d17dd5047badaa79250",
+        "sourceSha256": "9e770365b0b1fb5ba614527dad268cb44a93d7c1affa8ff3926f78875da7e036"
+      },
+      {
+        "file": "20-teeth-caring-tips.webp",
+        "sha256": "da0c07dde31e210b5e1a92e642dbba636843badbb71eadee5c960124267b3e63",
+        "sourceSha256": "dbf38db6eb525515953f7feb9e4a20c87ec6546dc332733dc1c3cc449af35c9c"
+      },
+      {
+        "file": "21-contest.webp",
+        "sha256": "b073a0535eb5fc24d65690ff296292913616a0479bf561f3d6e1dc8dffa4aaee",
+        "sourceSha256": "86bae37fb906406a8e5dde12f5b5ed7afba9ffea41d4ee77b730256bc1141d86"
+      },
+      {
+        "file": "22-keep-it-white.webp",
+        "sha256": "8a80bec8b2a16159d6456ab5263d7e96aa54a4561266becbe31b5312a4523fb9",
+        "sourceSha256": "681ff92a55b6684ab20f0c74bb47cac45d11995faf8943005091f11b2bfeab7e"
+      },
+      {
+        "file": "23-fluoride.webp",
+        "sha256": "cbf17f261fdbdefdf591002351df6e837376511b7461f20d95daab563bc66321",
+        "sourceSha256": "4274428aa3fb865484b87de8702ae9e2cf2e653e0f740067533c585431629a36"
+      },
+      {
+        "file": "24-halloween.webp",
+        "sha256": "57a99562757f7afc6497d9074111ab1fa59badcf8eff5524907f4f7518bd7402",
+        "sourceSha256": "3f8978485698ae04a2fc5cfbb3f56d4f221d993e9f71e618b5fbc41da00e3641"
+      }
+    ]
   }
 }

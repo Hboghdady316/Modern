@@ -5,8 +5,9 @@
 ## الحالة
 
 - جاهز من ناحية العنوان والوصف المختصر واسم العميل والسنة المتاحة والتصنيف وحقول الجاليري: **١٧ مشروعًا**.
-- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **١٦ مشروعًا** بانتظار الصور الأصلية.
-- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ بقية المشاريع ما زالت من العناوين فقط.
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **١٥ مشروعًا** بانتظار الصور الأصلية.
+- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
+- **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
 - مشروع baabyy.com الحالي محفوظ كما هو.
 - التوزيع الأساسي: **١٠ Logos & Branding، و٤ Social Media، و٣ Magazines & Catalogues**.
 
@@ -17,7 +18,7 @@
 | # | المشروع | السنة | التصنيف الأساسي / الفرعي | تصنيف إضافي | الصور المطلوبة |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [VOO CARS: Logo Design](https://www.behance.net/gallery/226706473/VOO-CARS-Logo-%28Official%29-2019) | 2019 | Logos & Branding / Logos | - | مكتمل: ٦ صور وفيديو مقدمة البراند |
-| 2 | [Expert: Identity & Social Media](https://www.behance.net/gallery/227700293/Expert-Identity-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | Logos & Branding | عرض الهوية وتصميمات السوشيال ميديا |
+| 2 | [Expert: Identity & Social Media](https://www.behance.net/gallery/227700293/Expert-Identity-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | Logos & Branding، Printings | مكتمل: ٦ صور للهوية والمطبوعات و١٨ للسوشيال ميديا |
 | 3 | [TURZILLA: Logo Concept](https://www.behance.net/gallery/227700471/TURZILLA-Logo-%28Unofficial%29-2019) | 2019 | Logos & Branding / Logos | - | عرض الشعار غير الرسمي |
 | 4 | [TurZilla: Company Profile](https://www.behance.net/gallery/227700609/TurZilla-Company-Profile-%28Official%29-2019) | 2019 | Magazines & Catalogues / Company Profiles | - | غلاف البروفايل والصفحات أو ملف PDF |
 | 5 | [Gorgov: Social Media Designs](https://www.behance.net/gallery/227700781/Gorgov-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | - | تصميمات السوشيال ميديا كاملة |
@@ -38,7 +39,7 @@
 
 - **TURZILLA: Logo Concept** مشروع غير رسمي؛ يظل واضحًا كـ concept، منفصلًا عن مشروع TurZilla Company Profile الرسمي.
 - **ONE MORE**: السنة غير موجودة في الرابط، فمتروكة فارغة.
-- **Expert: Identity & Social Media**: تصنيفه مبدئيًا Social Media مع Logos & Branding إضافي، إلى أن نراجع الصور.
+- **Expert: Identity & Social Media**: تصنيفه Social Media / Campaigns، مع Logos & Branding وPrintings بعد مراجعة الصور.
 - كل مشروع له ملف مستقل في [projects](projects/)، يحتوي البيانات الجاهزة وأسباب الانتظار ورابطه الأصلي. [batch.json](batch.json) يجمع الدفعة بالكامل.
 - لا توجد ادعاءات عن نتائج أو ألوان أو أدوات أو تفاصيل بصرية لم نراجعها.
 
@@ -48,11 +49,11 @@
 2. راجع الأصل وافصل اللوحات المتعددة بدون تعديل التصميم أو الألوان، ثم جهز صور الويب داخل portfolio/site/assets/projects/<project-id>/.
 3. املأ image وgalleryImages وalt وcaption. راجع النصوص مقابل الصور، وأكمل تفاصيل مؤكدة فقط.
 4. ادمج project في أحدث نسخة من المحتوى تحت categoryId؛ حافظ على baabyy.com وأي تعديلات أحدث. استخدم extraCategories للأعمال المشتركة بدون إنشاء مشروع مكرر.
-5. ارفع placeholder=false وvisible=true بعد اكتمال الصور. في النشر الثابت، استخدم publicContent من portfolio/admin/store.mjs لتجهيز النسخة العامة وتوزيع التصنيفات الإضافية.
+5. ارفع placeholder=false وvisible=true بعد اكتمال الصور. في النشر الثابت، احتفظ بسجل واحد لكل مشروع؛ يوزع site-content.js التصنيفات الإضافية عند العرض، بينما يوزعها publicContent عند النشر من لوحة الإدارة.
 6. اختبر الصور والجاليري والموبايل، ثم انشر وتحقق من hboghdady.com.
 
 هذه الملفات خارج portfolio/site، لذلك لا تظهر كروت فارغة أو صور بديلة على الموقع اللايف. ملف الاستيراد المحلي المدمج موجود في .portfolio-data/behance-import.json ولا يُرفع إلى GitHub Pages.
 
 ## التحقق
 
-كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي VOO CARS مكتملًا و١٦ مسودة مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
+كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي VOO CARS وExpert مكتملين و١٥ مسودة مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
