@@ -1,53 +1,204 @@
 {
   "sequence": 4,
-  "status": "awaiting-original-artwork",
+  "status": "published",
   "categoryId": "magazines-catalogues",
   "categoryName": "Magazines & Catalogues",
   "source": {
     "behanceId": "227700609",
     "url": "https://www.behance.net/gallery/227700609/TurZilla-Company-Profile-(Official)-2019",
     "titleFromUrl": "TurZilla Company Profile (Official) 2019",
-    "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+    "evidence": "Official logo and 13 original page images supplied by the owner and visually reviewed. Generated portfolio cover explicitly approved by the owner before publication.",
     "officialStatus": "official",
-    "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+    "classification": "Confirmed from the supplied company profile images, including the travel content and 2019 footer."
   },
-  "missing": [
-    "Original project artwork",
-    "Cover selection",
-    "Visual review and gallery ordering"
-  ],
-  "requestedMedia": "غلاف البروفايل والصفحات أو ملف PDF",
+  "missing": [],
+  "requestedMedia": "مكتمل: الغلاف المعتمد و١٣ صورة للبروفايل",
   "reviewNotes": [
-    "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-    "No style, colours, tools, client brief, performance results or image count have been invented."
+    "Owner supplied the official logo and 13 company profile page images. The original page order is preserved, including the closing decorative artwork.",
+    "A new portfolio cover was generated from the official logo, shown to the owner and explicitly approved before publication. It is separate from the original company profile pages.",
+    "All WebP exports preserve decoded source RGB pixels and original dimensions. Profile pages were not generated, redrawn, cropped or recoloured.",
+    "Owner explicitly requested no PDF download button. The PDF is not included in the public site and no download link is added.",
+    "Travel and tourism context and the year 2019 are visible in the supplied profile. Company claims shown in the artwork are historical source content, not independently verified outcomes.",
+    "Keep this official company profile separate from the unofficial logo concept project."
   ],
   "project": {
     "id": "turzilla-company-profile-2019",
     "title": "TurZilla: Company Profile",
     "platform": "Company Profiles",
     "format": "Company Profile",
-    "description": "Company profile design for TurZilla.",
-    "client": "TurZilla",
+    "description": "A landscape company profile for TurZilla Travel, combining Egyptian destination photography with orange and blue branding. The presentation covers the company introduction, values, goals, mission, vision, services, team and contact details.",
+    "client": "TurZilla Travel",
     "year": "2019",
-    "industry": "",
-    "context": "Official project, as labelled in the original portfolio title.",
+    "industry": "Travel & Tourism",
+    "context": "Official TurZilla company profile, 2019. Presented separately from the unofficial TURZILLA logo concept.",
     "objective": "",
     "audience": "",
     "role": "Company profile design",
-    "approach": "",
+    "approach": "Landscape layouts combine destination photography, dark overlays, orange headings and white body text. Blue and orange service icons, recurring rules and three-dot details link the pages.",
     "outcomes": "",
-    "deliverables": "Company profile layout and pages",
+    "deliverables": "13 company profile page images and an approved portfolio cover.",
     "credits": "Design: Haitham Boghdady",
-    "image": "",
-    "alt": "",
-    "caption": "",
-    "galleryImages": [],
+    "image": "../assets/projects/turzilla-company-profile-2019/00-approved-cover.webp",
+    "alt": "TurZilla company profile cover with the orange and blue logo, dinosaur and flight path on white, with Company Profile and 2019 beneath.",
+    "caption": "TurZilla: Company Profile, 2019",
+    "galleryImages": [
+      "../assets/projects/turzilla-company-profile-2019/01-profile-cover.webp",
+      "../assets/projects/turzilla-company-profile-2019/02-about-us.webp",
+      "../assets/projects/turzilla-company-profile-2019/03-our-values.webp",
+      "../assets/projects/turzilla-company-profile-2019/04-our-goals.webp",
+      "../assets/projects/turzilla-company-profile-2019/05-our-mission.webp",
+      "../assets/projects/turzilla-company-profile-2019/06-our-vision.webp",
+      "../assets/projects/turzilla-company-profile-2019/07-why-turzilla.webp",
+      "../assets/projects/turzilla-company-profile-2019/08-services.webp",
+      "../assets/projects/turzilla-company-profile-2019/09-our-team-1.webp",
+      "../assets/projects/turzilla-company-profile-2019/10-our-team-2.webp",
+      "../assets/projects/turzilla-company-profile-2019/11-contact-us.webp",
+      "../assets/projects/turzilla-company-profile-2019/12-thank-you.webp",
+      "../assets/projects/turzilla-company-profile-2019/13-closing-artwork.webp"
+    ],
     "processImages": [],
     "extraCategories": [],
-    "featuredOrder": 0,
-    "placeholder": true,
-    "visible": false,
+    "featuredOrder": 5,
+    "placeholder": false,
+    "visible": true,
     "archived": false,
     "videoUrl": ""
-  }
+  },
+  "media": {
+    "assetDirectory": "portfolio/site/assets/projects/turzilla-company-profile-2019/",
+    "galleryCount": 13,
+    "coverCount": 1,
+    "imagesLossless": true,
+    "coverApproval": "Owner explicitly approved the generated cover and authorized publication in this conversation.",
+    "pdfDownload": false,
+    "images": [
+      {
+        "file": "00-approved-cover.webp",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "c144c60853116cc78b7d2a4fa48e6db2ef569750b67fb9bd000ad9f333529aa7",
+        "sourceSha256": "690c40d905ff926a06e1da6ec49abf8e788babccfdf0f1094c6ab9176437071a"
+      },
+      {
+        "file": "01-profile-cover.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "bcf726be44d5fd868b8b13a4fcfb85f434ba47bcefa840e93244d74af395ad8d",
+        "sourceSha256": "cf7832eb0078a24cab681aa2624b8faf77b5cd72dd1329fc70aa2f68d8a29335"
+      },
+      {
+        "file": "02-about-us.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "484f088f36a9929da747ab6ac769940d74a21785a6118ddb19a194db307e00a5",
+        "sourceSha256": "5c596acf8054201f6b24f0279c3d66ee9ad64ffa2391c6b73e5aa6429cbf2762"
+      },
+      {
+        "file": "03-our-values.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "0bb896fc548b58ff9e1e0312c8ef43a662dc6117631fd1eede889556a1206bbd",
+        "sourceSha256": "67dd476f7ca91c89036fcbd07fd7127956e7ad6cf59bfc9250519cf6a45eb9aa"
+      },
+      {
+        "file": "04-our-goals.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "1e88f360c5678d89de71c3b1235042d10a6c4585dbdab3c27fb3f6074544a6fd",
+        "sourceSha256": "b548283c2799865bd1fdfb97a35b4ad0da891e24e087c2b89b7123f7f03e0b0a"
+      },
+      {
+        "file": "05-our-mission.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "f190637ddc0c1a6a5a4d7af0641a63501e11d7795c2f20d2cf9ba2dd38b8d067",
+        "sourceSha256": "9fbbed2e44143fca4d85b69a48a4e69e443ffd8b3f8b50aeaa0a2a0e78784f6c"
+      },
+      {
+        "file": "06-our-vision.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "d5e2bd5a0eebb5c64d9415ac48bc692433aedc28dcd7c27dd1ac4b929d69643b",
+        "sourceSha256": "04ee8ad5867305a13fc6bb5464b734ae1fd8144f0c647031dcb61ce0cc523c68"
+      },
+      {
+        "file": "07-why-turzilla.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "fcbd432c3480166a51880c8c326f9b81646d14bc42b00ad0b8f491215a76bcf1",
+        "sourceSha256": "8af0e48f5e0e922d12a19e2d77bf9ded91e22697bf97f1631d960c038a10456a"
+      },
+      {
+        "file": "08-services.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "a2f501fc0b476df8c228bbf249e17c25fb62be84350d253446d21fa61dcbce42",
+        "sourceSha256": "de29355be065eeccddcb1fb28a557d72253cdeb428afecec3f7c67a51b008b8a"
+      },
+      {
+        "file": "09-our-team-1.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "53db3406d0f1b0d9622e4e336053a3fe3dadef9b8450e706fadc07f105051c63",
+        "sourceSha256": "6969c23433378f2aaf812483cb2abd51c0a28576466df5d81eb373388f78111c"
+      },
+      {
+        "file": "10-our-team-2.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "c0ba650f64c9de38b6e925b9d42711e7f7d05800553538724edc42ca7dca07fc",
+        "sourceSha256": "e3f9cb99fd7333a4b357f421e1d4edc9db4f3649e62891b34d3f23b659410929"
+      },
+      {
+        "file": "11-contact-us.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "a07f89ca469530d95fc67105f08efd9fc73aef8a7574997ed27864f7af888780",
+        "sourceSha256": "8d6b230e2992b8955c5b33a81b7c17123bd8247e8259cf239144e08c2f6f64d2"
+      },
+      {
+        "file": "12-thank-you.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "8538036a11012b63989033182956749f3d4682f10eb9159af7b7bb35d8cf50a1",
+        "sourceSha256": "f6b5b64d3493023375de8bdac87624d2481bb0a69b582c911820e67d4ba19c70"
+      },
+      {
+        "file": "13-closing-artwork.webp",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "sha256": "80fcbaa178351626358c96779a452a761474d5c0b4be993513bee4b895148794",
+        "sourceSha256": "3b1c800cc6c3ec6fb0fd1e21ca3c11991106505f8910ee0d259672e1e2428157"
+      }
+    ]
+  },
+  "publicUrl": "https://hboghdady.com/project.html?id=turzilla-company-profile-2019"
 }
