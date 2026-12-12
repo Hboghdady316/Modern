@@ -5,13 +5,14 @@
 ## الحالة
 
 - جاهز من ناحية العنوان والوصف المختصر واسم العميل والسنة المتاحة والتصنيف وحقول الجاليري: **١٧ مشروعًا**.
-- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **١١ مشروعًا** بانتظار الصور الأصلية.
-- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **١٠ مشاريع** بانتظار الصور الأصلية.
+- صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ تمت مراجعة صور Touch أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
 - **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
 - **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. الغلاف الجديد معتمد من المالك.
 - **TurZilla Company Profile**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-company-profile-2019)، بالغلاف المعتمد و١٣ صورة للبروفايل، بدون زر تحميل PDF.
 - **Gorgov**: [منشور على الموقع](https://hboghdady.com/project.html?id=gorgov-social-media-2019)، بالغلاف المعتمد و١٥ تصميم سوشيال ميديا.
 - **Beyoot Furniture**: [منشور على الموقع](https://hboghdady.com/project.html?id=beyoot-furniture-catalogue-2019)، كوفر مشروع جديد و٢٤ صورة أصلية للغلافين و٢٢ فاصلًا. نطاق العمل هو الأغلفة والفواصل.
+- **Touch**: [منشور على الموقع](https://hboghdady.com/project.html?id=touch-logo-prints-2020)، بكوفر جديد من اللوجو ذي الخلفية البينك و٦ صور أصلية للشعار والكروت والفلاير. يظهر في Logos & Branding وPrintings بنفس صفحة المشروع.
 - مشروع baabyy.com الحالي محفوظ كما هو.
 - التوزيع الأساسي: **١٠ Logos & Branding، و٤ Social Media، و٣ Magazines & Catalogues**.
 
@@ -27,7 +28,7 @@
 | 4 | [TurZilla: Company Profile](https://www.behance.net/gallery/227700609/TurZilla-Company-Profile-%28Official%29-2019) | 2019 | Magazines & Catalogues / Company Profiles | - | مكتمل: الغلاف المعتمد و١٣ صورة للبروفايل |
 | 5 | [Gorgov: Social Media Designs](https://www.behance.net/gallery/227700781/Gorgov-SM-%28Official%29-2019) | 2019 | Social Media / Campaigns | - | مكتمل: الغلاف المعتمد و١٥ تصميم سوشيال ميديا |
 | 6 | [Beyoot Furniture: Catalogue Cover & Dividers](https://www.behance.net/gallery/227700915/Beyoot-Furniture-Catalogue-Layout-%28Official%29-2019) | 2019 | Magazines & Catalogues / Catalogues | - | مكتمل: كوفر المشروع والغلافان و٢٢ فاصلًا |
-| 7 | [Touch: Logo & Print Design](https://www.behance.net/gallery/227701041/Touch-Logo-Prints-%28Official%29-2020) | 2020 | Logos & Branding / Logos | Printings | الشعار وتطبيقات المطبوعات |
+| 7 | [Touch: Logo & Print Design](https://www.behance.net/gallery/227701041/Touch-Logo-Prints-%28Official%29-2020) | 2020 | Logos & Branding / Logos | Printings | مكتمل: كوفر المشروع و٦ صور أصلية للشعار والمطبوعات |
 | 8 | [Opals Store: Logo & Print Design](https://www.behance.net/gallery/227701199/Opals-Store-Logo-Prints-%28Official%29-2021) | 2021 | Logos & Branding / Logos | Printings | الشعار وتطبيقات المطبوعات |
 | 9 | [Creamy Dip Flavored: Logo Design](https://www.behance.net/gallery/227701445/Creamy-Dip-Flavored-Logo-%28Official%29-2021) | 2021 | Logos & Branding / Logos | - | الشعار وعرضه الأصلي |
 | 10 | [YUKIDAMA: Logo & Brand Guidelines](https://www.behance.net/gallery/227701927/YUKIDAMA-Logo-Brand-Guidelines-%28Official%29-2021) | 2021 | Logos & Branding / Brand Guidelines | - | عرض الشعار ودليل الهوية بالكامل |
@@ -60,4 +61,4 @@
 
 ## التحقق
 
-كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي VOO CARS وExpert وTURZILLA وبروفايل TurZilla وGorgov وBeyoot مكتملين و١١ مسودة مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.
+كل ملفات المشاريع مطابقة لقواعد بيانات الموقع، والمعرّفات فريدة، والتصنيفات موجودة، ومشروع baabyy.com وصوره العشرة محفوظون. ملف الاستيراد المحلي يحتوي VOO CARS وExpert وTURZILLA وبروفايل TurZilla وGorgov وBeyoot وTouch مكتملين و١٠ مسودات مخفية؛ النسخة العامة لا تعرض أي مشروع ناقص الصور. اجتازت اختبارات الموقع الثلاثة بالأمر `node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs`.

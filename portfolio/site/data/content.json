@@ -296,6 +296,44 @@
           "visible": true,
           "archived": false,
           "videoUrl": ""
+        },
+        {
+          "id": "touch-logo-prints-2020",
+          "title": "Touch: Logo & Print Design",
+          "platform": "Logos",
+          "format": "Logo & Print Design",
+          "description": "Logo and print design for Touch Beauty Center, presented in dusty pink and cream. The project includes two logo colour applications, business card mockups, an opening offers flyer and a print collection presentation.",
+          "client": "Touch Beauty Center",
+          "year": "2020",
+          "industry": "Beauty & Personal Care",
+          "context": "Logo and printed promotional material for Touch Beauty Center.",
+          "objective": "",
+          "audience": "",
+          "role": "Logo and print design",
+          "approach": "A woman’s profile is framed by flowing hair and petal-like curves alongside a script wordmark. Dusty pink and cream carry through the logo applications, business cards and opening offers flyer.",
+          "outcomes": "",
+          "deliverables": "Logo colour applications, business card designs, opening offers flyer and print presentation mockups.",
+          "credits": "Logo and print design: Haitham Boghdady",
+          "image": "../assets/projects/touch-logo-prints-2020/00-project-cover.webp",
+          "alt": "Touch Beauty Center portfolio cover featuring the cream logo on dusty pink, with flowing tonal curves and the label Logo & Print Design.",
+          "caption": "Touch: Logo & Print Design",
+          "galleryImages": [
+            "../assets/projects/touch-logo-prints-2020/01-logo-cream-background.webp",
+            "../assets/projects/touch-logo-prints-2020/02-logo-pink-background.webp",
+            "../assets/projects/touch-logo-prints-2020/03-business-cards-cream-front.webp",
+            "../assets/projects/touch-logo-prints-2020/04-business-cards-pink-front.webp",
+            "../assets/projects/touch-logo-prints-2020/05-opening-flyer.webp",
+            "../assets/projects/touch-logo-prints-2020/06-print-design-collection.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [
+            "printings"
+          ],
+          "featuredOrder": 8,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": ""
         }
       ],
       "visible": true

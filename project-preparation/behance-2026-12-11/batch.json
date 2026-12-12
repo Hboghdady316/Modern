@@ -8,9 +8,9 @@
   "galleryPreparation": "Follow baabyy.com: extract separate panels from composite presentations without changing original artwork, use web-optimized local assets, select a real cover, preserve panel order, and use the existing gallery viewer with mobile swipes.",
   "counts": {
     "total": 17,
-    "published": 6,
+    "published": 7,
     "publishable": 0,
-    "awaitingArtwork": 11
+    "awaitingArtwork": 10
   },
   "projects": [
     {
@@ -1170,57 +1170,135 @@
     },
     {
       "sequence": 7,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "logos-branding",
       "categoryName": "Logos & Branding",
       "source": {
         "behanceId": "227701041",
         "url": "https://www.behance.net/gallery/227701041/Touch-Logo-Prints-(Official)-2020",
         "titleFromUrl": "Touch Logo Prints (Official) 2020",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "Six original images supplied by the owner and visually reviewed. Owner identified the preferred logo for the cover and instructed cover creation followed by publication.",
         "officialStatus": "official",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed logo and print design for Touch Beauty Center from the supplied artwork."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "الشعار وتطبيقات المطبوعات",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر المشروع و٦ صور أصلية للشعار والمطبوعات",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented."
+        "Six original images supplied by the owner and visually reviewed: two logo colour applications, two business card mockups, one opening offers flyer mockup and one print collection presentation.",
+        "Owner selected the second, pink-background logo as the preferred basis for a new portfolio cover, and authorized creation followed by publication.",
+        "A separate landscape portfolio cover was generated from the second logo image. All six original images remain in the supplied order in the gallery, without cropping, recolouring or redrawing.",
+        "Lossless WebP exports preserve source dimensions and decoded RGB pixels. The original composite print presentation remains intact as supplied.",
+        "Primary category is Logos & Branding / Logos, with Printings as an additional category using the same canonical project page. No claims about sales results, tools, photography or a full brand guidelines document are made."
       ],
       "project": {
         "id": "touch-logo-prints-2020",
         "title": "Touch: Logo & Print Design",
         "platform": "Logos",
         "format": "Logo & Print Design",
-        "description": "Logo and print design for Touch.",
-        "client": "Touch",
+        "description": "Logo and print design for Touch Beauty Center, presented in dusty pink and cream. The project includes two logo colour applications, business card mockups, an opening offers flyer and a print collection presentation.",
+        "client": "Touch Beauty Center",
         "year": "2020",
-        "industry": "",
-        "context": "Official project, as labelled in the original portfolio title.",
+        "industry": "Beauty & Personal Care",
+        "context": "Logo and printed promotional material for Touch Beauty Center.",
         "objective": "",
         "audience": "",
         "role": "Logo and print design",
-        "approach": "",
+        "approach": "A woman’s profile is framed by flowing hair and petal-like curves alongside a script wordmark. Dusty pink and cream carry through the logo applications, business cards and opening offers flyer.",
         "outcomes": "",
-        "deliverables": "Logo artwork and print applications",
-        "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "deliverables": "Logo colour applications, business card designs, opening offers flyer and print presentation mockups.",
+        "credits": "Logo and print design: Haitham Boghdady",
+        "image": "../assets/projects/touch-logo-prints-2020/00-project-cover.webp",
+        "alt": "Touch Beauty Center portfolio cover featuring the cream logo on dusty pink, with flowing tonal curves and the label Logo & Print Design.",
+        "caption": "Touch: Logo & Print Design",
+        "galleryImages": [
+          "../assets/projects/touch-logo-prints-2020/01-logo-cream-background.webp",
+          "../assets/projects/touch-logo-prints-2020/02-logo-pink-background.webp",
+          "../assets/projects/touch-logo-prints-2020/03-business-cards-cream-front.webp",
+          "../assets/projects/touch-logo-prints-2020/04-business-cards-pink-front.webp",
+          "../assets/projects/touch-logo-prints-2020/05-opening-flyer.webp",
+          "../assets/projects/touch-logo-prints-2020/06-print-design-collection.webp"
+        ],
         "processImages": [],
         "extraCategories": [
           "printings"
         ],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 8,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
         "videoUrl": ""
+      },
+      "media": {
+        "assetDirectory": "portfolio/site/assets/projects/touch-logo-prints-2020/",
+        "galleryCount": 6,
+        "portfolioCoverCount": 1,
+        "imagesLossless": true,
+        "publicationAuthorization": "Owner requested a cover based on the pink logo, followed by project publication.",
+        "images": [
+          {
+            "file": "00-project-cover.webp",
+            "dimensions": [
+              1672,
+              941
+            ],
+            "sha256": "5d36fcb662aa755515c64874155277c151745191dd35e0e948d892be4641391d",
+            "sourceSha256": "8c64f2f6445dcd2b2f79b2ded11b6ce57defe98a6c582144b18145e332c6a49f"
+          },
+          {
+            "file": "01-logo-cream-background.webp",
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "sha256": "278aba8c1b80fa847423b475ffd483913f77e48ecde03be23e591e3e8a30da78",
+            "sourceSha256": "e655e006d2c08c52d391d6154c4f3918f5bb466a3ca8b19a39146fb6f335d497"
+          },
+          {
+            "file": "02-logo-pink-background.webp",
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "sha256": "e2c3e4a91c0892190cc261817bb3831299132f3da0708491cd5ff306fcfcc195",
+            "sourceSha256": "3f0b509dc08337a78f4f2c477be29325c96d5314b5339be3878ca6dd25616670"
+          },
+          {
+            "file": "03-business-cards-cream-front.webp",
+            "dimensions": [
+              1920,
+              1280
+            ],
+            "sha256": "e6226a0f2c24f71a977379e4f2f042af238f9f8fcbef632179bafa0ba9d4f2b5",
+            "sourceSha256": "ba09c561a451edfc21809825cd803fe900d200108413fb6d52362d278f042140"
+          },
+          {
+            "file": "04-business-cards-pink-front.webp",
+            "dimensions": [
+              1920,
+              1280
+            ],
+            "sha256": "a0e29a5495a2dfa1e780c76d136a264a2017e6fc56b3441efc8fe424f0f3c8c8",
+            "sourceSha256": "b5d733b45f6e8fe14387234155a269a7fd2013b005dbe891a974681f85944b1d"
+          },
+          {
+            "file": "05-opening-flyer.webp",
+            "dimensions": [
+              1920,
+              1280
+            ],
+            "sha256": "875e3b9e986e4e8284c04892b70a52495f5341fdfd5a2e271eb26d0f02ae62ef",
+            "sourceSha256": "847a470dde33673ed80727a9dfffda8b6bf6fe65941ffd72d8895f75bc36795c"
+          },
+          {
+            "file": "06-print-design-collection.webp",
+            "dimensions": [
+              1600,
+              1600
+            ],
+            "sha256": "610ddf256b53dcfe3de823f7da8673e87c83fb5314cb78360fbb35589955fe8f",
+            "sourceSha256": "b7ffc8b938d85e4020b5c25d7ab630fcf3fcffc521bb570d342c5a1a8cc16005"
+          }
+        ]
       }
     },
     {
