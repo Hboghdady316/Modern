@@ -20,6 +20,22 @@ function privateProjectFixture() {
     return content;
 }
 
+test('skills allow unassigned proficiency and retain valid zero and numeric ratings', () => {
+    const content = privateProjectFixture();
+    const skill = { name: 'Brand Identity Design', category: 'Branding', color: '#00d4e5', description: 'Logo design and visual identity systems.' };
+    content.skills = [skill];
+    assert.doesNotThrow(() => validateContent(content));
+    for (const value of [null, 0, 85, 100]) {
+        skill.level = value;
+        assert.doesNotThrow(() => validateContent(content));
+        assert.equal(publicContent(JSON.stringify(content)).skills[0].level, value);
+    }
+    for (const value of [-1, 101, '85', '', NaN]) {
+        skill.level = value;
+        assert.throws(() => validateContent(content), /Skill level/);
+    }
+});
+
 test('project sorting dates accept exact calendar dates and reject invalid dates', () => {
     const content = privateProjectFixture(), project = content.categories[0].projects[0];
     for (const value of ['', '2024-02-29', '2019-08-12']) {

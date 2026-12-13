@@ -15,12 +15,17 @@ whenReady(() => {
         projects: skills,
         getLayout: () => siteContent.settings.defaultLayout,
         label: 'Skill planets',
-        labelFor: skill => `${skill.name} · ${skill.level}%`,
+        labelFor: skill => Number.isFinite(skill.level) ? `${skill.name} · ${skill.level}%` : skill.name,
         onSelect(skill) {
             document.getElementById('skill-dialog-title').textContent = skill.name;
             document.getElementById('skill-dialog-category').textContent = skill.category;
-            document.getElementById('skill-dialog-meter').value = skill.level;
-            document.getElementById('skill-dialog-level').textContent = `${skill.level}%`;
+            const rated = Number.isFinite(skill.level);
+            const meter = document.getElementById('skill-dialog-meter');
+            const level = document.getElementById('skill-dialog-level');
+            meter.hidden = !rated;
+            meter.value = rated ? skill.level : 0;
+            level.hidden = !rated;
+            level.textContent = rated ? `${skill.level}%` : '';
             const description = document.getElementById('skill-dialog-description');
             description.textContent = skill.description;
             description.hidden = !skill.description;

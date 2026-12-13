@@ -217,7 +217,7 @@ export function validateContent(input) {
     for (const skill of input.skills) {
         for (const key of ['name', 'category', 'description'])
             string(skill[key], `Skill ${key}`, key === 'description' ? 2000 : 200, key === 'name');
-        if (!Number.isFinite(skill.level) || skill.level < 0 || skill.level > 100)
+        if (skill.level != null && (!Number.isFinite(skill.level) || skill.level < 0 || skill.level > 100))
             fail('Skill level must be between 0 and 100.');
         if (!/^#[0-9a-f]{6}$/i.test(skill.color))
             fail('Skill color must use a six-digit hex value.');

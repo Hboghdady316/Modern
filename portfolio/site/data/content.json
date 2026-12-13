@@ -2029,100 +2029,102 @@
   ],
   "skills": [
     {
-      "name": "React",
-      "category": "Frontend",
-      "level": 95,
-      "color": "#61DAFB",
-      "position": [
-        3,
-        0,
-        0
-      ],
-      "description": "Advanced React development with hooks, context, and performance optimization"
+      "name": "Brand Identity Design",
+      "category": "Branding",
+      "level": null,
+      "color": "#00d4e5",
+      "description": "Creating cohesive brand identities through logo design, color palettes, typography, and visual systems that reflect each brand’s personality."
     },
     {
-      "name": "Node.js",
-      "category": "Backend",
-      "level": 90,
-      "color": "#339933",
-      "position": [
-        2.1,
-        2.1,
-        0
-      ],
-      "description": "Server-side JavaScript with Express, APIs, and microservices architecture"
+      "name": "Brand Guidelines",
+      "category": "Branding",
+      "level": null,
+      "color": "#00d4e5",
+      "description": "Developing clear guidelines that keep logos, colors, typography, and brand applications consistent across print and digital touchpoints."
     },
     {
-      "name": "TypeScript",
-      "category": "Frontend",
-      "level": 88,
-      "color": "#3178C6",
-      "position": [
-        0,
-        3,
-        0
-      ],
-      "description": "Type-safe JavaScript development with advanced TypeScript patterns"
+      "name": "Art Direction",
+      "category": "Creative Direction",
+      "level": null,
+      "color": "#b46cff",
+      "description": "Shaping visual direction and guiding creative execution to deliver a consistent look across campaigns and brand experiences."
     },
     {
-      "name": "Python",
-      "category": "AI/ML",
-      "level": 85,
-      "color": "#3776AB",
-      "position": [
-        -2.1,
-        2.1,
-        0
-      ],
-      "description": "Machine learning, data analysis, and backend development with Python"
+      "name": "Creative Concept Development",
+      "category": "Creative Direction",
+      "level": null,
+      "color": "#b46cff",
+      "description": "Turning creative briefs into focused concepts through research, visual exploration, and ideas built around the brand’s goals."
     },
     {
-      "name": "AWS",
-      "category": "Cloud",
-      "level": 82,
-      "color": "#FF9900",
-      "position": [
-        -3,
-        0,
-        0
-      ],
-      "description": "Cloud infrastructure, serverless computing, and DevOps on AWS"
+      "name": "Arabic & English Typography",
+      "category": "Typography",
+      "level": null,
+      "color": "#52d68a",
+      "description": "Combining Arabic and English typography with balanced hierarchy, thoughtful spacing, and clear readability across print and digital layouts."
     },
     {
-      "name": "Docker",
-      "category": "DevOps",
-      "level": 80,
-      "color": "#2496ED",
-      "position": [
-        -2.1,
-        -2.1,
-        0
-      ],
-      "description": "Containerization, orchestration, and deployment automation"
+      "name": "Advertising Campaign Design",
+      "category": "Campaigns",
+      "level": null,
+      "color": "#ff9a44",
+      "description": "Developing compelling campaign visuals and adapting them across platforms while maintaining a clear message and consistent brand identity."
     },
     {
-      "name": "Three.js",
-      "category": "Frontend",
-      "level": 75,
-      "color": "#000000",
-      "position": [
-        0,
-        -3,
-        0
-      ],
-      "description": "3D graphics, WebGL, and immersive web experiences"
+      "name": "Packaging Design",
+      "category": "Packaging",
+      "level": null,
+      "color": "#ff70ad",
+      "description": "Designing packaging and labels that balance distinctive brand expression, clear product information, and practical production requirements."
     },
     {
-      "name": "GraphQL",
-      "category": "Backend",
-      "level": 78,
-      "color": "#E10098",
-      "position": [
-        2.1,
-        -2.1,
-        0
-      ],
-      "description": "API design, schema definition, and efficient data fetching"
+      "name": "Presentation & Pitch Deck Design",
+      "category": "Presentations",
+      "level": null,
+      "color": "#6bafff",
+      "description": "Transforming complex content into clear, engaging presentations that communicate ideas and build a persuasive visual narrative."
+    },
+    {
+      "name": "Vector Illustration",
+      "category": "Illustration",
+      "level": null,
+      "color": "#ffca55",
+      "description": "Creating scalable illustrations, icons, and graphic elements with clean shapes, thoughtful detail, and a consistent visual style."
+    },
+    {
+      "name": "Motion Graphics",
+      "category": "Motion Design",
+      "level": null,
+      "color": "#ff725c",
+      "description": "Bringing typography, graphics, and brand elements to life through purposeful animation, precise timing, and smooth transitions."
+    },
+    {
+      "name": "Storyboarding & Visual Storytelling",
+      "category": "Storytelling",
+      "level": null,
+      "color": "#64ddd4",
+      "description": "Planning visual sequences and storyboards that connect scenes, communicate ideas, and guide the flow of a compelling story."
+    },
+    {
+      "name": "AI Video Creation",
+      "category": "Generative AI",
+      "level": null,
+      "color": "#cf7dff",
+      "description": "Creating AI-assisted video sequences through visual prompting, image-to-video workflows, and iterative refinement for the final edit."
+    },
+    {
+      "name": "AI Art Direction & Visual Consistency",
+      "category": "Generative AI",
+      "level": null,
+      "color": "#cf7dff",
+      "description": "Directing AI-generated visuals through references and iterative refinement to maintain consistent style, composition, and brand alignment."
+    },
+    {
+      "name": "Creative Presentation & Client Communication",
+      "category": "Creative Communication",
+      "level": null,
+      "color": "#91d36a",
+      "description": "Presenting creative concepts clearly, explaining design decisions, and translating client feedback into focused, practical revisions."
     }
   ],
   "learning": [
