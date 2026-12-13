@@ -5,7 +5,7 @@ export const homeSections = Object.freeze({
     services: 'Services I Offer',
     learning: 'Currently Learning',
     featured: 'Selected Work',
-    projects: 'Explore Projects',
+    projects: 'Project Galaxy',
     skills: 'Skills Matrix',
     contact: 'Contact',
 });
