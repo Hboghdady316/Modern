@@ -43,7 +43,7 @@
       "skills": true,
       "contact": true
     },
-    "learningNext": "Exploring quantum computing applications in web development",
+    "learningNext": "",
     "showActivityWidget": true,
     "showLearningWidget": true
   },
@@ -2129,24 +2129,19 @@
   ],
   "learning": [
     {
-      "name": "WebAssembly",
+      "name": "Motion Graphics",
       "progress": 75,
-      "icon": "🔧"
+      "icon": "🎬"
     },
     {
-      "name": "Rust",
-      "progress": 60,
-      "icon": "🦀"
+      "name": "AI Automation Workflow",
+      "progress": 40,
+      "icon": "⚙️"
     },
     {
-      "name": "Machine Learning",
-      "progress": 45,
-      "icon": "🤖"
-    },
-    {
-      "name": "Blockchain",
-      "progress": 30,
-      "icon": "⛓️"
+      "name": "UI/UX Design (Figma)",
+      "progress": 10,
+      "icon": "🎨"
     }
   ]
 }
