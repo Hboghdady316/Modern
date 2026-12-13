@@ -2031,98 +2031,98 @@
     {
       "name": "Brand Identity Design",
       "category": "Branding",
-      "level": null,
+      "level": 80,
       "color": "#00d4e5",
       "description": "Creating cohesive brand identities through logo design, color palettes, typography, and visual systems that reflect each brand’s personality."
     },
     {
       "name": "Brand Guidelines",
       "category": "Branding",
-      "level": null,
+      "level": 85,
       "color": "#00d4e5",
       "description": "Developing clear guidelines that keep logos, colors, typography, and brand applications consistent across print and digital touchpoints."
     },
     {
       "name": "Art Direction",
       "category": "Creative Direction",
-      "level": null,
+      "level": 60,
       "color": "#b46cff",
       "description": "Shaping visual direction and guiding creative execution to deliver a consistent look across campaigns and brand experiences."
     },
     {
       "name": "Creative Concept Development",
       "category": "Creative Direction",
-      "level": null,
+      "level": 75,
       "color": "#b46cff",
       "description": "Turning creative briefs into focused concepts through research, visual exploration, and ideas built around the brand’s goals."
     },
     {
       "name": "Arabic & English Typography",
       "category": "Typography",
-      "level": null,
+      "level": 90,
       "color": "#52d68a",
       "description": "Combining Arabic and English typography with balanced hierarchy, thoughtful spacing, and clear readability across print and digital layouts."
     },
     {
       "name": "Advertising Campaign Design",
       "category": "Campaigns",
-      "level": null,
+      "level": 90,
       "color": "#ff9a44",
       "description": "Developing compelling campaign visuals and adapting them across platforms while maintaining a clear message and consistent brand identity."
     },
     {
       "name": "Packaging Design",
       "category": "Packaging",
-      "level": null,
+      "level": 65,
       "color": "#ff70ad",
       "description": "Designing packaging and labels that balance distinctive brand expression, clear product information, and practical production requirements."
     },
     {
       "name": "Presentation & Pitch Deck Design",
       "category": "Presentations",
-      "level": null,
+      "level": 70,
       "color": "#6bafff",
       "description": "Transforming complex content into clear, engaging presentations that communicate ideas and build a persuasive visual narrative."
     },
     {
       "name": "Vector Illustration",
       "category": "Illustration",
-      "level": null,
+      "level": 85,
       "color": "#ffca55",
       "description": "Creating scalable illustrations, icons, and graphic elements with clean shapes, thoughtful detail, and a consistent visual style."
     },
     {
       "name": "Motion Graphics",
       "category": "Motion Design",
-      "level": null,
+      "level": 65,
       "color": "#ff725c",
       "description": "Bringing typography, graphics, and brand elements to life through purposeful animation, precise timing, and smooth transitions."
     },
     {
       "name": "Storyboarding & Visual Storytelling",
       "category": "Storytelling",
-      "level": null,
+      "level": 75,
       "color": "#64ddd4",
       "description": "Planning visual sequences and storyboards that connect scenes, communicate ideas, and guide the flow of a compelling story."
     },
     {
       "name": "AI Video Creation",
       "category": "Generative AI",
-      "level": null,
+      "level": 70,
       "color": "#cf7dff",
       "description": "Creating AI-assisted video sequences through visual prompting, image-to-video workflows, and iterative refinement for the final edit."
     },
     {
       "name": "AI Art Direction & Visual Consistency",
       "category": "Generative AI",
-      "level": null,
+      "level": 85,
       "color": "#cf7dff",
       "description": "Directing AI-generated visuals through references and iterative refinement to maintain consistent style, composition, and brand alignment."
     },
     {
       "name": "Creative Presentation & Client Communication",
       "category": "Creative Communication",
-      "level": null,
+      "level": 80,
       "color": "#91d36a",
       "description": "Presenting creative concepts clearly, explaining design decisions, and translating client feedback into focused, practical revisions."
     }

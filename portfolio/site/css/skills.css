@@ -1,0 +1,19 @@
+.skill-detail-rating { display: inline-flex; align-items: center; gap: .7rem; white-space: nowrap; }
+#skill-dialog-level { font-weight: 600; font-variant-numeric: tabular-nums; }
+#skill-dialog-meter {
+    -webkit-appearance: none; appearance: none; display: block;
+    width: clamp(6rem, 18vw, 9rem); height: .65rem;
+    border: 0; border-radius: 999px; background: #293047;
+}
+#skill-dialog-meter::-webkit-meter-bar {
+    height: 100%; border: 0; border-radius: 999px; background: #293047;
+    box-shadow: inset 0 0 0 1px #ffffff1a;
+}
+#skill-dialog-meter::-webkit-meter-optimum-value {
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--skill-meter-color, #67e8f9), color-mix(in srgb, var(--skill-meter-color, #67e8f9), white 28%));
+}
+#skill-dialog-meter::-moz-meter-bar {
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--skill-meter-color, #67e8f9), color-mix(in srgb, var(--skill-meter-color, #67e8f9), white 28%));
+}

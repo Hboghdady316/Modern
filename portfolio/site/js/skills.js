@@ -38,8 +38,10 @@ whenReady(() => {
             const rated = Number.isFinite(skill.level);
             const meter = document.getElementById('skill-dialog-meter');
             const level = document.getElementById('skill-dialog-level');
+            document.getElementById('skill-dialog-rating').hidden = !rated;
             meter.hidden = !rated;
             meter.value = rated ? skill.level : 0;
+            meter.style.setProperty('--skill-meter-color', skill.color);
             level.hidden = !rated;
             level.textContent = rated ? `${skill.level}%` : '';
             const description = document.getElementById('skill-dialog-description');

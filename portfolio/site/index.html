@@ -27,6 +27,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=bba361cee6df">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png?v=07400a1c6be7">
 <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="assets/apple-touch-icon.png?v=c8f9ce85b978">
+<link rel="stylesheet" href="css/skills.css?v=3120a6b9d599">
 </head>
 <body>
 <div class="site-splash" id="site-splash">
@@ -217,8 +218,10 @@
           </div>
           <div class="skill-detail-meta">
             <span class="skill-detail-cat" id="skill-dialog-category"></span>
-            <meter id="skill-dialog-meter" min="0" max="100" aria-label="Proficiency"></meter>
-            <span id="skill-dialog-level"></span>
+            <div class="skill-detail-rating" id="skill-dialog-rating">
+              <meter id="skill-dialog-meter" min="0" max="100" aria-label="Proficiency"></meter>
+              <span id="skill-dialog-level"></span>
+            </div>
           </div>
           <p class="skill-detail-desc" id="skill-dialog-description"></p>
         </dialog>
@@ -328,7 +331,7 @@
 <script async id="optional-icons" src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
 <script type="module" src="js/main.js"></script>
 <script type="module" src="js/particles.js"></script>
-<script type="module" src="js/skills.js?v=a68fca78895a"></script>
+<script type="module" src="js/skills.js?v=aeb860b1218b"></script>
 <script type="module" src="js/galaxy.js"></script>
 <script type="module" src="js/timeline.js"></script>
 <script type="module" src="js/widgets.js"></script>
