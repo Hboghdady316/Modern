@@ -100,6 +100,7 @@ export function applySiteContent() {
     for (const cv of document.querySelectorAll('[data-header-cv], [data-footer-cv]')) {
         if (!p.resumeUrl) continue;
         cv.href = new URL(p.resumeUrl, new URL('../', import.meta.url)).href;
+        cv.setAttribute('download', '');
         cv.hidden = false;
     }
     const extras = document.getElementById('about-extras');
@@ -152,9 +153,12 @@ export function applySiteContent() {
     }
     const resume = document.querySelector('#cv-download');
     if (resume) {
-        resume.disabled = !p.resumeUrl;
-        resume.title = p.resumeUrl ? 'Open resume' : 'Resume coming soon';
-        if (p.resumeUrl) resume.addEventListener('click', () => { location.href = p.resumeUrl; });
+        resume.hidden = !p.resumeUrl;
+        resume.title = p.resumeUrl ? 'Download CV' : 'Resume coming soon';
+        if (p.resumeUrl) {
+            resume.href = new URL(p.resumeUrl, new URL('../', import.meta.url)).href;
+            resume.setAttribute('download', '');
+        } else resume.removeAttribute('href');
     }
 }
 whenReady(applySiteContent);
