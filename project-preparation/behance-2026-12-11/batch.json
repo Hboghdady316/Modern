@@ -8,9 +8,9 @@
   "galleryPreparation": "Default owner-approved Creamy Dip / YUKIDAMA workflow: separate landscape cover, project palette, introduction and meaningful chapters; preserve original artwork, use local web assets and existing enlargement / mobile swipe viewer. See project-preparation/PUBLISHING-WORKFLOW.md.",
   "counts": {
     "total": 16,
-    "published": 14,
+    "published": 15,
     "publishable": 0,
-    "awaitingArtwork": 2
+    "awaitingArtwork": 1
   },
   "projects": [
     {
@@ -5538,56 +5538,721 @@
     },
     {
       "sequence": 16,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "social-media",
       "categoryName": "Social Media",
       "source": {
         "behanceId": "227704997",
         "url": "https://www.behance.net/gallery/227704997/RankPlore-AUG-24-Social-Media-Calendar",
         "titleFromUrl": "RankPlore AUG 24 Social Media Calendar",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "Twenty owner-supplied JPEGs reviewed: seventeen named Meta artworks and three named LinkedIn artworks from the August 2024 folder. All descriptions follow the supplied images; no live client website or campaign results are claimed.",
         "officialStatus": "unspecified",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed Social Media / Campaigns. Logo use and a website-promotion post do not establish separate logo-design or website-design deliverables."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "كل تصميمات كاليندر أغسطس 2024",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر مستقل و٢٠ تصميمًا؛ ١٧ Meta و٣ LinkedIn",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented."
+        "All twenty attached originals are retained whole, including portrait and colour alternatives. Composite designs remain whole because they are complete social posts rather than independent presentation panels.",
+        "Exactly seventeen attached Meta JPEGs and three attached LinkedIn JPEGs are included. The unattached 4.1 JPEG and additional files found in the source folder are not silently added.",
+        "Two originals, Meta 4.0-01 and Meta 5.0, use Adobe RGB (1998). They are colour-managed to sRGB before web encoding to preserve their displayed appearance. The remaining originals are already sRGB.",
+        "Palette values are sampled from the supplied artwork, not asserted to be an official brand-guideline specification. No original font family is inferred.",
+        "The quote post is captioned as original artwork with a credit printed in the design; quote authorship and any endorsement are not independently asserted.",
+        "The responsive-device artwork is presented as a social website-promotion post; website design/development and the on-screen performance numbers are not claimed as this project’s work or results.",
+        "Only the separate portfolio cover is newly generated using built-in image_gen. Original gallery artwork is not redrawn, retouched or creatively recoloured.",
+        "August 2024 comes from the supplied project title and filenames. No individual posting dates or publishing schedule are invented."
       ],
       "project": {
         "id": "rankplore-social-media-august-2024",
         "title": "RankPlore: August 2024 Social Media Calendar",
         "platform": "Campaigns",
-        "format": "Social Media Calendar",
-        "description": "A social media calendar for RankPlore for August 2024.",
+        "format": "Meta & LinkedIn Social Media",
+        "description": "Twenty social designs for RankPlore’s August 2024 calendar: seventeen Meta artworks and three LinkedIn artworks. Purple and orange connect agency introductions, service messages, illustrated concepts, photographic compositions and alternative visual treatments.",
         "client": "RankPlore",
         "year": "2024",
-        "industry": "",
-        "context": "",
-        "objective": "",
-        "audience": "",
-        "role": "Social media design",
-        "approach": "",
-        "outcomes": "",
-        "deliverables": "Social media calendar artwork",
+        "industry": "Digital Marketing",
+        "context": "August 2024 social media artwork for RankPlore, a digital marketing agency.",
+        "objective": "Introduce the agency and communicate its services through a connected set of social designs.",
+        "audience": "Business audiences seeking digital marketing services",
+        "role": "Social media design and visual variations",
+        "approach": "A consistent logo and purple-led palette connect Arabic headlines with illustration, portraits and conceptual imagery. Paired variations explore different treatments of the same message, with a separate group for LinkedIn.",
+        "outcomes": "Twenty supplied artworks form the calendar presentation, preserving seventeen Meta designs and three LinkedIn designs, including their visual alternatives.",
+        "deliverables": "17 Meta designs and variations, plus 3 LinkedIn designs: agency introductions, service overview, voice and reach concepts, positioning graphics, business messaging, quote artwork and a website promotion post.",
         "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "image": "../assets/projects/rankplore-social-media-august-2024/00-project-cover.webp",
+        "alt": "RankPlore purple cover with the logo and astronaut artwork, labelled Social Media, August 2024, Meta & LinkedIn",
+        "caption": "August 2024 / A connected social design set for Meta and LinkedIn.",
+        "galleryImages": [
+          "../assets/projects/rankplore-social-media-august-2024/01-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/02-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/03-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/04-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/05-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/06-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/07-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/08-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/09-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/10-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/11-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/12-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/13-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/14-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/15-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/16-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/17-meta-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/18-linkedin-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/19-linkedin-artwork.webp",
+          "../assets/projects/rankplore-social-media-august-2024/20-linkedin-artwork.webp"
+        ],
         "processImages": [],
         "extraCategories": [],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 16,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
-        "videoUrl": ""
-      }
+        "videoUrl": "",
+        "aiProcess": "A separate portfolio cover generated with image_gen using the supplied agency introduction and astronaut post as references. The twenty gallery artworks are the supplied original designs; preparation is limited to web resizing and colour-profile conversion where required.",
+        "brandBook": {
+          "headline": "One calendar, twenty visual treatments",
+          "introduction": "RankPlore’s August 2024 set brings agency introductions, service messages and conceptual social imagery together through a recurring logo, Arabic headlines and a purple-led colour language. The presentation retains all seventeen Meta designs and three LinkedIn designs, including paired alternatives.",
+          "masterIndex": 0,
+          "captions": [
+            "Agency introduction / Original Meta post",
+            "Your partner for better / Illustrated skyline Meta post",
+            "Your partner for better / Architectural collage Meta variation",
+            "Why choose us? / Pointing portrait Meta variation",
+            "Why choose us? / Thinking portrait Meta variation",
+            "We carry your voice / Illustrated microphone Meta post",
+            "We carry your voice / Studio silhouette Meta variation",
+            "Services overview / Original Meta service diagram",
+            "Services without limits / Laptop portrait Meta variation",
+            "Reach your customer anywhere / Astronaut Meta concept",
+            "Where to start? / Warm spotlight chess Meta variation",
+            "Where to start? / Purple spotlight chess Meta variation",
+            "Stay at the top / Cliff landscape Meta concept",
+            "We can do it / Tablet portrait Meta post",
+            "Finding your project’s weak point / Original Meta business collage",
+            "Marketing perspective / Original Meta quote artwork credited in the design to Seth Godin",
+            "Website promotion / Original Meta post with desktop, laptop and phone mockups",
+            "Your best choice / Original LinkedIn rating graphic",
+            "From A to Z / Original LinkedIn route illustration",
+            "Improve your company’s LinkedIn presence / Original turtle motion concept"
+          ],
+          "palette": [
+            {
+              "name": "Artwork purple",
+              "colour": "#532772"
+            },
+            {
+              "name": "Orange",
+              "colour": "#F27222"
+            },
+            {
+              "name": "Yellow",
+              "colour": "#FEBD11"
+            },
+            {
+              "name": "Teal",
+              "colour": "#1BA09C"
+            }
+          ],
+          "typeface": "Arabic display headlines, a geometric Latin logotype and English service labels",
+          "theme": {
+            "background": "#f5effa",
+            "text": "#352044",
+            "heading": "#532772",
+            "copy": "#51415c",
+            "border": "#d9c9e6"
+          },
+          "chapters": [
+            {
+              "title": "Introducing the agency",
+              "description": "Illustrated architecture and a photographic city collage offer two treatments of the agency’s partner message. The presentation accents are sampled from the supplied artwork.",
+              "imageIndexes": [
+                1,
+                2
+              ],
+              "layout": "grid",
+              "palette": true
+            },
+            {
+              "title": "Why choose RankPlore?",
+              "description": "Two portrait variations use the same question-mark composition and diagonal orange-purple structure.",
+              "imageIndexes": [
+                3,
+                4
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Making a brand heard",
+              "description": "An illustrated microphone and a studio silhouette explore two approaches to the same voice-led message.",
+              "imageIndexes": [
+                5,
+                6
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Services at a glance",
+              "description": "A circular service diagram and a laptop portrait communicate the agency’s range of services.",
+              "imageIndexes": [
+                7,
+                8
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Reach and ambition",
+              "description": "An astronaut with a laptop and a dramatic cliff landscape turn reach and visibility into visual concepts.",
+              "imageIndexes": [
+                9,
+                12
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Finding direction",
+              "description": "Warm and purple spotlight variations use a chess composition to frame the question of where to start.",
+              "imageIndexes": [
+                10,
+                11
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "Business confidence",
+              "description": "A tablet portrait and a paired business collage carry the calendar’s business-focused messages.",
+              "imageIndexes": [
+                13,
+                14
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "A marketing perspective",
+              "description": "The original quote artwork combines an Arabic typographic composition with a portrait and the credit printed in the design.",
+              "imageIndexes": [
+                15
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Website promotion",
+              "description": "This social post presents the agency website on desktop, laptop and phone mockups as part of the calendar.",
+              "imageIndexes": [
+                16
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "The LinkedIn set",
+              "description": "Three LinkedIn designs use a rating graphic, a route illustration and a turtle concept to carry their messages.",
+              "imageIndexes": [
+                17,
+                18,
+                19
+              ],
+              "layout": "grid"
+            }
+          ]
+        }
+      },
+      "preparationStage": "complete",
+      "mediaPreparation": {
+        "sourceFilesReviewed": 20,
+        "galleryCount": 20,
+        "sourceChannels": {
+          "Meta": 17,
+          "LinkedIn": 3
+        },
+        "assetDirectory": "portfolio/site/assets/projects/rankplore-social-media-august-2024/",
+        "preparation": "All twenty supplied JPEGs retained whole without creative changes or cropping. Two Adobe RGB originals colour-managed into sRGB to preserve displayed appearance. Web resizing and lossless encoding verified against prepared pixels.",
+        "sampledArtworkColours": [
+          {
+            "hex": "#FFFFFF",
+            "pixels": 146240
+          },
+          {
+            "hex": "#D5EED0",
+            "pixels": 27320
+          },
+          {
+            "hex": "#532772",
+            "pixels": 21727
+          },
+          {
+            "hex": "#371350",
+            "pixels": 12951
+          },
+          {
+            "hex": "#1B002B",
+            "pixels": 7108
+          },
+          {
+            "hex": "#1A002A",
+            "pixels": 1074
+          },
+          {
+            "hex": "#D3EDCE",
+            "pixels": 1000
+          },
+          {
+            "hex": "#D4EECF",
+            "pixels": 985
+          },
+          {
+            "hex": "#542873",
+            "pixels": 699
+          },
+          {
+            "hex": "#381451",
+            "pixels": 605
+          },
+          {
+            "hex": "#190028",
+            "pixels": 539
+          },
+          {
+            "hex": "#4E216E",
+            "pixels": 469
+          }
+        ],
+        "images": [
+          {
+            "file": "01-meta-artwork.webp",
+            "caption": "Agency introduction / Original Meta post",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 1.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 274636,
+            "losslessEncodingVerified": true,
+            "sha256": "9789c56ccddc14276fa696a12a4f9a050f7891c86cd58606f6aabd1aa8f11455"
+          },
+          {
+            "file": "02-meta-artwork.webp",
+            "caption": "Your partner for better / Illustrated skyline Meta post",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 2.0-01.jpg",
+            "sourceDimensions": [
+              6250,
+              6250
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 305402,
+            "losslessEncodingVerified": true,
+            "sha256": "4a33daa2f19b6ec88eef3d725d9fa33c3db9e2721091bd4d5ec8728c604a64fe"
+          },
+          {
+            "file": "03-meta-artwork.webp",
+            "caption": "Your partner for better / Architectural collage Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 2.1.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 1098960,
+            "losslessEncodingVerified": true,
+            "sha256": "de379292786f1a71272c2a7960488ffa4f904c6d94b1e2317caa0c6ca17b88c4"
+          },
+          {
+            "file": "04-meta-artwork.webp",
+            "caption": "Why choose us? / Pointing portrait Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 3.0.jpg",
+            "sourceDimensions": [
+              2000,
+              2000
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 1560054,
+            "losslessEncodingVerified": true,
+            "sha256": "52090200bc2ffd9a45d34d16bdbfba34c6ee2e9272dbaffa2a03048e94692303"
+          },
+          {
+            "file": "05-meta-artwork.webp",
+            "caption": "Why choose us? / Thinking portrait Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 3.1.jpg",
+            "sourceDimensions": [
+              2000,
+              2000
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 1568310,
+            "losslessEncodingVerified": true,
+            "sha256": "bcd6698619a92a01535f69e7a850d23a3f2ece0ef572129eb58a31d33bbbe82f"
+          },
+          {
+            "file": "06-meta-artwork.webp",
+            "caption": "We carry your voice / Illustrated microphone Meta post",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 4.0-01.jpg",
+            "sourceDimensions": [
+              2083,
+              2083
+            ],
+            "sourceColourProfile": "Adobe RGB (1998)",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 498564,
+            "losslessEncodingVerified": true,
+            "sha256": "c73f675388108168ad60787240717297491adb8aa51a8f418250f1020436573c"
+          },
+          {
+            "file": "07-meta-artwork.webp",
+            "caption": "We carry your voice / Studio silhouette Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 4.2.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 267138,
+            "losslessEncodingVerified": true,
+            "sha256": "9ee1d07a97362fd703eb7b6fdd7a3920622b947fa5a85b69cb314982cd9eafe9"
+          },
+          {
+            "file": "08-meta-artwork.webp",
+            "caption": "Services overview / Original Meta service diagram",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 5.0_Mesa de trabajo 1 copia 2.jpg",
+            "sourceDimensions": [
+              2083,
+              2083
+            ],
+            "sourceColourProfile": "Adobe RGB (1998)",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 862624,
+            "losslessEncodingVerified": true,
+            "sha256": "70ec9d9b5498bd3bc5271ad1705e23623600ecc73ae46d33fc4b06f714f02387"
+          },
+          {
+            "file": "09-meta-artwork.webp",
+            "caption": "Services without limits / Laptop portrait Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 5.1.jpg",
+            "sourceDimensions": [
+              1080,
+              1080
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1080,
+              1080
+            ],
+            "bytes": 722308,
+            "losslessEncodingVerified": true,
+            "sha256": "4dec1d568df8adcd4be4147b8f42e97f4a2a095d158f624daaf614add7fd0224"
+          },
+          {
+            "file": "10-meta-artwork.webp",
+            "caption": "Reach your customer anywhere / Astronaut Meta concept",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 6.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 1298616,
+            "losslessEncodingVerified": true,
+            "sha256": "0d0933d7dfb9949e403143cca37f7235904084102e6260af72fcaf7f468eb866"
+          },
+          {
+            "file": "11-meta-artwork.webp",
+            "caption": "Where to start? / Warm spotlight chess Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 7.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 517882,
+            "losslessEncodingVerified": true,
+            "sha256": "515d6c7cbb822e2fd38bf3cd270b9bdc27aed683641dff72aab653c45357c9bd"
+          },
+          {
+            "file": "12-meta-artwork.webp",
+            "caption": "Where to start? / Purple spotlight chess Meta variation",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 7.1.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 504100,
+            "losslessEncodingVerified": true,
+            "sha256": "d4849039af8322c4c846830cd202171ae0bfdcc5b3e371442ab11ec6887ff5cb"
+          },
+          {
+            "file": "13-meta-artwork.webp",
+            "caption": "Stay at the top / Cliff landscape Meta concept",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 8.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 1446432,
+            "losslessEncodingVerified": true,
+            "sha256": "af342bd92046abc5597c43ad2c605d5cd173a122ab65288eadb2846345e829e6"
+          },
+          {
+            "file": "14-meta-artwork.webp",
+            "caption": "We can do it / Tablet portrait Meta post",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 9.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 1337488,
+            "losslessEncodingVerified": true,
+            "sha256": "ef2d6d9a61b029ffe895d87e9d802443f877b5f6c5fb5f69e72022b499248720"
+          },
+          {
+            "file": "15-meta-artwork.webp",
+            "caption": "Finding your project’s weak point / Original Meta business collage",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 10.0-01.jpg",
+            "sourceDimensions": [
+              6250,
+              6250
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 926378,
+            "losslessEncodingVerified": true,
+            "sha256": "2ff6752ef913412195e28b1887a2a01a52a34b69130ce212f9a33887e761bf2c"
+          },
+          {
+            "file": "16-meta-artwork.webp",
+            "caption": "Marketing perspective / Original Meta quote artwork credited in the design to Seth Godin",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 11.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 1082976,
+            "losslessEncodingVerified": true,
+            "sha256": "3baa731f7ec7f28ba9e7f2905bcf9a17e0ca56e58ee2c19cb5ba942dc7cd1e54"
+          },
+          {
+            "file": "17-meta-artwork.webp",
+            "caption": "Website promotion / Original Meta post with desktop, laptop and phone mockups",
+            "channel": "Meta",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 12.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 587248,
+            "losslessEncodingVerified": true,
+            "sha256": "aa9d3a5aa587f4862b7d662c778332d5d9441a9aae4187fdc6beba2a736b1d5f"
+          },
+          {
+            "file": "18-linkedin-artwork.webp",
+            "caption": "Your best choice / Original LinkedIn rating graphic",
+            "channel": "LinkedIn",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\LinkedIn\\RankPlore AUG 24_ 1.0-01.jpg",
+            "sourceDimensions": [
+              6250,
+              6250
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 170150,
+            "losslessEncodingVerified": true,
+            "sha256": "df94db418204c3e59e27e8069a802f8bce153720b5c4f79fe73355ebe709faba"
+          },
+          {
+            "file": "19-linkedin-artwork.webp",
+            "caption": "From A to Z / Original LinkedIn route illustration",
+            "channel": "LinkedIn",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\LinkedIn\\RankPlore AUG 24_ 2.0-01.jpg",
+            "sourceDimensions": [
+              6250,
+              6250
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 379226,
+            "losslessEncodingVerified": true,
+            "sha256": "1f45d9e9ec7494be803a9ee94c85b03ba9d4aaac782a66810a5b96a55b597347"
+          },
+          {
+            "file": "20-linkedin-artwork.webp",
+            "caption": "Improve your company’s LinkedIn presence / Original turtle motion concept",
+            "channel": "LinkedIn",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\LinkedIn\\RankPlore AUG 24_ 3.0.jpg",
+            "sourceDimensions": [
+              1500,
+              1500
+            ],
+            "sourceColourProfile": "sRGB IEC61966-2.1",
+            "webColourProfile": "sRGB",
+            "crop": null,
+            "dimensions": [
+              1500,
+              1500
+            ],
+            "bytes": 1334500,
+            "losslessEncodingVerified": true,
+            "sha256": "2c8dd11d9220ab2b36d158c80b716ad2443f0c02491987842ebd710a95041008"
+          }
+        ]
+      },
+      "coverGeneration": {
+        "mode": "built-in image_gen",
+        "intent": "new portfolio cover",
+        "prompt": "Use case: ads-marketing\nAsset type: a separate landscape portfolio cover, 3:2.\nPrimary request: create a polished editorial project cover for the RankPlore August 2024 social media design set, using the two supplied images as strict visual references.\nInput 1 is the original RankPlore introduction post: preserve its distinctive stacked Rank / Plore logo, exact quirky letterforms and yellow-orange-teal bar accents. Input 2 is the supplied original astronaut-with-laptop social post: use it as a recognisable framed artwork insert on the right, preserving the astronaut, lunar rocks and purple space atmosphere. Keep it separate from the big cover typography.\nComposition: confident purple field with restrained orange, yellow and teal accents drawn from the logo. Large faithful original logo on the left upper half, a bold category headline below, the original astronaut design as an angled square print/post insert on the right. Clear hierarchy, good breathing space, generous safe margins; legible at portfolio thumbnail scale.\nText verbatim: \"SOCIAL MEDIA\", \"AUGUST 2024\", \"META & LINKEDIN\". Category SOCIAL MEDIA should be very bold, large and white. Date and platform subtitle smaller but clearly readable. Brand name appears through the supplied logo.\nConstraints: this is a new portfolio cover composition only. Do not redesign the logo, add people, invent campaign posts, add new devices, use stock watermarks, add websites or performance claims. Do not invent Arabic copy or redraw supplied Arabic lettering. Use the original astronaut post as a supporting insert; no new original deliverable.",
+        "generatedSource": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-7ef47042-3db4-488e-82fe-92d9e843614d.png",
+        "referenceSources": [
+          "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 1.0.jpg",
+          "D:\\New Portfolio\\RankPlore\\Social Media\\AUG 24_\\Meta\\RankPlore AUG 24_ 6.0.jpg"
+        ],
+        "finalAsset": "portfolio/site/assets/projects/rankplore-social-media-august-2024/00-project-cover.webp",
+        "notes": "New cover composition only. The twenty supplied gallery images remain original and whole."
+      },
+      "publicUrl": "https://hboghdady.com/project.html?id=rankplore-social-media-august-2024"
     },
     {
       "sequence": 17,

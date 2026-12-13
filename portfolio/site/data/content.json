@@ -170,6 +170,202 @@
           "visible": true,
           "archived": false,
           "videoUrl": ""
+        },
+        {
+          "id": "rankplore-social-media-august-2024",
+          "title": "RankPlore: August 2024 Social Media Calendar",
+          "platform": "Campaigns",
+          "format": "Meta & LinkedIn Social Media",
+          "description": "Twenty social designs for RankPlore’s August 2024 calendar: seventeen Meta artworks and three LinkedIn artworks. Purple and orange connect agency introductions, service messages, illustrated concepts, photographic compositions and alternative visual treatments.",
+          "client": "RankPlore",
+          "year": "2024",
+          "industry": "Digital Marketing",
+          "context": "August 2024 social media artwork for RankPlore, a digital marketing agency.",
+          "objective": "Introduce the agency and communicate its services through a connected set of social designs.",
+          "audience": "Business audiences seeking digital marketing services",
+          "role": "Social media design and visual variations",
+          "approach": "A consistent logo and purple-led palette connect Arabic headlines with illustration, portraits and conceptual imagery. Paired variations explore different treatments of the same message, with a separate group for LinkedIn.",
+          "outcomes": "Twenty supplied artworks form the calendar presentation, preserving seventeen Meta designs and three LinkedIn designs, including their visual alternatives.",
+          "deliverables": "17 Meta designs and variations, plus 3 LinkedIn designs: agency introductions, service overview, voice and reach concepts, positioning graphics, business messaging, quote artwork and a website promotion post.",
+          "credits": "Design: Haitham Boghdady",
+          "image": "../assets/projects/rankplore-social-media-august-2024/00-project-cover.webp",
+          "alt": "RankPlore purple cover with the logo and astronaut artwork, labelled Social Media, August 2024, Meta & LinkedIn",
+          "caption": "August 2024 / A connected social design set for Meta and LinkedIn.",
+          "galleryImages": [
+            "../assets/projects/rankplore-social-media-august-2024/01-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/02-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/03-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/04-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/05-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/06-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/07-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/08-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/09-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/10-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/11-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/12-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/13-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/14-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/15-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/16-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/17-meta-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/18-linkedin-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/19-linkedin-artwork.webp",
+            "../assets/projects/rankplore-social-media-august-2024/20-linkedin-artwork.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [],
+          "featuredOrder": 16,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": "",
+          "aiProcess": "A separate portfolio cover generated with image_gen using the supplied agency introduction and astronaut post as references. The twenty gallery artworks are the supplied original designs; preparation is limited to web resizing and colour-profile conversion where required.",
+          "brandBook": {
+            "headline": "One calendar, twenty visual treatments",
+            "introduction": "RankPlore’s August 2024 set brings agency introductions, service messages and conceptual social imagery together through a recurring logo, Arabic headlines and a purple-led colour language. The presentation retains all seventeen Meta designs and three LinkedIn designs, including paired alternatives.",
+            "masterIndex": 0,
+            "captions": [
+              "Agency introduction / Original Meta post",
+              "Your partner for better / Illustrated skyline Meta post",
+              "Your partner for better / Architectural collage Meta variation",
+              "Why choose us? / Pointing portrait Meta variation",
+              "Why choose us? / Thinking portrait Meta variation",
+              "We carry your voice / Illustrated microphone Meta post",
+              "We carry your voice / Studio silhouette Meta variation",
+              "Services overview / Original Meta service diagram",
+              "Services without limits / Laptop portrait Meta variation",
+              "Reach your customer anywhere / Astronaut Meta concept",
+              "Where to start? / Warm spotlight chess Meta variation",
+              "Where to start? / Purple spotlight chess Meta variation",
+              "Stay at the top / Cliff landscape Meta concept",
+              "We can do it / Tablet portrait Meta post",
+              "Finding your project’s weak point / Original Meta business collage",
+              "Marketing perspective / Original Meta quote artwork credited in the design to Seth Godin",
+              "Website promotion / Original Meta post with desktop, laptop and phone mockups",
+              "Your best choice / Original LinkedIn rating graphic",
+              "From A to Z / Original LinkedIn route illustration",
+              "Improve your company’s LinkedIn presence / Original turtle motion concept"
+            ],
+            "palette": [
+              {
+                "name": "Artwork purple",
+                "colour": "#532772"
+              },
+              {
+                "name": "Orange",
+                "colour": "#F27222"
+              },
+              {
+                "name": "Yellow",
+                "colour": "#FEBD11"
+              },
+              {
+                "name": "Teal",
+                "colour": "#1BA09C"
+              }
+            ],
+            "typeface": "Arabic display headlines, a geometric Latin logotype and English service labels",
+            "theme": {
+              "background": "#f5effa",
+              "text": "#352044",
+              "heading": "#532772",
+              "copy": "#51415c",
+              "border": "#d9c9e6"
+            },
+            "chapters": [
+              {
+                "title": "Introducing the agency",
+                "description": "Illustrated architecture and a photographic city collage offer two treatments of the agency’s partner message. The presentation accents are sampled from the supplied artwork.",
+                "imageIndexes": [
+                  1,
+                  2
+                ],
+                "layout": "grid",
+                "palette": true
+              },
+              {
+                "title": "Why choose RankPlore?",
+                "description": "Two portrait variations use the same question-mark composition and diagonal orange-purple structure.",
+                "imageIndexes": [
+                  3,
+                  4
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Making a brand heard",
+                "description": "An illustrated microphone and a studio silhouette explore two approaches to the same voice-led message.",
+                "imageIndexes": [
+                  5,
+                  6
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Services at a glance",
+                "description": "A circular service diagram and a laptop portrait communicate the agency’s range of services.",
+                "imageIndexes": [
+                  7,
+                  8
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Reach and ambition",
+                "description": "An astronaut with a laptop and a dramatic cliff landscape turn reach and visibility into visual concepts.",
+                "imageIndexes": [
+                  9,
+                  12
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Finding direction",
+                "description": "Warm and purple spotlight variations use a chess composition to frame the question of where to start.",
+                "imageIndexes": [
+                  10,
+                  11
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "Business confidence",
+                "description": "A tablet portrait and a paired business collage carry the calendar’s business-focused messages.",
+                "imageIndexes": [
+                  13,
+                  14
+                ],
+                "layout": "grid"
+              },
+              {
+                "title": "A marketing perspective",
+                "description": "The original quote artwork combines an Arabic typographic composition with a portrait and the credit printed in the design.",
+                "imageIndexes": [
+                  15
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Website promotion",
+                "description": "This social post presents the agency website on desktop, laptop and phone mockups as part of the calendar.",
+                "imageIndexes": [
+                  16
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The LinkedIn set",
+                "description": "Three LinkedIn designs use a rating graphic, a route illustration and a turtle concept to carry their messages.",
+                "imageIndexes": [
+                  17,
+                  18,
+                  19
+                ],
+                "layout": "grid"
+              }
+            ]
+          }
         }
       ],
       "visible": true

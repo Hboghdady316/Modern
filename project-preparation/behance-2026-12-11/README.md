@@ -1,11 +1,11 @@
 # تجهيز مشاريع Behance للنشر
 
-الدفعة بدأت بـ١٧ رابطًا يوم ١١ ديسمبر ٢٠٢٦. بعد دمج Expert Pharaoh أصبحت ١٦ مشروعًا مستقلًا؛ ١٤ منشورًا ومشروعان بانتظار الصور.
+الدفعة بدأت بـ١٧ رابطًا يوم ١١ ديسمبر ٢٠٢٦. بعد دمج Expert Pharaoh أصبحت ١٦ مشروعًا مستقلًا؛ ١٥ منشورًا ومشروع واحد بانتظار الصور.
 
 ## الحالة
 
-- الحالة الحالية: **١٤ مشروعًا منشورًا من ١٦**، مع **مشروعين بانتظار الصور**. المصدران الخاصان بـExpert Pharaoh مدمجان في صفحة واحدة.
-- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **مشروعان** بانتظار الصور الأصلية.
+- الحالة الحالية: **١٥ مشروعًا منشورًا من ١٦**، مع **مشروع واحد بانتظار الصور**. المصدران الخاصان بـExpert Pharaoh مدمجان في صفحة واحدة.
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **مشروع واحد** بانتظار الصور الأصلية.
 - صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ تمت مراجعة صور Touch أيضًا؛ تمت مراجعة صور Opals Store أيضًا؛ تمت مراجعة صور Creamy Dip وفكرة النظام اللوني أيضًا؛ تمت مراجعة صور YUKIDAMA وStoreHouse أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
 - **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
 - **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. الغلاف الجديد معتمد من المالك.
@@ -38,7 +38,7 @@
 | 12 | [Expert Pharaoh: Brand Identity & Company Profile](https://hboghdady.com/project.html?id=expert-pharaoh-brand-guidelines-2023) | 2023–2024 | Logos & Branding / Brand Guidelines | Printings، Magazines & Catalogues | مكتمل: كوفر و٣٥ صورة من ٢٦ أصلًا، منها ١٢ صفحة بروفايل |
 | 13 | [Beit Tolba: Identity & Social Media](https://hboghdady.com/project.html?id=beit-tolba-logo-2023) | 2023–2025 | Logos & Branding / Visual Identity | Printings، Social Media، Videos | مكتمل: كوفر و٢٥ صورة و٤ فيديوهات |
 | 15 | [ONE MORE: Brand Identity & Guidelines](https://hboghdady.com/project.html?id=one-more-brand-guidelines) | غير محددة | Logos & Branding / Brand Guidelines | Printings | مكتمل: كوفر و٢٣ صورة من ١٣ أصلًا |
-| 16 | [RankPlore: August 2024 Social Media Calendar](https://www.behance.net/gallery/227704997/RankPlore-AUG-24-Social-Media-Calendar) | 2024 | Social Media / Campaigns | - | كل تصميمات كاليندر أغسطس 2024 |
+| 16 | [RankPlore: August 2024 Social Media Calendar](https://hboghdady.com/project.html?id=rankplore-social-media-august-2024) | 2024 | Social Media / Campaigns | - | مكتمل: كوفر و٢٠ تصميمًا، ١٧ Meta و٣ LinkedIn |
 | 17 | [Aman Holding: 2025 Social Media Calendar](https://www.behance.net/gallery/243304073/Aman-Holding-Social-Media-25-Calendar) | 2025 | Social Media / Campaigns | - | كل تصميمات كاليندر 2025 |
 
 ## ملاحظات
@@ -95,3 +95,7 @@ StoreHouse نُشر بغلاف مستقل و١٦ صورة أصلية موزعة 
 ## ONE MORE مكتمل، ١٣ ديسمبر ٢٠٢٦
 
 تمت مراجعة ١٣ أصلًا وتجهيز ٢٣ صورة للعرض، مع كوفر مستقل وفصول للشعار والألوان والسلوغان والأيقونات والخطوط والباترن والكروت والتغليف والأكياس والتاجات واللافتة. الصور الأصلية محفوظة دون إعادة رسم أو تغيير ألوان، والكوفر فقط مولّد للعرض. يظهر المشروع بنفس الصفحة في Logos & Branding وPrintings. السنة غير محددة. الحالة الحالية **١٤ من ١٦ منشورًا، ومشروعان بانتظار الصور**. التالي **RankPlore: August 2024 Social Media Calendar**، ثم **Aman Holding: 2025 Social Media Calendar**.
+
+## RankPlore مكتمل، ١٣ ديسمبر ٢٠٢٦
+
+وصلت ٢٠ صورة أصلية لكاليندر أغسطس ٢٠٢٤: ١٧ تصميم Meta و٣ LinkedIn، بما فيها البدائل. تم الحفاظ على الصور كاملة، وإعداد كوفر مستقل وعرض في ١٠ فصول. صورتا Adobe RGB حُوّلتا إلى sRGB للحفاظ على مظهر الألوان في الويب. الكوفر فقط مولّد للعرض، والمشروع مصنف Social Media / Campaigns. لا توجد ادعاءات بنتائج إعلانية أو بتصميم الموقع الظاهر داخل بوست الترويج. الحالة الحالية **١٥ من ١٦ منشورًا، ومشروع واحد بانتظار الصور**. التالي والأخير **Aman Holding: 2025 Social Media Calendar**.
