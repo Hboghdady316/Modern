@@ -1,4 +1,5 @@
 import { siteContent, whenReady, escapeHtml, previewLink } from "./site-content.js";
+import { bindBackdropClose, closeIcon } from './dialog-controls.js';
 // Project Galaxy: 3D planets (port of components/3d/project-galaxy.tsx) + filter (project-filter.tsx)
 let THREE, OrbitControls, CSS2DRenderer, CSS2DObject;
 
@@ -60,7 +61,7 @@ function openModal(project) {
   const overlay = document.getElementById("project-modal");
   const box = document.getElementById("project-modal-box");
   box.innerHTML = `
-    <div class="modal-head"><span class="text-cyan">DESIGN CATEGORY</span><button class="modal-close" type="button" aria-label="Close category details">✕</button></div>
+    <div class="modal-head"><span class="text-cyan">DESIGN CATEGORY</span><button class="modal-close project-viewer-control" type="button" aria-label="Close category details" autofocus>${closeIcon}</button></div>
     <div class="modal-grid">
       <div><img class="modal-img" src="${project.image}" alt="${project.name}" /></div>
       <div>
@@ -83,12 +84,7 @@ function openModal(project) {
 
 function initModalClose() {
   const overlay = document.getElementById("project-modal");
-  overlay.addEventListener("click", (e) => {
-    if (e.target === overlay) {
-      const rect = overlay.getBoundingClientRect();
-      if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) overlay.close();
-    }
-  });
+  bindBackdropClose(overlay);
 }
 
 function initScene(container, onUnavailable) {

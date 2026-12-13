@@ -1,4 +1,5 @@
 import { siteContent, escapeHtml, whenReady } from "./site-content.js";
+import { bindBackdropClose, closeIcon } from './dialog-controls.js';
 const timelineData = siteContent.timeline.map(item => ({...item,
   year: escapeHtml(item.year), title: escapeHtml(item.title), company: escapeHtml(item.company), location: escapeHtml(item.location), description: escapeHtml(item.description), technologies: item.technologies.map(escapeHtml), achievements: item.achievements.map(escapeHtml)
 }));
@@ -14,7 +15,7 @@ function openDetail(item) {
   dialog.innerHTML = `
     <div class="project-viewer-head">
       <h3 id="experience-dialog-title" class="font-sora">${item.title}</h3>
-      <form method="dialog"><button class="project-action">Close</button></form>
+      <form method="dialog"><button class="project-viewer-control" type="submit" aria-label="Close experience details" autofocus>${closeIcon}</button></form>
     </div>
     <p>${item.description}</p>
     ${item.achievements.length ? `<h4>Key achievements</h4><ul class="modal-achieve">${item.achievements.map(a => `<li>${a}</li>`).join("")}</ul>` : ""}
@@ -22,6 +23,7 @@ function openDetail(item) {
   `;
   dialog.addEventListener("close", () => dialog.remove(), { once: true });
   document.body.append(dialog);
+  bindBackdropClose(dialog);
   dialog.showModal();
 }
 

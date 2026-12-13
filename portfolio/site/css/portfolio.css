@@ -80,8 +80,8 @@
 #artwork-dialog::backdrop { background: #030712d9; backdrop-filter: blur(8px); }
 body:has(#artwork-dialog[open]) { overflow: hidden; }
 .viewer-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
-.viewer-head button { border: 0; background: transparent; font-size: 24px; padding: 6px; color: #fff; }
-#artwork-dialog img { display: block; width: 100%; max-height: 58vh; object-fit: contain; background: #0a0714; border-radius: 8px; }
+.viewer-head button:not(.project-viewer-control) { border: 0; background: transparent; font-size: 24px; padding: 6px; color: #fff; }
+#artwork-dialog img, #artwork-dialog video { display: block; width: 100%; max-height: 58vh; object-fit: contain; background: #0a0714; border-radius: 8px; }
 .viewer-copy h2 { font-family: var(--font-sora); font-size: 26px; margin: 20px 0 12px; }
 .viewer-copy p { line-height: 1.7; color: var(--muted); }
 #artwork-status { font-size: 12px; margin-top: 12px; }

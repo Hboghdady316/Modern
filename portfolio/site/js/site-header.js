@@ -1,5 +1,6 @@
 import { navigateToSection } from './transition-elements.js';
 import { headerMarkup, footerMarkup } from './public-markup.js';
+import { bindBackdropClose, closeIcon } from './dialog-controls.js';
 // The same navigation is mounted on every public page, independent of the content request.
 const header = document.getElementById('site-header');
 if (header) {
@@ -35,7 +36,7 @@ if (header) {
         drawer.className = 'mobile-nav-drawer';
         drawer.id = 'site-navigation-drawer';
         drawer.setAttribute('aria-label', 'Navigation menu');
-        drawer.innerHTML = '<div class="mobile-nav-drawer-head"><h2 class="font-sora">Menu</h2><button type="button" class="mobile-nav-close" aria-label="Close navigation menu" autofocus><span aria-hidden="true">×</span></button></div>';
+        drawer.innerHTML = `<div class="mobile-nav-drawer-head"><h2 class="font-sora">Menu</h2><button type="button" class="mobile-nav-close project-viewer-control" aria-label="Close navigation menu" autofocus>${closeIcon}</button></div>`;
         document.body.append(drawer);
         menuToggle.setAttribute('aria-controls', drawer.id);
         menuToggle.setAttribute('aria-haspopup', 'dialog');
@@ -48,11 +49,7 @@ if (header) {
             setMenuOpen(false, true);
         });
         drawer.addEventListener('close', () => { if (!drawer.open) setMenuOpen(false); });
-        drawer.addEventListener('click', event => {
-            const bounds = drawer.getBoundingClientRect();
-            if (event.target === drawer && (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top || event.clientY > bounds.bottom))
-                setMenuOpen(false, true);
-        });
+        bindBackdropClose(drawer, () => setMenuOpen(false, true));
         function positionNavigation() {
             setMenuOpen(false);
             if (mobileMenu.matches) drawer.append(navigation);

@@ -1,3 +1,5 @@
+import { bindBackdropClose } from './dialog-controls.js';
+
 export function createProjectGalleryViewer(viewer) {
     const image = viewer.querySelector('#viewer-image');
     const position = viewer.querySelector('#viewer-position');
@@ -12,24 +14,13 @@ export function createProjectGalleryViewer(viewer) {
     let animation;
     let outgoing;
     let outgoingAnimation;
-    let pressedBackdrop = false;
     let swipe = null;
 
-    function outsideFrame(event) {
-        const bounds = viewer.getBoundingClientRect();
-        return event.clientX < bounds.left || event.clientX > bounds.right
-            || event.clientY < bounds.top || event.clientY > bounds.bottom;
-    }
+    bindBackdropClose(viewer);
     viewer.addEventListener('pointerdown', event => {
         if (event.pointerType === 'touch' && !event.isPrimary) swipe = null;
-        pressedBackdrop = event.isPrimary && event.button === 0 && event.target === viewer && outsideFrame(event);
     });
-    viewer.addEventListener('pointercancel', () => { pressedBackdrop = false; swipe = null; });
-    viewer.addEventListener('click', event => {
-        const startedOutside = pressedBackdrop;
-        pressedBackdrop = false;
-        if (startedOutside && event.button === 0 && event.target === viewer && outsideFrame(event)) viewer.close();
-    });
+    viewer.addEventListener('pointercancel', () => { swipe = null; });
 
     function clearAnimation() {
         animation?.cancel();
@@ -110,7 +101,6 @@ export function createProjectGalleryViewer(viewer) {
     });
     viewer.addEventListener('close', () => {
         swipe = null;
-        pressedBackdrop = false;
         request++;
         clearAnimation();
         image.removeAttribute('src');

@@ -1,4 +1,5 @@
 import { markProjectTransition } from './transition-elements.js';
+import { bindBackdropClose } from './dialog-controls.js';
 import { siteContent, previewLink } from "./site-content.js";
 import { portfolioCategories } from "./portfolio-data.js";
 import { styleSelects } from './select-menu.js';
@@ -104,11 +105,7 @@ document.querySelectorAll("[data-filter]").forEach((button) => button.addEventLi
 search.addEventListener("input", renderProjects);
 sort.addEventListener('change', renderProjects);
 document.getElementById("close-artwork").addEventListener("click", () => dialog.close());
-dialog.addEventListener("click", (event) => {
-  if (event.target !== dialog) return;
-  const rect = dialog.getBoundingClientRect();
-  if (event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) dialog.close();
-});
+bindBackdropClose(dialog);
 renderProjects();
 
 dialog.addEventListener("close", () => { const video = document.getElementById("artwork-video"); video.pause(); video.removeAttribute("src"); video.load(); });
