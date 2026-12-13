@@ -1,0 +1,69 @@
+{
+  "source": "Commit that first included each project as visible, not archived and not a placeholder on the published main branch.",
+  "projects": {
+    "baabyy-brand-guidelines-2019": {
+      "publishedAt": "2026-12-11T16:06:17.000Z",
+      "commit": "858804c7a15cddaf5f16f9c8faa2419b35d76a77"
+    },
+    "voo-cars-logo-2019": {
+      "publishedAt": "2026-12-11T20:19:12.000Z",
+      "commit": "7e2fbf0bb4a706216af38eede480c612d9dc29c2"
+    },
+    "expert-identity-social-media-2019": {
+      "publishedAt": "2026-12-12T06:31:56.000Z",
+      "commit": "6c6d69f7757c017424ff13c08617a7c68b8866da"
+    },
+    "turzilla-logo-concept-2019": {
+      "publishedAt": "2026-12-12T06:38:50.000Z",
+      "commit": "bad0bcca776528418ec08d81733e9e8ecc8f166c"
+    },
+    "turzilla-company-profile-2019": {
+      "publishedAt": "2026-12-12T06:51:14.000Z",
+      "commit": "4f1f361e3d6c3880948cb0b46030a3b4c80a9d0d"
+    },
+    "gorgov-social-media-2019": {
+      "publishedAt": "2026-12-12T07:38:30.000Z",
+      "commit": "0f87ad2d26a39a7e5341d9f8b4316395287c5fd0"
+    },
+    "beyoot-furniture-catalogue-2019": {
+      "publishedAt": "2026-12-12T07:46:36.000Z",
+      "commit": "c7655785d14eac7cbd9aa9176774156fe1981d2a"
+    },
+    "touch-logo-prints-2020": {
+      "publishedAt": "2026-12-12T08:25:12.000Z",
+      "commit": "0013e26b3884baf71fa13232917d91d74ef32fdb"
+    },
+    "opals-store-logo-prints-2021": {
+      "publishedAt": "2026-12-12T08:35:13.000Z",
+      "commit": "f23a0104cf3247da211f182d2299814f357b29fa"
+    },
+    "creamy-dip-flavored-logo-2021": {
+      "publishedAt": "2026-12-12T08:55:43.000Z",
+      "commit": "0ab29c76a5297b600d5f4f837cd625d078611956"
+    },
+    "yukidama-brand-guidelines-2021": {
+      "publishedAt": "2026-12-12T21:49:41.000Z",
+      "commit": "3058e194676a51f678504eb75a821e90e859a2f0"
+    },
+    "storehouse-brand-guidelines-2022": {
+      "publishedAt": "2026-12-12T22:08:47.000Z",
+      "commit": "3a6c04f96cff834452771ec9f0d9e1f38f3e7fcf"
+    },
+    "expert-pharaoh-brand-guidelines-2023": {
+      "publishedAt": "2026-12-12T23:15:47.000Z",
+      "commit": "71ebff21b9b1ade7ee45d1cf5c0972cba46e99c5"
+    },
+    "beit-tolba-logo-2023": {
+      "publishedAt": "2026-12-12T23:49:07.000Z",
+      "commit": "db208cd6ac382f8b474b4d14c32064fcca22577d"
+    },
+    "one-more-brand-guidelines": {
+      "publishedAt": "2026-12-13T00:11:12.000Z",
+      "commit": "2bebbc1006d6bbe0d6a5cf60db3348bb624fd78b"
+    },
+    "rankplore-social-media-august-2024": {
+      "publishedAt": "2026-12-13T00:36:40.000Z",
+      "commit": "d94073b9d82b6956448bb6599d7b2648d76b1218"
+    }
+  }
+}

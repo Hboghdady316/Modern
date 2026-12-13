@@ -17,8 +17,9 @@ export function openStore(directory, seedPath) {
     `);
     const get = db.prepare('SELECT document FROM content WHERE kind = ?');
     const put = db.prepare('INSERT INTO content VALUES (?, ?) ON CONFLICT(kind) DO UPDATE SET document = excluded.document');
+    const publicSeed = JSON.parse(readFileSync(seedPath, 'utf8'));
     if (!get.get('draft')) {
-        const seed = JSON.parse(readFileSync(seedPath, 'utf8'));
+        const seed = publicSeed;
         seed.profile.phone = '';
         seed.profile.services = [
             'Branding & visual identity | Brand identities, logos, and visual systems. | Discover the brand, agree a direction, and deliver usable assets.',
@@ -37,6 +38,21 @@ export function openStore(directory, seedPath) {
         const document = JSON.stringify(seed);
         put.run('draft', document);
         put.run('published', document);
+    } else {
+        // Upgrade older editable stores using the verified public history only.
+        // Keep all owner edits and any already-recorded publication dates.
+        const dates = new Map(publicSeed.categories.flatMap(category => category.projects)
+            .filter(project => project.publishedAt).map(project => [project.id, project.publishedAt]));
+        for (const kind of ['draft', 'published']) {
+            const content = JSON.parse(get.get(kind).document);
+            let changed = false;
+            for (const project of content.categories.flatMap(category => category.projects)) {
+                if (!project.publishedAt && dates.has(project.id)) {
+                    project.publishedAt = dates.get(project.id); changed = true;
+                }
+            }
+            if (changed) put.run(kind, JSON.stringify(content));
+        }
     }
     return {
         db,

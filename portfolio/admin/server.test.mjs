@@ -5,8 +5,9 @@ import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { createAdminServer } from './server.mjs';
 import { validateContent } from './validation.mjs';
-import { publicContent, mediaReferences } from './store.mjs';
+import { publicContent, mediaReferences, openStore } from './store.mjs';
 import { renderProjectVideos } from '../site/js/project-videos.js';
+import { stampProjectPublications } from './publications.mjs';
 const original = JSON.parse(await readFile(new URL('../site/data/content.json', import.meta.url), 'utf8'));
 
 function privateProjectFixture() {
@@ -19,6 +20,65 @@ function privateProjectFixture() {
     });
     return content;
 }
+
+test('older editable stores recover publication dates without overwriting owner edits or existing dates', async () => {
+    const directory = await mkdtemp(path.join(tmpdir(), 'portfolio-publication-history-'));
+    const seed = path.join(directory, 'seed.json');
+    await writeFile(seed, JSON.stringify(original));
+    let store;
+    try {
+        store = openStore(path.join(directory, 'db'), seed);
+        const expected = original.categories[0].projects[0].publishedAt;
+        const retained = '2020-01-01T00:00:00.000Z';
+        for (const kind of ['draft', 'published']) {
+            const content = JSON.parse(store.get(kind));
+            content.profile.tagline = 'Owner edit ' + kind;
+            delete content.categories[0].projects[0].publishedAt;
+            content.categories[0].projects[1].publishedAt = retained;
+            store.put(kind, JSON.stringify(content));
+        }
+        store.db.close();
+        store = openStore(path.join(directory, 'db'), seed);
+        for (const kind of ['draft', 'published']) {
+            const content = JSON.parse(store.get(kind));
+            assert.equal(content.profile.tagline, 'Owner edit ' + kind);
+            assert.equal(content.categories[0].projects[0].publishedAt, expected);
+            assert.equal(content.categories[0].projects[1].publishedAt, retained);
+        }
+    } finally {
+        store?.db.close();
+        await rm(directory, { recursive: true, force: true });
+    }
+});
+
+test('publication timestamps are created only on publish and retained across edits and restoration', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.placeholder = false;
+    const first = '2026-12-13T08:00:00.000Z', later = '2026-12-14T08:00:00.000Z';
+    const previous = structuredClone(content);
+    stampProjectPublications(content, previous, { now: first });
+    assert.equal(project.publishedAt, undefined);
+    stampProjectPublications(content, previous, { publish: true, now: first });
+    assert.equal(project.publishedAt, first);
+    const published = structuredClone(content);
+    project.publishedAt = later;
+    project.title = 'Updated artwork';
+    stampProjectPublications(content, published, { publish: true, now: later });
+    assert.equal(project.publishedAt, first);
+    delete project.publishedAt;
+    project.visible = false;
+    stampProjectPublications(content, published, { now: later });
+    assert.equal(project.publishedAt, first);
+    project.visible = true;
+    content.categories[0].projects.push({ ...project, id: 'new-project', publishedAt: first });
+    stampProjectPublications(content, published, { publish: true, now: later });
+    assert.equal(project.publishedAt, first);
+    assert.equal(content.categories[0].projects[1].publishedAt, later);
+    validateContent(content);
+    project.publishedAt = '2026-02-30T08:00:00.000Z';
+    assert.throws(() => validateContent(content), /publication date/);
+});
 
 test('skills allow unassigned proficiency and retain valid zero and numeric ratings', () => {
     const content = privateProjectFixture();
@@ -277,6 +337,7 @@ test('owner sign-in, drafts, publishing, private media, recovery and inbox deliv
     }
 
     const site = await data('/data/content.json');
+    assert.ok(Number.isFinite(Date.parse(site.categories[0].projects[0].publishedAt)));
     assert.equal(site.profile.tagline, content.profile.tagline);
     assert.deepEqual(site.categories.filter(c => c.projects.length).map(c => c.projects.map(p => p.id)), [[project.id], [project.id], [project.id]]);
     assert.equal(site.categories.length, initial.categories.length + 1);

@@ -1,6 +1,7 @@
 // One navigation can reuse the public snapshot already on screen. Draft previews
 // and reloads always read their authorized response or request fresh content.
-const key = 'portfolio-navigation-content';
+// Do not reuse pre-publication-history snapshots from an already-open old page.
+const key = 'portfolio-navigation-content-v2';
 export function takeNavigationContent() {
     try {
         const value = JSON.parse(sessionStorage.getItem(key) || 'null');

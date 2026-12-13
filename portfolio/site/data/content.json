@@ -71,6 +71,7 @@
       "projects": [
         {
           "id": "expert-identity-social-media-2019",
+          "publishedAt": "2026-12-12T06:31:56.000Z",
           "title": "Expert: Identity & Social Media",
           "platform": "Campaigns",
           "format": "Identity & Social Media",
@@ -128,6 +129,7 @@
         },
         {
           "id": "gorgov-social-media-2019",
+          "publishedAt": "2026-12-12T07:38:30.000Z",
           "title": "Gorgov: Social Media Designs",
           "platform": "Campaigns",
           "format": "Social Media Design",
@@ -173,6 +175,7 @@
         },
         {
           "id": "rankplore-social-media-august-2024",
+          "publishedAt": "2026-12-13T00:36:40.000Z",
           "title": "RankPlore: August 2024 Social Media Calendar",
           "platform": "Campaigns",
           "format": "Meta & LinkedIn Social Media",
@@ -392,6 +395,7 @@
       "projects": [
         {
           "id": "baabyy-brand-guidelines-2019",
+          "publishedAt": "2026-12-11T16:06:17.000Z",
           "title": "baabyy.com: Brand Guidelines",
           "platform": "Brand Guidelines",
           "format": "Visual Identity",
@@ -425,6 +429,7 @@
         },
         {
           "id": "voo-cars-logo-2019",
+          "publishedAt": "2026-12-11T20:19:12.000Z",
           "title": "VOO CARS: Logo Design",
           "platform": "Logos",
           "format": "Logo Design",
@@ -462,6 +467,7 @@
         },
         {
           "id": "turzilla-logo-concept-2019",
+          "publishedAt": "2026-12-12T06:38:50.000Z",
           "title": "TURZILLA: Unofficial Logo Concept",
           "platform": "Logos",
           "format": "Logo Concept",
@@ -495,6 +501,7 @@
         },
         {
           "id": "touch-logo-prints-2020",
+          "publishedAt": "2026-12-12T08:25:12.000Z",
           "title": "Touch: Logo & Print Design",
           "platform": "Logos",
           "format": "Logo & Print Design",
@@ -533,6 +540,7 @@
         },
         {
           "id": "opals-store-logo-prints-2021",
+          "publishedAt": "2026-12-12T08:35:13.000Z",
           "title": "Opals Store: Logo & Print Design",
           "platform": "Logos",
           "format": "Logo & Print Design",
@@ -569,6 +577,7 @@
         },
         {
           "id": "creamy-dip-flavored-logo-2021",
+          "publishedAt": "2026-12-12T08:55:43.000Z",
           "title": "Creamy Dip: Logo & Flavour Identity",
           "platform": "Logos",
           "format": "Logo & Flavour Identity",
@@ -704,6 +713,7 @@
         },
         {
           "id": "yukidama-brand-guidelines-2021",
+          "publishedAt": "2026-12-12T21:49:41.000Z",
           "title": "YUKIDAMA: Logo & Brand Guidelines",
           "platform": "Brand Guidelines",
           "format": "Logo & Brand Guidelines",
@@ -878,6 +888,7 @@
         },
         {
           "id": "storehouse-brand-guidelines-2022",
+          "publishedAt": "2026-12-12T22:08:47.000Z",
           "title": "StoreHouse: Brand Guidelines",
           "platform": "Brand Guidelines",
           "format": "Brand Guidelines",
@@ -1039,6 +1050,7 @@
         },
         {
           "id": "expert-pharaoh-brand-guidelines-2023",
+          "publishedAt": "2026-12-12T23:15:47.000Z",
           "title": "Expert Pharaoh: Brand Identity & Company Profile",
           "platform": "Brand Guidelines",
           "format": "Brand Identity & Company Profile",
@@ -1307,6 +1319,7 @@
         },
         {
           "id": "beit-tolba-logo-2023",
+          "publishedAt": "2026-12-12T23:49:07.000Z",
           "title": "Beit Tolba: Identity & Social Media",
           "platform": "Visual Identity",
           "format": "Identity, Print & Social Media",
@@ -1539,6 +1552,7 @@
         },
         {
           "id": "one-more-brand-guidelines",
+          "publishedAt": "2026-12-13T00:11:12.000Z",
           "title": "ONE MORE: Brand Identity & Guidelines",
           "platform": "Brand Guidelines",
           "format": "Identity, Guidelines & Print",
@@ -1830,6 +1844,7 @@
       "projects": [
         {
           "id": "turzilla-company-profile-2019",
+          "publishedAt": "2026-12-12T06:51:14.000Z",
           "title": "TurZilla: Company Profile",
           "platform": "Company Profiles",
           "format": "Company Profile",
@@ -1873,6 +1888,7 @@
         },
         {
           "id": "beyoot-furniture-catalogue-2019",
+          "publishedAt": "2026-12-12T07:46:36.000Z",
           "title": "Beyoot Furniture: Catalogue Cover & Dividers",
           "platform": "Catalogues",
           "format": "Catalogue Cover & Section Dividers",

@@ -168,8 +168,8 @@ function projects() {
                     ${field('Video heading', `${base}.videoTitle`, project.videoTitle || '')}
                     ${upload('Choose a video', `${base}.videoUrl`, 'video/mp4,video/webm')}
                     ${field('Featured position (0 = not featured)', `${base}.featuredOrder`, project.featuredOrder || 0, 'number')}
-                    ${field('Project date (optional, for sorting)', `${base}.projectDate`, project.projectDate || '', 'date')}
-                    <p class="help">Use the project date when known. Otherwise sorting uses Year below, including year ranges. Projects without a date appear last.</p>
+                    ${field('Project date (optional)', `${base}.projectDate`, project.projectDate || '', 'date')}
+                    <p class="help">Project date and Year describe when the work was created. Projects are sorted by when they were first published on the website.</p>
                     <fieldset><legend>Also show in</legend>${content.categories.filter(item => item.id !== group.id).map(item => `<label class="check"><input type="checkbox" data-extra-category="${esc(item.id)}"${project.extraCategories?.includes(item.id) ? ' checked' : ''}>${esc(item.name)}</label>`).join('')}</fieldset>
                     <label class="field">Move to another category<select id="move-project"><option value="">Choose category</option>${content.categories.filter(item => item.id !== group.id).map(item => `<option value="${esc(item.id)}">${esc(item.name)}</option>`).join('')}</select></label>
                     ${['client','year','industry','context','objective','audience','role','approach','outcomes','deliverables','credits','alt','caption','aiProcess'].map(key => area(key === 'alt' ? 'Image alternative text' : key === 'aiProcess' ? 'AI contribution and process' : key[0].toUpperCase() + key.slice(1), `${base}.${key}`, project[key])).join('')}

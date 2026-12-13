@@ -8,6 +8,8 @@ Public pages list their page modules in `portfolio-render-module` meta tags. The
 
 All public floating panels use an icon-only X button with an accessible close label and the shared `bindBackdropClose` helper from `dialog-controls.js`. Preserve the primary pointer guard so clicks inside the frame, text selection and drags from inside to outside do not dismiss a panel. Use a custom close callback when a panel also manages navigation state or scroll locking.
 
+Project lists default to newest first by website publication time (`publishedAt`), including Work, category collections, homepage selections and related work. Preserve explicit visitor sorting choices. The project year describes when the design was created and does not control this order. Before publishing new projects through Git, run `node portfolio/scripts/stamp-publications.mjs`; the admin publisher stamps them automatically. Preserve the original publication timestamp when editing covers or content.
+
 ## Standing owner preference
 
 The owner established the Creamy Dip and YUKIDAMA presentation approach as the default for all future portfolio projects on 13 December 2026 (Cairo). Apply it without asking the owner to repeat these instructions:

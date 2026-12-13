@@ -1,5 +1,6 @@
 import { markProjectTransition } from './transition-elements.js';
 import { siteContent, previewLink } from './site-content.js';
+import { sortProjects } from './project-sorting.js';
 
 export const projects = new Map();
 for (const category of siteContent.categories) {
@@ -8,7 +9,9 @@ for (const category of siteContent.categories) {
         projects.get(project.id).groups.push(category);
     }
 }
-export const ordered = [...projects.values()].sort((a, b) => (a.featuredOrder || Infinity) - (b.featuredOrder || Infinity) || 0);
+// Keep the curated order for equal dates while making every card list newest first.
+const curated = sortProjects([...projects.values()], 'featured');
+export const ordered = sortProjects(curated);
 export const asset = (value = '') => value.replace(/^\.\.\//, '');
 export function element(tag, text) {
     const node = document.createElement(tag);

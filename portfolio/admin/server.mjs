@@ -6,6 +6,7 @@ import { randomBytes, randomUUID, createHash, timingSafeEqual } from 'node:crypt
 import { openStore, publicContent, mediaReferences } from './store.mjs';
 import { renderPublicPage } from './public-page.mjs';
 import { validateContent } from './validation.mjs';
+import { stampProjectPublications } from './publications.mjs';
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const types = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.gif': 'image/gif', '.avif': 'image/avif', '.mp4': 'video/mp4', '.webm': 'video/webm', '.pdf': 'application/pdf', '.vtt': 'text/vtt; charset=utf-8' };
 const uploadTypes = { 'image/png': 'png', 'image/jpeg': 'jpg', 'image/webp': 'webp', 'image/gif': 'gif', 'image/avif': 'avif', 'video/mp4': 'mp4', 'video/webm': 'webm', 'application/pdf': 'pdf', 'text/vtt': 'vtt' };
@@ -154,8 +155,9 @@ export function createAdminServer(root = repoRoot, options = {}) {
                     if (req.headers['if-match'] !== revision(old))
                         return json(res, 409, { error: 'Content changed in another panel. Export your draft, then reload before saving.' });
                     const id = `${new Date().toISOString().replace(/[:.]/g, '-')}-${randomUUID()}.json`;
-                    const output = JSON.stringify(value);
                     const publish = new URL(req.url, expectedOrigin).searchParams.get('publish') === '1';
+                    stampProjectPublications(value, JSON.parse(store.get('published')), { publish });
+                    const output = JSON.stringify(value);
                     store.db.exec('BEGIN IMMEDIATE');
                     try {
                         store.backup(id, old);
