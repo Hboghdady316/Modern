@@ -2,6 +2,10 @@
 
 The portfolio website is `portfolio/site`, deployed from `main` to https://hboghdady.com by GitHub Pages. The Next.js template under `legacy` is unrelated to portfolio publishing.
 
+## Page loading and transitions
+
+Public pages list their page modules in `portfolio-render-module` meta tags. The synchronous `loading-screen.js` script runs immediately after the import map and inserts those modules during head parsing. It paints the entry splash while initial data loads and blocks rendering only for internal navigations to preserve shared element snapshots. Keep this conditional bootstrap instead of adding static render-blocking scripts, and do not make the bootstrap async or defer. When changing a module, update its version in both the import maps and these meta tags.
+
 ## Standing owner preference
 
 The owner established the Creamy Dip and YUKIDAMA presentation approach as the default for all future portfolio projects on 13 December 2026 (Cairo). Apply it without asking the owner to repeat these instructions:

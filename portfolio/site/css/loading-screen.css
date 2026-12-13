@@ -1,0 +1,37 @@
+.site-splash { display: none; }
+html.site-loading { overflow: hidden; }
+.site-loading-enabled .site-splash {
+    display: grid; position: fixed; inset: 0; z-index: 10000;
+    place-items: center; min-height: 100svh; padding: 1.5rem; box-sizing: border-box;
+    background: #050a18; color: #f3f4fb; isolation: isolate;
+    opacity: 1; transition: opacity 420ms cubic-bezier(.22,1,.36,1), visibility 420ms;
+}
+.site-splash::before {
+    content: ''; position: absolute; inset: 0; z-index: -1; pointer-events: none;
+    background: radial-gradient(ellipse at 50% 44%, #6725a71f 0, transparent 48%), radial-gradient(ellipse at 50% 55%, #00ffff0a 0, transparent 45%);
+}
+.site-splash-content { display: grid; justify-items: center; gap: 1.8rem; text-align: center; }
+.site-splash-emblem { width: clamp(7.5rem, 25vw, 10rem); aspect-ratio: 1; position: relative; }
+.site-splash-logo {
+    position: absolute; inset: 0; display: block;
+    background: linear-gradient(-45deg, #00ffff, #ff00ff, #ffff00, #00ff00); background-size: 400% 400%;
+    mask: url('../assets/hb-loading-mask.png') center / contain no-repeat;
+    -webkit-mask: url('../assets/hb-loading-mask.png') center / contain no-repeat;
+    animation: splash-colour 4s ease infinite, splash-breathe 2.6s ease-in-out infinite;
+}
+.site-splash-name { margin: 0; font: 600 clamp(.85rem, 2.8vw, 1rem)/1.6 'Sora', sans-serif; letter-spacing: .12em; }
+.site-splash-progress { width: 5.5rem; height: 2px; overflow: hidden; border-radius: 2px; background: #a8abcf24; }
+.site-splash-progress::after {
+    content: ''; display: block; height: 100%; width: 50%; border-radius: inherit;
+    background: linear-gradient(90deg, #00ffff, #c17fff); animation: splash-progress 1.8s cubic-bezier(.45,0,.55,1) infinite;
+}
+.site-splash-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.site-loading-enabled .site-splash.is-leaving { opacity: 0; visibility: hidden; }
+@keyframes splash-colour { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes splash-breathe { 0%,100% { transform: scale(.97); opacity: .85; } 50% { transform: scale(1); opacity: 1; } }
+@keyframes splash-progress { 0% { transform: translateX(-110%); } 100% { transform: translateX(220%); } }
+@media (prefers-reduced-motion: reduce) {
+    .site-splash-logo, .site-splash-progress::after { animation: none; }
+    .site-splash-progress::after { width: 100%; }
+    .site-loading-enabled .site-splash { transition: none; }
+}
