@@ -6,6 +6,22 @@ whenReady(() => {
     if (!container || !siteContent.settings.sections.skills) return;
     const skills = siteContent.skills || [];
     const panel = document.getElementById('skill-detail-panel');
+    let pressedBackdrop = false;
+    const outsideFrame = event => {
+        const bounds = panel.getBoundingClientRect();
+        return event.clientX < bounds.left || event.clientX > bounds.right
+            || event.clientY < bounds.top || event.clientY > bounds.bottom;
+    };
+    panel.addEventListener('pointerdown', event => {
+        pressedBackdrop = event.isPrimary && event.button === 0 && event.target === panel && outsideFrame(event);
+    });
+    panel.addEventListener('pointercancel', () => { pressedBackdrop = false; });
+    panel.addEventListener('close', () => { pressedBackdrop = false; });
+    panel.addEventListener('click', event => {
+        const startedOutside = pressedBackdrop;
+        pressedBackdrop = false;
+        if (startedOutside && event.button === 0 && event.target === panel && outsideFrame(event)) panel.close();
+    });
     if (!skills.length) {
         container.textContent = 'Skills coming soon.';
         container.style.minHeight = '0';
