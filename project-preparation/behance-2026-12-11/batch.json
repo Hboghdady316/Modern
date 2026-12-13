@@ -8,9 +8,9 @@
   "galleryPreparation": "Default owner-approved Creamy Dip / YUKIDAMA workflow: separate landscape cover, project palette, introduction and meaningful chapters; preserve original artwork, use local web assets and existing enlargement / mobile swipe viewer. See project-preparation/PUBLISHING-WORKFLOW.md.",
   "counts": {
     "total": 16,
-    "published": 13,
+    "published": 14,
     "publishable": 0,
-    "awaitingArtwork": 3
+    "awaitingArtwork": 2
   },
   "projects": [
     {
@@ -4778,57 +4778,763 @@
     },
     {
       "sequence": 15,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "logos-branding",
       "categoryName": "Logos & Branding",
       "source": {
         "behanceId": "227704775",
         "url": "https://www.behance.net/gallery/227704775/ONE-MORE-Brand-Guidelines-Official",
         "titleFromUrl": "ONE MORE Brand Guidelines Official",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "Thirteen owner-supplied JPEGs reviewed: the standalone logo, a storefront mockup and all eleven brand identity presentation boards. Descriptions and categories are based on the supplied artwork.",
         "officialStatus": "official",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Confirmed brand identity, guidelines and printed fashion retail applications. One project shared across Logos & Branding and Printings."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "دليل الهوية بالكامل",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر مستقل و٢٣ صورة من ١٣ أصلًا وعرض للهوية والتطبيقات",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented.",
-        "Project year was not supplied; leave blank until confirmed."
+        "All thirteen original JPEGs are represented in the 23-image gallery. Composite boards split only at panel or whitespace boundaries; shared mockup scenes remain whole.",
+        "The palette is taken from the printed original hex labels: #FFDFD6, #694F8E and #C4729F. Typography names are read from the original board: Bahnschrift, Daywalker and El Messiri.",
+        "The fifth compact icon differs from the first in handle colour; all five supplied treatments are retained. The four lower colour variations are retained separately from the primary arrangement.",
+        "The HB mark on the thank-you board is identified as the designer credit, not as a ONE MORE brand icon.",
+        "The standalone storefront mockup and the original brand book storefront view are both retained, in one chapter.",
+        "The separate cover was composed with built-in image_gen using the supplied logo and shopping bags as references. No gallery artwork was redrawn or recoloured.",
+        "Year remains blank because the owner did not supply a project date. No business results or launch outcomes are claimed."
       ],
       "project": {
         "id": "one-more-brand-guidelines",
-        "title": "ONE MORE: Brand Guidelines",
+        "title": "ONE MORE: Brand Identity & Guidelines",
         "platform": "Brand Guidelines",
-        "format": "Brand Guidelines",
-        "description": "Brand guidelines for ONE MORE.",
+        "format": "Identity, Guidelines & Print",
+        "description": "A shopping-bag emblem and geometric lettering define ONE MORE in peach, purple and pink. The identity brings together colour variations, compact brand icons, Arabic and Latin typography, a fashion pattern, gift vouchers, packaging, shopping bags, garment tags and storefront signage.",
         "client": "ONE MORE",
         "year": "",
-        "industry": "",
-        "context": "Official project, as labelled in the original portfolio title.",
-        "objective": "",
-        "audience": "",
-        "role": "Brand guidelines design",
-        "approach": "",
-        "outcomes": "",
-        "deliverables": "Brand guideline presentation",
+        "industry": "Fashion Retail",
+        "context": "A visual identity and guideline presentation for ONE MORE, with printed retail applications.",
+        "objective": "Build a consistent visual identity across the brand guidelines and retail touchpoints.",
+        "audience": "Fashion retail shoppers",
+        "role": "Brand identity, guidelines and print application design",
+        "approach": "The bag-shaped mark connects the name to shopping. A three-colour palette supports full and compact logo treatments, while clothing and accessory line illustrations form a pattern for the printed applications.",
+        "outcomes": "The supplied presentation brings the logo system, palette and typography together with retail packaging and print applications.",
+        "deliverables": "Primary logo, four colour variations, five compact icon treatments, three-colour palette, Arabic slogan, typography board, fashion pattern, gift voucher, packaging box, shopping bags, garment tags and storefront sign mockups.",
         "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "image": "../assets/projects/one-more-brand-guidelines/00-project-cover.webp",
+        "alt": "ONE MORE shopping-bag logo with peach and purple shopping bags, labelled Brand Identity, Guidelines & Print",
+        "caption": "A shopping-bag identity across guidelines, packaging and print.",
+        "galleryImages": [
+          "../assets/projects/one-more-brand-guidelines/01-primary-logo.webp",
+          "../assets/projects/one-more-brand-guidelines/02-storefront-logo-mockup.webp",
+          "../assets/projects/one-more-brand-guidelines/03-brand-book-opening.webp",
+          "../assets/projects/one-more-brand-guidelines/04-colour-palette.webp",
+          "../assets/projects/one-more-brand-guidelines/05-brand-slogan.webp",
+          "../assets/projects/one-more-brand-guidelines/06-logo-variations-primary.webp",
+          "../assets/projects/one-more-brand-guidelines/07-logo-variation-1.webp",
+          "../assets/projects/one-more-brand-guidelines/08-logo-variation-2.webp",
+          "../assets/projects/one-more-brand-guidelines/09-logo-variation-3.webp",
+          "../assets/projects/one-more-brand-guidelines/10-logo-variation-4.webp",
+          "../assets/projects/one-more-brand-guidelines/11-brand-icon-1.webp",
+          "../assets/projects/one-more-brand-guidelines/12-brand-icon-2.webp",
+          "../assets/projects/one-more-brand-guidelines/13-brand-icon-3.webp",
+          "../assets/projects/one-more-brand-guidelines/14-brand-icon-4.webp",
+          "../assets/projects/one-more-brand-guidelines/15-brand-icon-5.webp",
+          "../assets/projects/one-more-brand-guidelines/16-typography.webp",
+          "../assets/projects/one-more-brand-guidelines/17-fashion-pattern.webp",
+          "../assets/projects/one-more-brand-guidelines/18-gift-vouchers.webp",
+          "../assets/projects/one-more-brand-guidelines/19-packaging-box.webp",
+          "../assets/projects/one-more-brand-guidelines/20-shopping-bags.webp",
+          "../assets/projects/one-more-brand-guidelines/21-garment-tags.webp",
+          "../assets/projects/one-more-brand-guidelines/22-brand-book-storefront.webp",
+          "../assets/projects/one-more-brand-guidelines/23-presentation-closing.webp"
+        ],
         "processImages": [],
-        "extraCategories": [],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "extraCategories": [
+          "printings"
+        ],
+        "featuredOrder": 15,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
-        "videoUrl": ""
-      }
+        "videoUrl": "",
+        "aiProcess": "A separate AI-generated portfolio cover composed from the supplied logo and shopping bag application. All gallery artwork and application mockups are the supplied original designs, with panel crops and web resizing only.",
+        "brandBook": {
+          "headline": "A shopping-bag identity for ONE MORE",
+          "introduction": "The geometric ONE MORE lettering is built into a shopping-bag emblem. Peach, purple and pink carry the identity through its colour variations, compact icons, Arabic and Latin typography, fashion pattern and printed retail applications.",
+          "masterIndex": 0,
+          "captions": [
+            "Primary ONE MORE logo / Original peach, purple and pink artwork",
+            "Storefront logo / Original supplied sign mockup",
+            "Original brand book opening / Primary mark and website",
+            "Original colour palette / Peach #FFDFD6, purple #694F8E and pink #C4729F",
+            "Original Arabic slogan / واحدة ما تكفّي",
+            "Logo variations / Original primary arrangement",
+            "Original logo variation / Pink mark on peach",
+            "Original logo variation / Peach mark on purple",
+            "Original logo variation / Peach mark on pink",
+            "Original logo variation / Purple mark on peach",
+            "Original brand icon / Purple bag with pink handle on peach",
+            "Original brand icon / Peach bag on purple",
+            "Original brand icon / Pink bag on peach",
+            "Original brand icon / Peach bag on pink",
+            "Original brand icon / Purple bag and handle on peach",
+            "Original typography board / Bahnschrift, Daywalker and El Messiri",
+            "Original fashion pattern / Clothing, footwear and accessories",
+            "Gift voucher front and back / Original supplied print mockup",
+            "Packaging box / Original purple exterior, peach interior and patterned tissue mockup",
+            "Shopping bags / Original peach and purple bag mockup",
+            "Garment tags / Original purple, kraft and pink tag mockup",
+            "Storefront sign / Original brand book application",
+            "Original presentation closing / Designer HB credit mark and thank-you board"
+          ],
+          "palette": [
+            {
+              "name": "Peach",
+              "colour": "#FFDFD6"
+            },
+            {
+              "name": "Purple",
+              "colour": "#694F8E"
+            },
+            {
+              "name": "Pink",
+              "colour": "#C4729F"
+            }
+          ],
+          "typeface": "Bahnschrift for English, El Messiri for Arabic and Daywalker for decorative display lettering",
+          "theme": {
+            "background": "#fff1ed",
+            "text": "#493260",
+            "heading": "#694f8e",
+            "copy": "#59455f",
+            "border": "#dcc4d2"
+          },
+          "chapters": [
+            {
+              "title": "The brand book",
+              "description": "The original opening presents the full mark and its website lockup.",
+              "imageIndexes": [
+                2
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Colour and slogan",
+              "description": "Three colours anchor the identity. The Arabic slogan, واحدة ما تكفّي, appears in its original presentation panel.",
+              "imageIndexes": [
+                3,
+                4
+              ],
+              "layout": "wide",
+              "palette": true
+            },
+            {
+              "title": "The logo arrangement",
+              "description": "The vertical ONE lettering sits alongside the geometric MO / RE bag mark.",
+              "imageIndexes": [
+                5
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Logo colour variations",
+              "description": "Four original treatments reverse peach, purple and pink across the same logo arrangement.",
+              "imageIndexes": [
+                6,
+                7,
+                8,
+                9
+              ],
+              "layout": "logos"
+            },
+            {
+              "title": "Compact brand icons",
+              "description": "Five original icon treatments retain the shopping-bag emblem inside a rounded square.",
+              "imageIndexes": [
+                10,
+                11,
+                12,
+                13,
+                14
+              ],
+              "layout": "logos"
+            },
+            {
+              "title": "Arabic and Latin typography",
+              "description": "The original typography board specifies Bahnschrift, El Messiri and the decorative Daywalker display face, with the supplied weights and styles.",
+              "imageIndexes": [
+                15
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "The fashion pattern",
+              "description": "Clothing, footwear and accessories become a repeating line-art texture.",
+              "imageIndexes": [
+                16
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Gift vouchers",
+              "description": "The supplied voucher mockup brings the pattern, logo and Arabic offer copy together across the front and back.",
+              "imageIndexes": [
+                17
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "The packaging box",
+              "description": "Purple exterior branding meets a peach interior and patterned tissue in the original packaging mockup.",
+              "imageIndexes": [
+                18
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Shopping bags",
+              "description": "Peach and purple bag treatments carry the full identity with contrasting handles.",
+              "imageIndexes": [
+                19
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Garment tags",
+              "description": "Purple, kraft and pink tag treatments adapt the identity to a smaller printed format.",
+              "imageIndexes": [
+                20
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "The storefront",
+              "description": "Two supplied storefront views show the purple and pink dimensional sign.",
+              "imageIndexes": [
+                1,
+                21
+              ],
+              "layout": "wide"
+            },
+            {
+              "title": "Presentation closing",
+              "description": "The original closing board includes the designer’s HB credit mark and thank-you message.",
+              "imageIndexes": [
+                22
+              ],
+              "layout": "wide"
+            }
+          ]
+        }
+      },
+      "preparationStage": "complete",
+      "mediaPreparation": {
+        "sourceFilesReviewed": 13,
+        "galleryCount": 23,
+        "generatedCovers": 1,
+        "assetDirectory": "portfolio/site/assets/projects/one-more-brand-guidelines/",
+        "preparation": "Original artwork cropped only at separate panel/whitespace boundaries, resized for web and losslessly encoded relative to prepared pixels. Shared mockup scenes retained whole.",
+        "images": [
+          {
+            "file": "01-primary-logo.webp",
+            "caption": "Primary ONE MORE logo / Original peach, purple and pink artwork",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Logo\\ONE MORE Logo 1.3-02.jpg",
+            "sourceDimensions": [
+              8000,
+              8000
+            ],
+            "crop": null,
+            "dimensions": [
+              1800,
+              1800
+            ],
+            "bytes": 32130,
+            "losslessEncodingVerified": true,
+            "sha256": "ea95ca082272b0ec0e866da750acff3448ab0527c25235469383192a10792b40"
+          },
+          {
+            "file": "02-storefront-logo-mockup.webp",
+            "caption": "Storefront logo / Original supplied sign mockup",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Logo\\ONE MORE Logo 1.3 MockUp 1.0.jpg",
+            "sourceDimensions": [
+              3000,
+              2250
+            ],
+            "crop": null,
+            "dimensions": [
+              2024,
+              1518
+            ],
+            "bytes": 2405872,
+            "losslessEncodingVerified": true,
+            "sha256": "d574741d23002039f595a97b5df2821e3b1c053c03201e162c915be1e299e2ee"
+          },
+          {
+            "file": "03-brand-book-opening.webp",
+            "caption": "Original brand book opening / Primary mark and website",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-01.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2200,
+              1467
+            ],
+            "bytes": 46504,
+            "losslessEncodingVerified": true,
+            "sha256": "e0d56f6c510315b291c384265a5662c2f07843b7ff757f479e776faa1bad9069"
+          },
+          {
+            "file": "04-colour-palette.webp",
+            "caption": "Original colour palette / Peach #FFDFD6, purple #694F8E and pink #C4729F",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-02.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              0,
+              0,
+              6250,
+              2600
+            ],
+            "dimensions": [
+              2200,
+              915
+            ],
+            "bytes": 35740,
+            "losslessEncodingVerified": true,
+            "sha256": "224a197a88d6902aee2448306dbd7cc49812005df533d91b68f2df1130bc2d1b"
+          },
+          {
+            "file": "05-brand-slogan.webp",
+            "caption": "Original Arabic slogan / واحدة ما تكفّي",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-02.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              0,
+              2600,
+              6250,
+              4167
+            ],
+            "dimensions": [
+              2200,
+              552
+            ],
+            "bytes": 28838,
+            "losslessEncodingVerified": true,
+            "sha256": "e383d04b78238dd66d06abf71417beafa8eca322204bf6ccd8b77b95d59e15ae"
+          },
+          {
+            "file": "06-logo-variations-primary.webp",
+            "caption": "Logo variations / Original primary arrangement",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-03.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              0,
+              0,
+              6250,
+              3077
+            ],
+            "dimensions": [
+              2200,
+              1083
+            ],
+            "bytes": 41622,
+            "losslessEncodingVerified": true,
+            "sha256": "3caa13ba65aeee932aa94e01c23020876b58bfc20004ba8ca2ab1dc973f4b2bb"
+          },
+          {
+            "file": "07-logo-variation-1.webp",
+            "caption": "Original logo variation / Pink mark on peach",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-03.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              0,
+              3077,
+              1562,
+              4167
+            ],
+            "dimensions": [
+              1562,
+              1090
+            ],
+            "bytes": 36040,
+            "losslessEncodingVerified": true,
+            "sha256": "fdffbee71e4ab89a5d2e691608bff55e899133acbb349d653c501cb1bd62a6b4"
+          },
+          {
+            "file": "08-logo-variation-2.webp",
+            "caption": "Original logo variation / Peach mark on purple",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-03.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              1562,
+              3077,
+              3125,
+              4167
+            ],
+            "dimensions": [
+              1563,
+              1090
+            ],
+            "bytes": 36848,
+            "losslessEncodingVerified": true,
+            "sha256": "b956d6e32ed8707cf3f9ca5e0db48319200e35b326bcbbefdabd6da0ec0e5167"
+          },
+          {
+            "file": "09-logo-variation-3.webp",
+            "caption": "Original logo variation / Peach mark on pink",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-03.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              3125,
+              3077,
+              4687,
+              4167
+            ],
+            "dimensions": [
+              1562,
+              1090
+            ],
+            "bytes": 36668,
+            "losslessEncodingVerified": true,
+            "sha256": "92f6185663a821833ce52c713b54474a952c25c2e6b487088da0896dd2853305"
+          },
+          {
+            "file": "10-logo-variation-4.webp",
+            "caption": "Original logo variation / Purple mark on peach",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-03.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              4687,
+              3077,
+              6250,
+              4167
+            ],
+            "dimensions": [
+              1563,
+              1090
+            ],
+            "bytes": 36994,
+            "losslessEncodingVerified": true,
+            "sha256": "3c67d10f57651a3efa68ee93d20c331438c48634f12262c2267fbd9f7645c86e"
+          },
+          {
+            "file": "11-brand-icon-1.webp",
+            "caption": "Original brand icon / Purple bag with pink handle on peach",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-04.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              0,
+              800,
+              1387,
+              1880
+            ],
+            "dimensions": [
+              1387,
+              1080
+            ],
+            "bytes": 74044,
+            "losslessEncodingVerified": true,
+            "sha256": "5e86da93ee448df1308699c0298d28126676071715fee2180ea83af722f7787e"
+          },
+          {
+            "file": "12-brand-icon-2.webp",
+            "caption": "Original brand icon / Peach bag on purple",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-04.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              1387,
+              800,
+              2545,
+              1880
+            ],
+            "dimensions": [
+              1158,
+              1080
+            ],
+            "bytes": 73736,
+            "losslessEncodingVerified": true,
+            "sha256": "87d18a890b6e67fc6fc1794bb12059499d628f9befe9f5300b3e2226413c9f5f"
+          },
+          {
+            "file": "13-brand-icon-3.webp",
+            "caption": "Original brand icon / Pink bag on peach",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-04.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              2545,
+              800,
+              3705,
+              1880
+            ],
+            "dimensions": [
+              1160,
+              1080
+            ],
+            "bytes": 74320,
+            "losslessEncodingVerified": true,
+            "sha256": "490345dd8d527d8603ac539353022a878dc4ce8b9f630039e54fa5363a4d8d13"
+          },
+          {
+            "file": "14-brand-icon-4.webp",
+            "caption": "Original brand icon / Peach bag on pink",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-04.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              3705,
+              800,
+              4863,
+              1880
+            ],
+            "dimensions": [
+              1158,
+              1080
+            ],
+            "bytes": 73208,
+            "losslessEncodingVerified": true,
+            "sha256": "5ed3ca3f496fb46ed96b7fda24aba1e8f13a91a1baaf835645eef667631dfa38"
+          },
+          {
+            "file": "15-brand-icon-5.webp",
+            "caption": "Original brand icon / Purple bag and handle on peach",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-04.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              4863,
+              800,
+              6250,
+              1880
+            ],
+            "dimensions": [
+              1387,
+              1080
+            ],
+            "bytes": 74670,
+            "losslessEncodingVerified": true,
+            "sha256": "279aae2d6df13924c80ec004cfac9e88ed763e48ebc9fca024e3568290a44736"
+          },
+          {
+            "file": "16-typography.webp",
+            "caption": "Original typography board / Bahnschrift, Daywalker and El Messiri",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-04.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": [
+              0,
+              1900,
+              6250,
+              4167
+            ],
+            "dimensions": [
+              2600,
+              943
+            ],
+            "bytes": 153010,
+            "losslessEncodingVerified": true,
+            "sha256": "4c6af0230be55411c214c082ff49eddf426d7d9f015de8c7e97ba1d399851617"
+          },
+          {
+            "file": "17-fashion-pattern.webp",
+            "caption": "Original fashion pattern / Clothing, footwear and accessories",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-05.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2200,
+              1467
+            ],
+            "bytes": 1208594,
+            "losslessEncodingVerified": true,
+            "sha256": "d43e8b38aa2294f342b529e21e0114056c8045cdc6331e52104d215fe73d1696"
+          },
+          {
+            "file": "18-gift-vouchers.webp",
+            "caption": "Gift voucher front and back / Original supplied print mockup",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-06.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              1861,
+              1241
+            ],
+            "bytes": 2401160,
+            "losslessEncodingVerified": true,
+            "sha256": "7fcbe36dd770a389f96edc88b019311394bda6645a1c655ceee056fad8f64c18"
+          },
+          {
+            "file": "19-packaging-box.webp",
+            "caption": "Packaging box / Original purple exterior, peach interior and patterned tissue mockup",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-07.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2200,
+              1467
+            ],
+            "bytes": 788908,
+            "losslessEncodingVerified": true,
+            "sha256": "079f39405eb5433c8df095f2a0070b0cfea514933922beca4dd3db43c3013156"
+          },
+          {
+            "file": "20-shopping-bags.webp",
+            "caption": "Shopping bags / Original peach and purple bag mockup",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-08.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2200,
+              1467
+            ],
+            "bytes": 985246,
+            "losslessEncodingVerified": true,
+            "sha256": "429f7bef19380dd14054339a065f6c4c46939e73a7be9ad1708d6d2244b5257f"
+          },
+          {
+            "file": "21-garment-tags.webp",
+            "caption": "Garment tags / Original purple, kraft and pink tag mockup",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-09.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2023,
+              1349
+            ],
+            "bytes": 2258172,
+            "losslessEncodingVerified": true,
+            "sha256": "11d6e947ec896fc0389f744b4f9d60e5befe89bb2ff0a72a51fc2970c50d33c3"
+          },
+          {
+            "file": "22-brand-book-storefront.webp",
+            "caption": "Storefront sign / Original brand book application",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-10.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2023,
+              1349
+            ],
+            "bytes": 2267442,
+            "losslessEncodingVerified": true,
+            "sha256": "7a0de914845c28cf962970b4797c59f40de54be6f1107716bb840bfa8e2db802"
+          },
+          {
+            "file": "23-presentation-closing.webp",
+            "caption": "Original presentation closing / Designer HB credit mark and thank-you board",
+            "kind": "original",
+            "source": "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-11.jpg",
+            "sourceDimensions": [
+              6250,
+              4167
+            ],
+            "crop": null,
+            "dimensions": [
+              2200,
+              1467
+            ],
+            "bytes": 145752,
+            "losslessEncodingVerified": true,
+            "sha256": "63de14fd8572b70ffcc99f763cdd49430077bddc5b5e75f780fa7c07ca000df5"
+          }
+        ],
+        "cover": {
+          "file": "00-project-cover.webp",
+          "source": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-0d30cc10-2fa3-47f5-a96e-3da2411382de.png",
+          "dimensions": [
+            1536,
+            1024
+          ],
+          "kind": "generated-portfolio-cover"
+        }
+      },
+      "coverGeneration": {
+        "mode": "built-in image_gen",
+        "intent": "new portfolio cover",
+        "prompt": "Use case: ads-marketing\nAsset type: separate landscape portfolio project cover, 3:2 landscape.\nCreate a refined editorial cover for ONE MORE fashion retail brand identity and guidelines, using the two supplied images as strict visual references. Reference 1: original logo artwork, preserve its exact unusual geometric MO/RE bag emblem, the pink vertical ONE lettering, bag handle and proportions; no redesign. Reference 2: supporting shopping bag application and palette reference.\nComposition: clean pale peach background (#FFDFD6), large crisp original ONE MORE emblem on the left, a modest tightly cropped section of the existing peach and purple shopping bag photograph on the right as a presentation insert, with restrained panel geometry and ample breathing room. Purple #694F8E and pink #C4729F accents. Premium graphic design case study cover, highly legible at thumbnail size.\nText verbatim: \"ONE MORE\" and a bold very readable category title \"BRAND IDENTITY\" with smaller \"GUIDELINES & PRINT\". Make category typography strong dark purple, not fine or tiny. Keep all text away from edges with safe margins.\nConstraints: supplied brand mark must stay recognisable and faithful; preserve its special letterforms. This is a newly composed portfolio cover only. No invented product, extra logo, date, slogan, website, watermark or claims. No new icon system.",
+        "generatedSource": "C:\\Users\\Haith\\.codex\\generated_images\\01a265b0-394b-7b40-9cae-c15215927129\\exec-0d30cc10-2fa3-47f5-a96e-3da2411382de.png",
+        "referenceSources": [
+          "D:\\New Portfolio\\One More\\Logo\\ONE MORE Logo 1.3-02.jpg",
+          "D:\\New Portfolio\\One More\\Brand Identity\\OneMore Brand Identity Final 1.0-08.jpg"
+        ],
+        "notes": "References resized for input compatibility after original-size input rejected. New cover composition only; original gallery artwork unchanged.",
+        "finalAsset": "portfolio/site/assets/projects/one-more-brand-guidelines/00-project-cover.webp"
+      },
+      "publicUrl": "https://hboghdady.com/project.html?id=one-more-brand-guidelines"
     },
     {
       "sequence": 16,

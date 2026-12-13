@@ -1,11 +1,11 @@
 # تجهيز مشاريع Behance للنشر
 
-الدفعة بدأت بـ١٧ رابطًا يوم ١١ ديسمبر ٢٠٢٦. بعد دمج Expert Pharaoh أصبحت ١٦ مشروعًا مستقلًا؛ ١٣ منشورًا و٣ بانتظار الصور.
+الدفعة بدأت بـ١٧ رابطًا يوم ١١ ديسمبر ٢٠٢٦. بعد دمج Expert Pharaoh أصبحت ١٦ مشروعًا مستقلًا؛ ١٤ منشورًا ومشروعان بانتظار الصور.
 
 ## الحالة
 
-- الحالة الحالية: **١٣ مشروعًا منشورًا من ١٦**، مع **٣ مشاريع بانتظار الصور**. المصدران الخاصان بـExpert Pharaoh مدمجان في صفحة واحدة.
-- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **٣ مشاريع** بانتظار الصور الأصلية.
+- الحالة الحالية: **١٤ مشروعًا منشورًا من ١٦**، مع **مشروعين بانتظار الصور**. المصدران الخاصان بـExpert Pharaoh مدمجان في صفحة واحدة.
+- **VOO CARS**: [منشور على الموقع](https://hboghdady.com/project.html?id=voo-cars-logo-2019)، بست صور مستقلة وفيديو مقدمة البراند. يتبقى **مشروعان** بانتظار الصور الأصلية.
 - صفحات Behance أعادت 403 Forbidden وقت الفحص، والنتائج محفوظة في [source-checks.json](source-checks.json). تمت مراجعة صور وفيديو VOO CARS المرسلة من المالك؛ تمت مراجعة صور Expert المرسلة من المالك أيضًا؛ تمت مراجعة صور TURZILLA أيضًا؛ تمت مراجعة صور بروفايل TurZilla أيضًا؛ تمت مراجعة صور Gorgov أيضًا؛ تمت مراجعة صور Beyoot أيضًا؛ تمت مراجعة صور Touch أيضًا؛ تمت مراجعة صور Opals Store أيضًا؛ تمت مراجعة صور Creamy Dip وفكرة النظام اللوني أيضًا؛ تمت مراجعة صور YUKIDAMA وStoreHouse أيضًا؛ بقية المشاريع ما زالت من العناوين فقط.
 - **Expert**: [منشور على الموقع](https://hboghdady.com/project.html?id=expert-identity-social-media-2019)، بـ٢٤ صورة: ٦ للهوية والمطبوعات و١٨ للسوشيال ميديا. يظهر في Social Media وLogos & Branding وPrintings بنفس صفحة المشروع.
 - **TURZILLA**: [منشور على الموقع](https://hboghdady.com/project.html?id=turzilla-logo-concept-2019)، كلوجو غير رسمي بثلاث صور: اللوجو وموكاب لافتة وموكاب كاب. الغلاف الجديد معتمد من المالك.
@@ -37,7 +37,7 @@
 | 11 | [StoreHouse: Brand Guidelines](https://www.behance.net/gallery/227702327/StoreHouse-Brand-Guidelines-%28Official%29-2022) | 2022 | Logos & Branding / Brand Guidelines | - | مكتمل: كوفر المشروع و١٦ صورة وعرض منظم للشعار والأيقونات والمساحات والألوان والخطوط |
 | 12 | [Expert Pharaoh: Brand Identity & Company Profile](https://hboghdady.com/project.html?id=expert-pharaoh-brand-guidelines-2023) | 2023–2024 | Logos & Branding / Brand Guidelines | Printings، Magazines & Catalogues | مكتمل: كوفر و٣٥ صورة من ٢٦ أصلًا، منها ١٢ صفحة بروفايل |
 | 13 | [Beit Tolba: Identity & Social Media](https://hboghdady.com/project.html?id=beit-tolba-logo-2023) | 2023–2025 | Logos & Branding / Visual Identity | Printings، Social Media، Videos | مكتمل: كوفر و٢٥ صورة و٤ فيديوهات |
-| 15 | [ONE MORE: Brand Guidelines](https://www.behance.net/gallery/227704775/ONE-MORE-Brand-Guidelines-Official) | غير محددة | Logos & Branding / Brand Guidelines | - | دليل الهوية بالكامل |
+| 15 | [ONE MORE: Brand Identity & Guidelines](https://hboghdady.com/project.html?id=one-more-brand-guidelines) | غير محددة | Logos & Branding / Brand Guidelines | Printings | مكتمل: كوفر و٢٣ صورة من ١٣ أصلًا |
 | 16 | [RankPlore: August 2024 Social Media Calendar](https://www.behance.net/gallery/227704997/RankPlore-AUG-24-Social-Media-Calendar) | 2024 | Social Media / Campaigns | - | كل تصميمات كاليندر أغسطس 2024 |
 | 17 | [Aman Holding: 2025 Social Media Calendar](https://www.behance.net/gallery/243304073/Aman-Holding-Social-Media-25-Calendar) | 2025 | Social Media / Campaigns | - | كل تصميمات كاليندر 2025 |
 
@@ -91,3 +91,7 @@ StoreHouse نُشر بغلاف مستقل و١٦ صورة أصلية موزعة 
 وصلت بقية الأعمال، وتم جمع الهوية والمطبوعات والموكابس والسوشيال في مشروع واحد: كوفر مستقل و٢٥ صورة (منها الجيف المتحرك الأصلي) و٤ فيديوهات صامتة بمشغلات مستقلة. الـ٢٥ مصدرًا الأصلي محفوظون، والكوفر و٤ موكابس فقط مولدة للعرض. يظهر بنفس الصفحة في Logos & Branding وPrintings وSocial Media وVideos. الحالة الحالية **١٣ من ١٦ منشورًا، و٣ بانتظار الصور**. التالي **ONE MORE: Brand Guidelines**، ثم RankPlore وAman Holding.
 
 التحقق المحلي لبيت طلبة: ٧ اختبارات ناجحة، فتح ٢٦ صورة شاملة الكوفر والجيف، وتشغيل الفيديوهات الأربعة للنهاية، وعرضا 390 و320 بدون تجاوز أفقي. تم التحقق من بقاء عرض Creamy Dip وExpert Pharaoh.
+
+## ONE MORE مكتمل، ١٣ ديسمبر ٢٠٢٦
+
+تمت مراجعة ١٣ أصلًا وتجهيز ٢٣ صورة للعرض، مع كوفر مستقل وفصول للشعار والألوان والسلوغان والأيقونات والخطوط والباترن والكروت والتغليف والأكياس والتاجات واللافتة. الصور الأصلية محفوظة دون إعادة رسم أو تغيير ألوان، والكوفر فقط مولّد للعرض. يظهر المشروع بنفس الصفحة في Logos & Branding وPrintings. السنة غير محددة. الحالة الحالية **١٤ من ١٦ منشورًا، ومشروعان بانتظار الصور**. التالي **RankPlore: August 2024 Social Media Calendar**، ثم **Aman Holding: 2025 Social Media Calendar**.

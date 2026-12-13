@@ -1340,6 +1340,230 @@
               }
             ]
           }
+        },
+        {
+          "id": "one-more-brand-guidelines",
+          "title": "ONE MORE: Brand Identity & Guidelines",
+          "platform": "Brand Guidelines",
+          "format": "Identity, Guidelines & Print",
+          "description": "A shopping-bag emblem and geometric lettering define ONE MORE in peach, purple and pink. The identity brings together colour variations, compact brand icons, Arabic and Latin typography, a fashion pattern, gift vouchers, packaging, shopping bags, garment tags and storefront signage.",
+          "client": "ONE MORE",
+          "year": "",
+          "industry": "Fashion Retail",
+          "context": "A visual identity and guideline presentation for ONE MORE, with printed retail applications.",
+          "objective": "Build a consistent visual identity across the brand guidelines and retail touchpoints.",
+          "audience": "Fashion retail shoppers",
+          "role": "Brand identity, guidelines and print application design",
+          "approach": "The bag-shaped mark connects the name to shopping. A three-colour palette supports full and compact logo treatments, while clothing and accessory line illustrations form a pattern for the printed applications.",
+          "outcomes": "The supplied presentation brings the logo system, palette and typography together with retail packaging and print applications.",
+          "deliverables": "Primary logo, four colour variations, five compact icon treatments, three-colour palette, Arabic slogan, typography board, fashion pattern, gift voucher, packaging box, shopping bags, garment tags and storefront sign mockups.",
+          "credits": "Design: Haitham Boghdady",
+          "image": "../assets/projects/one-more-brand-guidelines/00-project-cover.webp",
+          "alt": "ONE MORE shopping-bag logo with peach and purple shopping bags, labelled Brand Identity, Guidelines & Print",
+          "caption": "A shopping-bag identity across guidelines, packaging and print.",
+          "galleryImages": [
+            "../assets/projects/one-more-brand-guidelines/01-primary-logo.webp",
+            "../assets/projects/one-more-brand-guidelines/02-storefront-logo-mockup.webp",
+            "../assets/projects/one-more-brand-guidelines/03-brand-book-opening.webp",
+            "../assets/projects/one-more-brand-guidelines/04-colour-palette.webp",
+            "../assets/projects/one-more-brand-guidelines/05-brand-slogan.webp",
+            "../assets/projects/one-more-brand-guidelines/06-logo-variations-primary.webp",
+            "../assets/projects/one-more-brand-guidelines/07-logo-variation-1.webp",
+            "../assets/projects/one-more-brand-guidelines/08-logo-variation-2.webp",
+            "../assets/projects/one-more-brand-guidelines/09-logo-variation-3.webp",
+            "../assets/projects/one-more-brand-guidelines/10-logo-variation-4.webp",
+            "../assets/projects/one-more-brand-guidelines/11-brand-icon-1.webp",
+            "../assets/projects/one-more-brand-guidelines/12-brand-icon-2.webp",
+            "../assets/projects/one-more-brand-guidelines/13-brand-icon-3.webp",
+            "../assets/projects/one-more-brand-guidelines/14-brand-icon-4.webp",
+            "../assets/projects/one-more-brand-guidelines/15-brand-icon-5.webp",
+            "../assets/projects/one-more-brand-guidelines/16-typography.webp",
+            "../assets/projects/one-more-brand-guidelines/17-fashion-pattern.webp",
+            "../assets/projects/one-more-brand-guidelines/18-gift-vouchers.webp",
+            "../assets/projects/one-more-brand-guidelines/19-packaging-box.webp",
+            "../assets/projects/one-more-brand-guidelines/20-shopping-bags.webp",
+            "../assets/projects/one-more-brand-guidelines/21-garment-tags.webp",
+            "../assets/projects/one-more-brand-guidelines/22-brand-book-storefront.webp",
+            "../assets/projects/one-more-brand-guidelines/23-presentation-closing.webp"
+          ],
+          "processImages": [],
+          "extraCategories": [
+            "printings"
+          ],
+          "featuredOrder": 15,
+          "placeholder": false,
+          "visible": true,
+          "archived": false,
+          "videoUrl": "",
+          "aiProcess": "A separate AI-generated portfolio cover composed from the supplied logo and shopping bag application. All gallery artwork and application mockups are the supplied original designs, with panel crops and web resizing only.",
+          "brandBook": {
+            "headline": "A shopping-bag identity for ONE MORE",
+            "introduction": "The geometric ONE MORE lettering is built into a shopping-bag emblem. Peach, purple and pink carry the identity through its colour variations, compact icons, Arabic and Latin typography, fashion pattern and printed retail applications.",
+            "masterIndex": 0,
+            "captions": [
+              "Primary ONE MORE logo / Original peach, purple and pink artwork",
+              "Storefront logo / Original supplied sign mockup",
+              "Original brand book opening / Primary mark and website",
+              "Original colour palette / Peach #FFDFD6, purple #694F8E and pink #C4729F",
+              "Original Arabic slogan / واحدة ما تكفّي",
+              "Logo variations / Original primary arrangement",
+              "Original logo variation / Pink mark on peach",
+              "Original logo variation / Peach mark on purple",
+              "Original logo variation / Peach mark on pink",
+              "Original logo variation / Purple mark on peach",
+              "Original brand icon / Purple bag with pink handle on peach",
+              "Original brand icon / Peach bag on purple",
+              "Original brand icon / Pink bag on peach",
+              "Original brand icon / Peach bag on pink",
+              "Original brand icon / Purple bag and handle on peach",
+              "Original typography board / Bahnschrift, Daywalker and El Messiri",
+              "Original fashion pattern / Clothing, footwear and accessories",
+              "Gift voucher front and back / Original supplied print mockup",
+              "Packaging box / Original purple exterior, peach interior and patterned tissue mockup",
+              "Shopping bags / Original peach and purple bag mockup",
+              "Garment tags / Original purple, kraft and pink tag mockup",
+              "Storefront sign / Original brand book application",
+              "Original presentation closing / Designer HB credit mark and thank-you board"
+            ],
+            "palette": [
+              {
+                "name": "Peach",
+                "colour": "#FFDFD6"
+              },
+              {
+                "name": "Purple",
+                "colour": "#694F8E"
+              },
+              {
+                "name": "Pink",
+                "colour": "#C4729F"
+              }
+            ],
+            "typeface": "Bahnschrift for English, El Messiri for Arabic and Daywalker for decorative display lettering",
+            "theme": {
+              "background": "#fff1ed",
+              "text": "#493260",
+              "heading": "#694f8e",
+              "copy": "#59455f",
+              "border": "#dcc4d2"
+            },
+            "chapters": [
+              {
+                "title": "The brand book",
+                "description": "The original opening presents the full mark and its website lockup.",
+                "imageIndexes": [
+                  2
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Colour and slogan",
+                "description": "Three colours anchor the identity. The Arabic slogan, واحدة ما تكفّي, appears in its original presentation panel.",
+                "imageIndexes": [
+                  3,
+                  4
+                ],
+                "layout": "wide",
+                "palette": true
+              },
+              {
+                "title": "The logo arrangement",
+                "description": "The vertical ONE lettering sits alongside the geometric MO / RE bag mark.",
+                "imageIndexes": [
+                  5
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Logo colour variations",
+                "description": "Four original treatments reverse peach, purple and pink across the same logo arrangement.",
+                "imageIndexes": [
+                  6,
+                  7,
+                  8,
+                  9
+                ],
+                "layout": "logos"
+              },
+              {
+                "title": "Compact brand icons",
+                "description": "Five original icon treatments retain the shopping-bag emblem inside a rounded square.",
+                "imageIndexes": [
+                  10,
+                  11,
+                  12,
+                  13,
+                  14
+                ],
+                "layout": "logos"
+              },
+              {
+                "title": "Arabic and Latin typography",
+                "description": "The original typography board specifies Bahnschrift, El Messiri and the decorative Daywalker display face, with the supplied weights and styles.",
+                "imageIndexes": [
+                  15
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The fashion pattern",
+                "description": "Clothing, footwear and accessories become a repeating line-art texture.",
+                "imageIndexes": [
+                  16
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Gift vouchers",
+                "description": "The supplied voucher mockup brings the pattern, logo and Arabic offer copy together across the front and back.",
+                "imageIndexes": [
+                  17
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The packaging box",
+                "description": "Purple exterior branding meets a peach interior and patterned tissue in the original packaging mockup.",
+                "imageIndexes": [
+                  18
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Shopping bags",
+                "description": "Peach and purple bag treatments carry the full identity with contrasting handles.",
+                "imageIndexes": [
+                  19
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Garment tags",
+                "description": "Purple, kraft and pink tag treatments adapt the identity to a smaller printed format.",
+                "imageIndexes": [
+                  20
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "The storefront",
+                "description": "Two supplied storefront views show the purple and pink dimensional sign.",
+                "imageIndexes": [
+                  1,
+                  21
+                ],
+                "layout": "wide"
+              },
+              {
+                "title": "Presentation closing",
+                "description": "The original closing board includes the designer’s HB credit mark and thank-you message.",
+                "imageIndexes": [
+                  22
+                ],
+                "layout": "wide"
+              }
+            ]
+          }
         }
       ],
       "visible": true
