@@ -111,6 +111,10 @@ export function validateContent(input) {
             for (const key of ['client','year','industry','context','objective','audience','role','approach','outcomes','deliverables','credits','alt','caption','aiProcess','videoTitle'])
                 if (project[key] !== undefined) string(project[key], key, 6000);
             if (project.archived !== undefined) bool(project.archived, 'Archived');
+            if (project.projectDate !== undefined && project.projectDate !== '') {
+                const value = project.projectDate;
+                if (typeof value !== 'string' || !/^[1-9]\d{3}-\d{2}-\d{2}$/.test(value) || !Number.isFinite(Date.parse(value)) || new Date(value).toISOString().slice(0, 10) !== value) fail('Project date must be a valid YYYY-MM-DD date.');
+            }
             if (project.featuredOrder !== undefined && (!Number.isInteger(project.featuredOrder) || project.featuredOrder < 0 || project.featuredOrder > 10000)) fail('Invalid featured position.');
             if (project.extraCategories !== undefined) {
                 list(project.extraCategories, 'Additional categories', 6);

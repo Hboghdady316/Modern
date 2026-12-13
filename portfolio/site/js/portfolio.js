@@ -1,6 +1,8 @@
 import { markProjectTransition } from './transition-elements.js';
 import { siteContent, previewLink } from "./site-content.js";
 import { portfolioCategories } from "./portfolio-data.js";
+import { styleSelects } from './select-menu.js';
+import { populateSort, sortProjects, saveCollectionState } from './project-sorting.js';
 
 const categoryId = document.body.dataset.category === 'dynamic' ? new URLSearchParams(location.search).get('id') : document.body.dataset.category;
 const category = siteContent.categories.find((item) => item.id === categoryId) || { id: document.body.dataset.category, name: document.querySelector('h1').textContent, visible: false, description: 'This collection is currently unavailable.', formats: [], projects: [] };
@@ -34,7 +36,13 @@ portfolioCategories.forEach((item) => {
 const list = document.getElementById("project-list");
 const search = document.getElementById("project-search");
 const dialog = document.getElementById("artwork-dialog");
-let filter = "all";
+const sort = document.getElementById('project-sort');
+const params = new URLSearchParams(location.search);
+let filter = categoryProjects.some(project => project.platform === params.get('type')) ? params.get('type') : 'all';
+search.value = params.get('q') || '';
+populateSort(sort, params.get('sort'));
+document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
+styleSelects();
 
 function openArtwork(project) {
   const image = document.getElementById("artwork-image");
@@ -57,9 +65,10 @@ function openArtwork(project) {
 
 function renderProjects() {
   const query = search.value.trim().toLowerCase();
-  const projects = categoryProjects.filter((p) => (filter === "all" || p.platform === filter) && `${p.title} ${p.description} ${p.platform} ${p.format}`.toLowerCase().includes(query));
+  const projects = sortProjects(categoryProjects.filter((p) => (filter === "all" || p.platform === filter) && `${p.title} ${p.description} ${p.platform} ${p.format}`.toLowerCase().includes(query)), sort.value);
+  saveCollectionState({ type: filter, q: search.value, sort: sort.value });
   list.replaceChildren();
-  projects.forEach((project) => {
+  projects.forEach((project, index) => {
     const row = document.createElement("article");
     row.className = "project-row";
     // Fixed template; project content is assigned as text below.
@@ -67,7 +76,7 @@ function renderProjects() {
     row.querySelector(".eyebrow").textContent = project.placeholder ? "LAYOUT PREVIEW / ARTWORK TO COME" : category.name.toUpperCase();
     row.querySelector("h3").textContent = project.title;
     row.querySelector(".description").textContent = project.description;
-    row.querySelector(".index").textContent = String(categoryProjects.indexOf(project) + 1).padStart(2, "0");
+    row.querySelector(".index").textContent = String(index + 1).padStart(2, "0");
     row.querySelector(".platform").textContent = project.platform;
     row.querySelector(".format").textContent = project.format;
     const image = row.querySelector("img");
@@ -93,6 +102,7 @@ document.querySelectorAll("[data-filter]").forEach((button) => button.addEventLi
   renderProjects();
 }));
 search.addEventListener("input", renderProjects);
+sort.addEventListener('change', renderProjects);
 document.getElementById("close-artwork").addEventListener("click", () => dialog.close());
 dialog.addEventListener("click", (event) => {
   if (event.target !== dialog) return;

@@ -13,13 +13,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="../css/style.css?v=348250c420e7" />
   <link rel="stylesheet" href="../css/portfolio.css?v=d89b0088574d" />
-  <script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.js","../js/site-header.js":"../js/site-header.js?v=89cfd28a3b99","../js/public-markup.js":"../js/public-markup.js?v=146aedddb771","../js/transition-elements.js":"../js/transition-elements.js?v=2a2c5c2d1b66","../js/page-transitions.js":"../js/page-transitions.js?v=126313ede3f9","../js/work-cards.js":"../js/work-cards.js?v=32b2598e797a","../js/project.js":"../js/project.js?v=1a26f61fee95","../js/portfolio.js":"../js/portfolio.js?v=bb720a640aec","../js/site-content.js":"../js/site-content.js?v=69ea93231a67","../js/navigation-content.js":"../js/navigation-content.js?v=2e3a5c454487","../js/project-gallery-viewer.js":"../js/project-gallery-viewer.js?v=ff7a8e7fa018"}}</script>
+  <script type="importmap">{"imports":{"three":"../assets/vendor/three/build/three.module.js","../js/site-header.js":"../js/site-header.js?v=89cfd28a3b99","../js/public-markup.js":"../js/public-markup.js?v=146aedddb771","../js/transition-elements.js":"../js/transition-elements.js?v=2a2c5c2d1b66","../js/page-transitions.js":"../js/page-transitions.js?v=126313ede3f9","../js/work-cards.js":"../js/work-cards.js?v=32b2598e797a","../js/project.js":"../js/project.js?v=161801a903f6","../js/portfolio.js":"../js/portfolio.js?v=75749cc2baf1","../js/site-content.js":"../js/site-content.js?v=1a23e558706b","../js/navigation-content.js":"../js/navigation-content.js?v=2e3a5c454487","../js/project-gallery-viewer.js":"../js/project-gallery-viewer.js?v=ff7a8e7fa018","../js/work.js":"../js/work.js?v=a68409c2863e","../js/project-sorting.js":"../js/project-sorting.js?v=4eef07f47469"}}</script>
 <script type="module" blocking="render" src="../js/page-transitions.js?v=126313ede3f9"></script>
   <script type="module" src="../js/particles.js"></script>
-  <script type="module" blocking="render" src="../js/portfolio.js?v=bb720a640aec"></script>
-  <link rel="stylesheet" href="../css/project.css?v=fa99b7512bb1">
+  <script type="module" blocking="render" src="../js/portfolio.js?v=75749cc2baf1"></script>
+  <link rel="stylesheet" href="../css/project.css?v=44405becc477">
   <script type="module" src="../js/site-header.js?v=89cfd28a3b99"></script>
 <link rel="stylesheet" href="../css/transitions.css?v=02152bd2e7e8" media="(prefers-reduced-motion: no-preference)">
+<link rel="stylesheet" href="../css/select-menu.css?v=6d1e5d782f95">
+<link rel="stylesheet" href="../css/collection-controls.css?v=6d8775cab2cc">
 </head>
 <body class="portfolio-page" data-category="magazines-catalogues">
   <div id="hero-canvas-wrap" aria-hidden="true"></div>
@@ -40,9 +42,10 @@
       <nav class="category-switcher" aria-label="Portfolio categories"></nav>
       <div class="collection-heading"><h2 id="collection-title">Inside the collection</h2><span id="project-count" aria-live="polite"></span></div>
       <p class="preview-note">Collection preview: the entries below show the portfolio layout. Original projects and details will be added here.</p>
-      <div class="collection-tools">
+      <div class="collection-tools collection-controls">
         <div class="filters" id="collection-filters" role="group" aria-label="Filter projects by type"></div>
-        <label class="search-label">Search projects <input id="project-search" type="search" placeholder="Search the collection…" /></label>
+        <label class="collection-field">Sort by <select id="project-sort" aria-label="Sort by"></select></label>
+        <label class="search-label collection-field">Search projects <input id="project-search" type="search" placeholder="Search the collection…" /></label>
       </div>
       <div id="project-list"></div>
       <p id="empty-state" hidden>No matching projects. Try another search or select All work.</p>

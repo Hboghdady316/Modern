@@ -9,7 +9,8 @@
     "start": "cd legacy/next-template && next start",
     "dev:portfolio": "node portfolio/admin/server.mjs",
     "admin": "node portfolio/admin/server.mjs",
-    "test:admin": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs"
+    "test:admin": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs",
+    "test:sorting": "node --test portfolio/site/js/project-sorting.test.mjs"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",

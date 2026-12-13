@@ -20,6 +20,18 @@ function privateProjectFixture() {
     return content;
 }
 
+test('project sorting dates accept exact calendar dates and reject invalid dates', () => {
+    const content = privateProjectFixture(), project = content.categories[0].projects[0];
+    for (const value of ['', '2024-02-29', '2019-08-12']) {
+        project.projectDate = value;
+        assert.doesNotThrow(() => validateContent(content));
+    }
+    for (const value of ['2023-02-29', '2024-02-30', '2024-13-01', '2024', null, 2024]) {
+        project.projectDate = value;
+        assert.throws(() => validateContent(content), /Project date/);
+    }
+});
+
 test('content validation rejects unsafe URLs and duplicate project IDs', () => {
     validateContent(structuredClone(original));
     const serviceCards = structuredClone(original);

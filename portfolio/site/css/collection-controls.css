@@ -1,0 +1,14 @@
+.collection-controls { flex-direction: row; flex-wrap: wrap; align-items: end; justify-content: start; gap: 1rem; margin-bottom: 1.5rem; }
+.collection-controls .filters { flex: 1 1 100%; }
+.collection-controls .collection-field { display: grid; gap: .4rem; min-width: 0; flex: 1 1 12rem; font-size: .9rem; color: #c0c4d8; }
+.collection-controls .collection-field > .galaxy-select-label { font-size: .9rem; }
+.collection-controls .collection-field:has(input) { flex: 2 1 16rem; }
+.collection-controls .collection-field input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 44px; padding: .55rem .8rem; border: 1px solid #8e77bc; border-radius: .65rem; background: #15152a; font: inherit; color: #f2ebff; }
+.collection-controls .collection-field input::placeholder { color: #c0c4d8; }
+.collection-controls input:focus-visible { outline: 2px solid #9cecff; outline-offset: 2px; }
+.collection-count { color: #c0c4d8; margin: 0 0 1rem; font-size: .95rem; }
+@media (max-width: 640px) {
+    .collection-controls { display: grid; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
+    .collection-controls .collection-field { width: 100%; }
+    .collection-controls .project-action { justify-self: start; }
+}
