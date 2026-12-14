@@ -1,6 +1,6 @@
 import { homeSections } from '../site/js/home-layout.js';
 const ids = ['social-media', 'logos-branding', 'outdoors', 'printings', 'magazines-catalogues', 'videos'];
-const maxGalleryImages = 120;
+const maxGalleryImages = 160;
 function fail(message) { throw new Error(message); }
 function string(value, label, max = 2000, required = false) {
     if (typeof value !== 'string' || value.length > max || (required && !value.trim()))

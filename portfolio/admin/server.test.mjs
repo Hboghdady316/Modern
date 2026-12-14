@@ -169,25 +169,25 @@ test('brand chapters reject missing artwork, unsafe colours and unsupported layo
     assert.throws(() => validateContent(content), /theme colour/);
 });
 
-test('large campaign galleries allow 120 captioned images and reject overflow and invalid indexes', () => {
+test('large campaign galleries allow 160 captioned images and reject overflow and invalid indexes', () => {
     const content = privateProjectFixture();
     const project = content.categories[0].projects[0];
-    project.galleryImages = Array(120).fill('../assets/placeholder.svg');
+    project.galleryImages = Array(160).fill('../assets/placeholder.svg');
     project.brandBook = {
         headline: 'Identity and company profile', introduction: 'A complete project.', masterIndex: 0,
-        typeface: 'Fira Sans Display', captions: Array(120).fill('Original artwork'), palette: [],
-        chapters: [{ title: 'All artwork', description: '', imageIndexes: Array.from({length: 120}, (_, i) => i), layout: 'wide' }],
+        typeface: 'Fira Sans Display', captions: Array(160).fill('Original artwork'), palette: [],
+        chapters: [{ title: 'All artwork', description: '', imageIndexes: Array.from({length: 160}, (_, i) => i), layout: 'wide' }],
     };
     assert.doesNotThrow(() => validateContent(content));
     project.galleryImages.push('../assets/placeholder.svg');
-    assert.throws(() => validateContent(content), /galleryImages.*120/);
+    assert.throws(() => validateContent(content), /galleryImages.*160/);
     project.galleryImages.pop();
     project.brandBook.captions.push('Overflow');
-    assert.throws(() => validateContent(content), /captions.*120/);
+    assert.throws(() => validateContent(content), /captions.*160/);
     project.brandBook.captions.pop();
-    project.brandBook.chapters[0].imageIndexes.push(120);
-    assert.throws(() => validateContent(content), /chapter images.*120/);
-    project.brandBook.chapters[0].imageIndexes = [120];
+    project.brandBook.chapters[0].imageIndexes.push(160);
+    assert.throws(() => validateContent(content), /chapter images.*160/);
+    project.brandBook.chapters[0].imageIndexes = [160];
     assert.throws(() => validateContent(content), /reference a gallery image/);
 });
 

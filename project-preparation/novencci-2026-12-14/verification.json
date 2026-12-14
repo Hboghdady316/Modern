@@ -1,0 +1,22 @@
+{
+  "chapters": 14,
+  "artworks": 125,
+  "viewerItemsIncludingCover": 126,
+  "allImagesDecoded": true,
+  "desktopNextPreviousKeyboardClose": true,
+  "mobileTouchSwipe": true,
+  "mobileWidths": [
+    {
+      "width": 390,
+      "overflow": false
+    },
+    {
+      "width": 320,
+      "overflow": false
+    }
+  ],
+  "javascriptErrors": [],
+  "adminTestsPassed": 12,
+  "existingProjectsPreserved": true,
+  "allPreparedGalleryPixelsVerified": true
+}
