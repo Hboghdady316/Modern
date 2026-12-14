@@ -7,6 +7,7 @@ import { createAdminServer } from './server.mjs';
 import { validateContent } from './validation.mjs';
 import { publicContent, mediaReferences, openStore } from './store.mjs';
 import { renderProjectVideos } from '../site/js/project-videos.js';
+import { renderBrandPresentation } from '../site/js/brand-presentation.js';
 import { stampProjectPublications } from './publications.mjs';
 const original = JSON.parse(await readFile(new URL('../site/data/content.json', import.meta.url), 'utf8'));
 
@@ -168,26 +169,59 @@ test('brand chapters reject missing artwork, unsafe colours and unsupported layo
     assert.throws(() => validateContent(content), /theme colour/);
 });
 
-test('combined identity and profile galleries allow sixty captioned images and reject overflow', () => {
+test('large campaign galleries allow 120 captioned images and reject overflow and invalid indexes', () => {
     const content = privateProjectFixture();
     const project = content.categories[0].projects[0];
-    project.galleryImages = Array(60).fill('../assets/placeholder.svg');
+    project.galleryImages = Array(120).fill('../assets/placeholder.svg');
     project.brandBook = {
         headline: 'Identity and company profile', introduction: 'A complete project.', masterIndex: 0,
-        typeface: 'Fira Sans Display', captions: Array(60).fill('Original artwork'), palette: [],
-        chapters: [{ title: 'All artwork', description: '', imageIndexes: Array.from({length: 60}, (_, i) => i), layout: 'wide' }],
+        typeface: 'Fira Sans Display', captions: Array(120).fill('Original artwork'), palette: [],
+        chapters: [{ title: 'All artwork', description: '', imageIndexes: Array.from({length: 120}, (_, i) => i), layout: 'wide' }],
     };
     assert.doesNotThrow(() => validateContent(content));
     project.galleryImages.push('../assets/placeholder.svg');
-    assert.throws(() => validateContent(content), /galleryImages.*60/);
+    assert.throws(() => validateContent(content), /galleryImages.*120/);
     project.galleryImages.pop();
     project.brandBook.captions.push('Overflow');
-    assert.throws(() => validateContent(content), /captions.*60/);
+    assert.throws(() => validateContent(content), /captions.*120/);
     project.brandBook.captions.pop();
-    project.brandBook.chapters[0].imageIndexes.push(60);
-    assert.throws(() => validateContent(content), /chapter images.*60/);
-    project.brandBook.chapters[0].imageIndexes = [60];
+    project.brandBook.chapters[0].imageIndexes.push(120);
+    assert.throws(() => validateContent(content), /chapter images.*120/);
+    project.brandBook.chapters[0].imageIndexes = [120];
     assert.throws(() => validateContent(content), /reference a gallery image/);
+});
+
+test('campaign introductions can name their section without inventing a typeface, while identity defaults remain', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.galleryImages = Array(96).fill('../assets/placeholder.svg');
+    project.brandBook = {
+        headline: 'A year of social content', introduction: 'Campaigns, posts and stories.', masterIndex: 0,
+        sectionTitle: 'The social calendar', captions: Array(96).fill('Original social artwork'),
+        palette: [{name: 'Teal', colour: '#06363a'}],
+        chapters: [{title: 'December', description: '', imageIndexes: [0,95], layout: 'grid', palette: true}],
+    };
+    assert.doesNotThrow(() => validateContent(content));
+    const headings = [], nodes = [];
+    const make = (tag, className, text) => {
+        const node = {tag, text, children: [], style: {setProperty() {}}, classList: {add() {}}, append(...children) {this.children.push(...children)}, setAttribute() {}};
+        nodes.push(node); return node;
+    };
+    const section = (id, title) => {headings.push(title); return make('section', '', title)};
+    const artwork = src => make('img', '', src);
+    renderBrandPresentation(project, {section, make, artwork});
+    assert.equal(headings[0], 'The social calendar');
+    assert(!nodes.some(node => node.text?.startsWith('Typeface:')));
+    delete project.brandBook.sectionTitle;
+    project.brandBook.typeface = 'Confirmed Typeface';
+    headings.length = 0; nodes.length = 0;
+    renderBrandPresentation(project, {section, make, artwork});
+    assert.equal(headings[0], 'The identity');
+    assert(nodes.some(node => node.text === 'Typeface: Confirmed Typeface'));
+    project.brandBook.sectionTitle = 'x'.repeat(201);
+    assert.throws(() => validateContent(content), /section title/);
+    project.visible = false;
+    assert(!publicContent(JSON.stringify(content)).categories.some(category => category.projects.some(item => item.id === project.id)));
 });
 
 test('video collections validate media, protect private references and keep playback user-controlled', () => {

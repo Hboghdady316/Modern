@@ -8,9 +8,9 @@
   "galleryPreparation": "Default owner-approved Creamy Dip / YUKIDAMA workflow: separate landscape cover, project palette, introduction and meaningful chapters; preserve original artwork, use local web assets and existing enlargement / mobile swipe viewer. See project-preparation/PUBLISHING-WORKFLOW.md.",
   "counts": {
     "total": 16,
-    "published": 15,
+    "published": 16,
     "publishable": 0,
-    "awaitingArtwork": 1
+    "awaitingArtwork": 0
   },
   "projects": [
     {
@@ -6256,56 +6256,684 @@
     },
     {
       "sequence": 17,
-      "status": "awaiting-original-artwork",
+      "status": "published",
       "categoryId": "social-media",
       "categoryName": "Social Media",
       "source": {
         "behanceId": "243304073",
         "url": "https://www.behance.net/gallery/243304073/Aman-Holding-Social-Media-25-Calendar",
         "titleFromUrl": "Aman Holding Social Media 25 Calendar",
-        "evidence": "User-supplied link title only. Behance page contents and artwork have not been verified.",
+        "evidence": "The owner supplied and the assistant reviewed 96 JPEG artworks in two batches (80 + 16), plus official company logo variants. POS-Launch-2 is December 2025, confirmed by the owner correction. Official project title remains Aman Holding: Social Media Calendar 2025. Behance contents were not used as artwork evidence.",
         "officialStatus": "unspecified",
-        "classification": "Prepared from the title; confirm visual details when original artwork arrives."
+        "classification": "Social Media / Campaigns, with retail and product offers, microfinance campaigns, e-payment/Aman Accept promotions, activations, engagement and seasonal greetings. All retained in the same hidden project."
       },
-      "missing": [
-        "Original project artwork",
-        "Cover selection",
-        "Visual review and gallery ordering"
-      ],
-      "requestedMedia": "كل تصميمات كاليندر 2025",
+      "missing": [],
+      "requestedMedia": "مكتمل: كوفر معتمد و٩٦ تصميمًا في ١٢ فصلًا؛ كامبينز وبوستات وستوريز",
       "reviewNotes": [
-        "Descriptions, roles and deliverables are conservative drafts based on the link title.",
-        "No style, colours, tools, client brief, performance results or image count have been invented."
+        "Preparation only, explicitly requested by the owner. Keep the project hidden and do not publish yet.",
+        "All 80 supplied originals retained in exact newest-to-oldest attachment order. 67 square posts, 12 stories and one portrait post; 80 unique source SHA-256 hashes.",
+        "Prepared private WebP assets preserve complete artwork and legal footers. Resizing only, no cropping, creative edits or generated gallery art. Lossless encoding verified against every prepared pixel buffer.",
+        "40 sources have sRGB profiles; 40 are untagged RGB. No Adobe RGB sources were found. Untagged files are treated as RGB without a speculative profile conversion.",
+        "Twelve proposed monthly/campaign chapters and descriptive draft captions are recorded in aman-artwork-manifest.json. Exact event dates are not inferred from filename order.",
+        "City Club sources 45-46 and 48-49 have overlapping May event dates with differing filename months. All supplied versions and their canonical order are preserved.",
+        "Latest GitHub main was fetched and fast-forwarded from d94073b to c5043e9. Project lists now sort by first website publication timestamp, not artwork year. Preserve that behavior and stamp only on actual publication.",
+        "Before publishing all 80 images, expand the current CMS gallery/caption bound of 60 consistently and verify the full presentation. Do not omit any supplied artwork.",
+        "Owner confirmed the exact title Aman Holding: Social Media Calendar 2025 and supplied E:/Aman/Aman Logo A-01.png.",
+        "Latest scope: prepare only the cover, save it as a draft and do not publish until the owner explicitly says so. More instructions will follow. Do not infer publication approval from standing preferences.",
+        "A separate 1672 x 941 landscape cover was generated with built-in image_gen using the logo and source artworks 1, 4 and 31. A targeted logo correction removed an extra triangle from the first generated version. Selected draft v2 and both prompts are saved privately.",
+        "All 80 original gallery files and their newest-to-oldest order remain unchanged. No CMS, public website code, public content, publication timestamp, GitHub commit/push or deployment changed for this cover-only task.",
+        "Owner requested removal of the ivory logo box and old logo, replaced with the supplied white Aman Logo A-02.png, with the logo used as supplied. Selected local draft is now v3; original white PNG copied unchanged, and the image_gen edit prompt retained. Project remains hidden and publication is prohibited until the owner instructs it.",
+        "Owner requested adding the latest 16 attached designs to the existing project, bringing the total to 96 originals: 83 square posts, 12 stories and one portrait post. No separate project was created.",
+        "Prepared and verified all 16 additions without cropping or creative edits. Sources are 10 tagged sRGB and six untagged RGB; combined source totals are 50 sRGB and 46 untagged RGB.",
+        "POS source 81 is December 2025, explicitly corrected by the owner from an initial December 2026 answer. This is the authoritative month and year.",
+        "Latest cover draft v4 replaces the foremost Infinix card with POS-Launch-2. The white Aman logo stays directly on teal without a box; project title and two rear cards retained.",
+        "The 96-image gallery plan inserts new designs into their months while preserving the relative sequence of all original 80 images. Same-month exact dates are not invented. All 12 chapters remain; POS is in December 2025.",
+        "Current scope permits draft additions and cover revision only. No publication, public data/code changes or timestamp. Before eventual publication, adapt the current 60-image validation bound for all 96 images and verify the full gallery.",
+        "Owner rejected the altered logo in generated cover v4 and explicitly required using only the exact supplied white logo, changing nothing else. In v5 the original PNG is alpha-composited at a uniform scale; image_gen only supplied background cleanup beneath the old logo. Saved-PNG verification confirms zero changed pixels outside [100,240,440,390]. All 96 artwork assets/order remain unchanged. Keep the exact supplied logo immutable in subsequent cover edits.",
+        "Owner confirmed the final project scope: social media spanning complete campaigns, stories and posts. Built the presentation with 96 originals, individual captions and 12 chronological chapters using the existing gallery viewer. Original logo cover v5 copied without changes. Prepared as hidden draft pending explicit publication instruction.",
+        "Completed desktop and 390/320 mobile checks, all 97 enlarged images including cover, next/previous/wrap/keyboard/closing, vertical-story enlargement and default identity presentation regressions. Twelve admin tests passed, zero failed/skipped. Fixed chapter anchor spacing to clear the sticky header. Public content is unchanged and Aman remains hidden.",
+        "Owner explicitly authorized production publication on 14 December 2026 after reviewing the completed presentation. First-publication timestamp added using the repository stamp-publications workflow; all previously published content and timestamps asserted unchanged."
       ],
       "project": {
         "id": "aman-holding-social-media-2025",
-        "title": "Aman Holding: 2025 Social Media Calendar",
+        "title": "Aman Holding: Social Media Calendar 2025",
         "platform": "Campaigns",
         "format": "Social Media Calendar",
-        "description": "A 2025 social media calendar for Aman Holding.",
+        "description": "Social media design for Aman Holding, spanning complete campaigns, standalone posts and vertical stories across retail, microfinance, e-payment, activations and seasonal communication.",
         "client": "Aman Holding",
         "year": "2025",
-        "industry": "",
-        "context": "",
-        "objective": "",
+        "industry": "Financial services & retail",
+        "context": "A collection of 2025 social media work for Aman Holding, bringing complete campaign artwork, standalone posts and vertical stories into one presentation.",
+        "objective": "Create a consistent visual presence across different campaign messages and social formats.",
         "audience": "",
         "role": "Social media design",
-        "approach": "",
+        "approach": "A shared teal, turquoise, orange and white palette connects varied product, service and community messages. Square and vertical formats retain the original artwork, with related campaigns grouped within the newest-to-oldest sequence.",
         "outcomes": "",
-        "deliverables": "Social media calendar artwork",
+        "deliverables": "Complete campaign artwork, standalone social media posts and vertical stories.",
         "credits": "Design: Haitham Boghdady",
-        "image": "",
-        "alt": "",
-        "caption": "",
-        "galleryImages": [],
+        "image": "assets/projects/aman-holding-social-media-2025/cover.webp",
+        "alt": "Aman Holding Social Media Calendar 2025 cover with the original white logo and POS launch artwork.",
+        "caption": "Aman Holding — campaigns, posts and stories, 2025.",
+        "galleryImages": [
+          "assets/projects/aman-holding-social-media-2025/01-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/02-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/03-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/81-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/87-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/04-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/05-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/06-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/07-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/08-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/09-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/10-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/88-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/89-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/11-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/12-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/13-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/14-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/15-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/90-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/91-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/16-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/17-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/18-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/19-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/20-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/21-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/22-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/23-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/24-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/25-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/92-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/93-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/94-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/96-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/26-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/27-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/28-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/95-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/29-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/30-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/31-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/32-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/33-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/34-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/35-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/36-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/37-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/38-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/39-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/40-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/41-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/42-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/43-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/44-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/45-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/46-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/47-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/48-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/49-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/50-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/51-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/52-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/53-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/54-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/84-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/85-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/86-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/55-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/56-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/57-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/58-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/59-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/82-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/83-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/60-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/61-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/62-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/63-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/64-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/65-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/66-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/67-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/68-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/69-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/70-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/71-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/72-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/73-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/74-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/75-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/76-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/77-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/78-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/79-artwork.webp",
+          "assets/projects/aman-holding-social-media-2025/80-artwork.webp"
+        ],
         "processImages": [],
         "extraCategories": [],
-        "featuredOrder": 0,
-        "placeholder": true,
-        "visible": false,
+        "featuredOrder": 17,
+        "placeholder": false,
+        "visible": true,
         "archived": false,
-        "videoUrl": ""
-      }
+        "videoUrl": "",
+        "brandBook": {
+          "sectionTitle": "The social calendar",
+          "headline": "A year of campaigns, posts & stories",
+          "introduction": "A collection of Aman Holding social media work from 2025, spanning complete campaign rollouts, standalone posts and vertical stories. The presentation presents the work from newest to oldest, bringing related campaign messages and format adaptations together while retaining every original design.",
+          "masterIndex": 0,
+          "captions": [
+            "Infinix NOTE 50S launch and instalment offer",
+            "December marketplace campaign cover",
+            "CFYE business finance campaign: tailor portrait",
+            "POS machine launch: turquoise terminal and orange cape",
+            "Microfinance December campaign reminder: stopwatch and business icons",
+            "November 28 website offer reveal",
+            "November air conditioner offer",
+            "November 28 website offer teaser",
+            "Aman Limit app service promotion",
+            "November triple-zero marketplace offer variation",
+            "November triple-zero marketplace campaign announcement",
+            "Arab Maadi store activation",
+            "Microfinance November branch competition: miniature branches on racetrack",
+            "Microfinance November offer: tailor portrait",
+            "Wadi Degla Damietta activation: post",
+            "Wadi Degla Damietta activation: story",
+            "Mobile and tablet merchandising promotion",
+            "September 25-27 weekend offer teaser",
+            "September one-day marketplace offer",
+            "Microfinance September engagement competition: destination guessing",
+            "Microfinance September engagement competition reminder",
+            "Realme P1 Pro product offer",
+            "August back-to-school engagement post",
+            "Dream 2000 special offer",
+            "Miami Centers special offer: variation 2",
+            "Miami Centers special offer: variation 1",
+            "2B August special offer",
+            "Ehab Center special offer reveal",
+            "Ehab Center special offer teaser",
+            "OPPO Reno14 preorder promotion",
+            "August air conditioner marketplace teaser",
+            "E-payment service promotion: mobile phone tax collection on POS",
+            "Aman Accept: dental clinic payment promotion",
+            "Aman Accept: cosmetic clinic payment promotion",
+            "Mawlid Al Nabi greeting: orange and turquoise calligraphy",
+            "French University activation: post",
+            "French University activation: story",
+            "Waffarha Eid partner offer",
+            "Hijri New Year 1447 greeting: calligraphy, crescent and camel caravan",
+            "May all-products carousel: slide 05",
+            "May all-products carousel: slide 04",
+            "May all-products carousel: cover",
+            "City Club May activation 2: post",
+            "City Club May activation 2: story",
+            "Waffarha May partner offer",
+            "IQ May partner offer",
+            "May 8-10 weekend offer",
+            "May home appliance offer: variation 3",
+            "May television offer",
+            "May home appliance offer: variation 1",
+            "Kimo Store partner offer",
+            "Kanawat partner offer",
+            "April all-products carousel: slide 5",
+            "April all-products carousel: slide 4",
+            "April all-products carousel: cover",
+            "City Club May activation 1: story",
+            "City Club May activation 1: post",
+            "Scooter instalment offer",
+            "City Club Benha and Shebin activation: search-bar post",
+            "City Club Benha and Shebin activation: search-bar story",
+            "OPPO A5 Pro offer with tic-tac-toe composition",
+            "CFYE business campaign: business owner portrait",
+            "Sham El Nessim engagement: personality wheel",
+            "Sham El Nessim engagement: app services collage",
+            "2B April electronics partner offer",
+            "Microfinance April campaign: commercial vehicle finance",
+            "Microfinance April campaign: business finance offer",
+            "Microfinance April campaign: Islamic finance offer",
+            "WhatsApp community channel promotion",
+            "vivo Y04 launch: March available-now artwork",
+            "Ramadan carousel: laptop slide 15",
+            "Ramadan carousel: accessories slide 11",
+            "Ramadan carousel: cover",
+            "Microfinance March campaign: Eid offer teaser",
+            "Microfinance March campaign: growth and coin-stack offer reveal",
+            "vivo Y04 launch: February available-now artwork",
+            "3.3 campaign: laptop slide 14",
+            "3.3 campaign: accessories slide 10",
+            "Zohor and Cairo clubs activation: story",
+            "Zohor and Cairo clubs activation: post",
+            "vivo Y29 launch: coming-soon teaser",
+            "Ahlan Ramadan exhibition announcement: story",
+            "Ahlan Ramadan exhibition announcement: post",
+            "Matrouh 2 store opening: post",
+            "Matrouh 2 store opening: story",
+            "City Club Shorouk and Obour activation: post",
+            "City Club Shorouk and Obour activation: story",
+            "February website shopping offer",
+            "Runner Valentine partner offer",
+            "January mobile phone offer",
+            "City Club Luxor and Aswan activation: post",
+            "City Club Luxor and Aswan activation: story",
+            "Weekend engagement question: story",
+            "Dream 2000 January partner offer",
+            "IQ January partner offer",
+            "January 16-18 weekend website offer"
+          ],
+          "palette": [
+            {
+              "name": "Deep teal",
+              "colour": "#06363a"
+            },
+            {
+              "name": "Turquoise",
+              "colour": "#00acc1"
+            },
+            {
+              "name": "Orange",
+              "colour": "#f7771c"
+            },
+            {
+              "name": "White",
+              "colour": "#ffffff"
+            }
+          ],
+          "theme": {
+            "background": "#06363a",
+            "text": "#ffffff",
+            "heading": "#ffffff",
+            "copy": "#d5edf0",
+            "border": "#297579"
+          },
+          "chapters": [
+            {
+              "title": "December — Launches & year-end campaigns",
+              "description": "Product launches, marketplace promotion and microfinance campaign creative, including the new POS terminal launch.",
+              "imageIndexes": [
+                0,
+                1,
+                2,
+                3,
+                4
+              ],
+              "layout": "grid",
+              "palette": true
+            },
+            {
+              "title": "November — Campaign rollouts",
+              "description": "Aman Friday teaser and reveal designs, triple-zero offer variations, app communication, store activation and microfinance creative.",
+              "imageIndexes": [
+                5,
+                6,
+                7,
+                8,
+                9,
+                10,
+                11,
+                12,
+                13
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "October — Activation posts & stories",
+              "description": "Matching Wadi Degla Damietta activation artwork adapted for square posts and vertical stories.",
+              "imageIndexes": [
+                14,
+                15
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "September — Offers & engagement",
+              "description": "Product merchandising, offer teasers and marketplace promotions alongside the microfinance competition and its reminder.",
+              "imageIndexes": [
+                16,
+                17,
+                18,
+                19,
+                20
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "August — Partners, services & seasonal content",
+              "description": "Partner offers, product announcements, engagement posts, e-payment and Aman Accept clinic promotions, plus seasonal greeting artwork.",
+              "imageIndexes": [
+                21,
+                22,
+                23,
+                24,
+                25,
+                26,
+                27,
+                28,
+                29,
+                30,
+                31,
+                32,
+                33,
+                34
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "July — Campus activation",
+              "description": "French University activation creative presented as a complete post and its vertical story adaptation.",
+              "imageIndexes": [
+                35,
+                36
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "June — Eid & brand greetings",
+              "description": "Waffarha Eid promotion and the Hijri New Year greeting, retaining their original compositions and lettering.",
+              "imageIndexes": [
+                37,
+                38
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "May — Summer offers & partner campaigns",
+              "description": "Summer carousel artwork, City Club post and story adaptations, and a range of product and partner promotions.",
+              "imageIndexes": [
+                39,
+                40,
+                41,
+                42,
+                43,
+                44,
+                45,
+                46,
+                47,
+                48,
+                49,
+                50,
+                51
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "April — Products, business finance & community",
+              "description": "Product and electronics offers, business finance campaigns and Sham El Nessim engagement designs, alongside City Club post and story variations.",
+              "imageIndexes": [
+                52,
+                53,
+                54,
+                55,
+                56,
+                57,
+                58,
+                59,
+                60,
+                61,
+                62,
+                63,
+                64,
+                65,
+                66,
+                67
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "March — Ramadan & campaign storytelling",
+              "description": "WhatsApp community communication, vivo launch artwork, Ramadan carousel designs and the microfinance Eid teaser and reveal.",
+              "imageIndexes": [
+                68,
+                69,
+                70,
+                71,
+                72,
+                73,
+                74
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "February — Launches, openings & activations",
+              "description": "Product launch teasers, 3.3 artwork, club activations, Ramadan exhibition communication, store opening designs and partner offers.",
+              "imageIndexes": [
+                75,
+                76,
+                77,
+                78,
+                79,
+                80,
+                81,
+                82,
+                83,
+                84,
+                85,
+                86,
+                87,
+                88
+              ],
+              "layout": "grid"
+            },
+            {
+              "title": "January — Retail & community content",
+              "description": "Mobile and partner offers, City Club activation posts and stories, weekend engagement and website campaign artwork.",
+              "imageIndexes": [
+                89,
+                90,
+                91,
+                92,
+                93,
+                94,
+                95
+              ],
+              "layout": "grid"
+            }
+          ]
+        },
+        "publishedAt": "2026-12-14T04:34:16.427Z"
+      },
+      "preparation": {
+        "preparedOn": "2026-12-14",
+        "stage": "complete",
+        "githubBaseline": "c5043e9d13dabd936cfe31032eb4a082852e493a",
+        "receivedOriginals": 96,
+        "preparedOriginals": 96,
+        "proposedChapters": 12,
+        "manifest": "project-preparation/behance-2026-12-11/aman-artwork-manifest.json",
+        "review": ".portfolio-data/aman-review/index.html",
+        "publicContentSha256": "fc10b38e449f426f003b42894dc466ed84855d8f0561e67f191ef43f5bbe20cf",
+        "published": true,
+        "officialTitleConfirmed": true,
+        "logoReceived": true,
+        "cover": {
+          "status": "draft-awaiting-owner-instructions",
+          "title": "Aman Holding: Social Media Calendar 2025",
+          "path": ".portfolio-data/aman-review/aman-social-media-calendar-2025-cover-draft-v5.png",
+          "webPath": ".portfolio-data/aman-review/aman-social-media-calendar-2025-cover-draft-v5.webp",
+          "dimensions": [
+            1672,
+            941
+          ],
+          "sha256": "92489529d4f6589700f184efa7caeac1868b9b2811bf019cf62b0e34897b18a7",
+          "webSha256": "de79da4bb656441ae6136a229004b9a23b430f907d6c3a5d14a9d6bea136dcde",
+          "generationMode": "Built-in image_gen for background cleanup only; exact supplied PNG inserted with deterministic alpha compositing.",
+          "prompt": ".portfolio-data/aman-review/cover-prompt-v1.txt",
+          "logoCorrectionPrompt": ".portfolio-data/aman-review/cover-prompt-v2.txt",
+          "referenceSourceOrders": [
+            81,
+            4,
+            31
+          ],
+          "logoSource": {
+            "source": "E:\\Aman\\Aman Logo A-02.png",
+            "nativeDimensions": [
+              4500,
+              1728
+            ],
+            "mode": "RGBA",
+            "sha256": "52553d44089c92f7add07e610c5ad8286f19b2910a6db96d705812a00efa9c28"
+          },
+          "review": "The owner flagged altered logo geometry in previous generated covers. Draft v5 inserts the actual supplied white PNG with one uniform scale factor. Background reconstruction is restricted to the old logo area; all other saved PNG pixels match draft v4 exactly. No other cover content, gallery artwork or order changed.",
+          "publicAssetCreated": false,
+          "version": 5,
+          "editPrompt": ".portfolio-data/aman-review/cover-prompt-v5-background-cleanup.txt",
+          "previousDraft": ".portfolio-data/aman-review/aman-social-media-calendar-2025-cover-draft-v4.png",
+          "featuredArtwork": {
+            "sourceOrder": 81,
+            "filename": "POS-Launch-2.jpg",
+            "yearMonth": "2025-12",
+            "dateEvidence": "Owner corrected their initial answer to December 2025."
+          },
+          "cleanupArtifact": ".portfolio-data/aman-review/background-cleanup-v5.png",
+          "compositionScript": "../compose-aman-exact-logo.ps1",
+          "pixelVerification": {
+            "outsideLogoRegionChangedPixels": 0,
+            "changedPixels": 42323,
+            "changedBounds": [
+              104,
+              243,
+              429,
+              386
+            ],
+            "allowedLogoRegion": [
+              100,
+              240,
+              440,
+              390
+            ],
+            "logoPlacement": [
+              104.5,
+              251.1,
+              325,
+              124.8
+            ],
+            "logoSourceDimensions": [
+              4500,
+              1728
+            ],
+            "outputDimensions": [
+              1672,
+              941
+            ],
+            "sourceCoverSha256": "77e3619ea0b5c217a4ab44a1768d3ee23ceef11bedee99127b60f3aac4e0146c",
+            "logoSourceSha256": "52553d44089c92f7add07e610c5ad8286f19b2910a6db96d705812a00efa9c28",
+            "outputSha256": "92489529d4f6589700f184efa7caeac1868b9b2811bf019cf62b0e34897b18a7",
+            "method": "Original PNG inserted by alpha compositing with uniform scale; image_gen used only to reconstruct background under old logo. Every pixel outside the bounded logo region is unchanged from draft v4."
+          },
+          "pixelVerificationFile": ".portfolio-data/aman-review/exact-logo-v5-proof.json",
+          "logoPolicy": "Use the original Aman Logo A-02.png raster asset with uniform scaling only. Do not redraw or regenerate its letterforms, proportions, colour or triangle."
+        },
+        "receivedBatches": [
+          {
+            "batch": 1,
+            "count": 80,
+            "sourceIds": [
+              1,
+              80
+            ]
+          },
+          {
+            "batch": 2,
+            "count": 16,
+            "sourceIds": [
+              81,
+              96
+            ]
+          }
+        ],
+        "localAssetDirectory": "portfolio/site/assets/projects/aman-holding-social-media-2025",
+        "previewUrl": "http://127.0.0.1:8083/project.html?id=aman-holding-social-media-2025&preview=1",
+        "renderingChecks": {
+          "date": "2026-12-14",
+          "timezone": "Africa/Cairo",
+          "stage": "presentation-ready-awaiting-publication",
+          "previewUrl": "http://127.0.0.1:8083/project.html?id=aman-holding-social-media-2025&preview=1",
+          "title": "Aman Holding: Social Media Calendar 2025",
+          "category": "Social Media / Campaigns",
+          "projectScope": "Complete social media campaigns, standalone posts and vertical stories, confirmed by the owner.",
+          "originalImages": 96,
+          "chapters": 12,
+          "uniqueEnlargedImagesIncludingCover": 97,
+          "cover": "Approved draft v5; supplied white Aman PNG composited directly. Exact copy checksum verified.",
+          "gallery": {
+            "all97ImagesLoaded": true,
+            "sequenceMatchesDomArtwork": true,
+            "next": true,
+            "previous": true,
+            "wrap": true,
+            "keyboardArrow": true,
+            "escapeClose": true,
+            "closeButton": true
+          },
+          "desktop": {
+            "clientWidth": 1265,
+            "scrollWidth": 1265
+          },
+          "mobile390": {
+            "clientWidth": 375,
+            "scrollWidth": 375,
+            "columns": 1
+          },
+          "mobile320": {
+            "clientWidth": 305,
+            "scrollWidth": 305,
+            "overflowElements": 0,
+            "columns": 1,
+            "storyEnlargement": {
+              "width": 1012,
+              "height": 1800
+            }
+          },
+          "touchGesture": "Actual touch input is unavailable in the browser test API; existing swipe implementation retained without modification.",
+          "chapterNavigation": {
+            "headingTopAfterAnchor": 150.2875,
+            "fixedHeaderBottom": 76.8,
+            "scrollMarginTop": 96,
+            "viewportRestored": true
+          },
+          "regressionReview": [
+            {
+              "project": "Expert Pharaoh: Brand Identity & Company Profile",
+              "intro": "The identity",
+              "typefaceRetained": true,
+              "noHorizontalOverflow": true
+            },
+            {
+              "project": "ONE MORE: Brand Identity & Guidelines",
+              "intro": "The identity",
+              "typefaceRetained": true,
+              "noHorizontalOverflow": true
+            }
+          ],
+          "browserErrors": [],
+          "tests": {
+            "command": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs",
+            "cwd": "Modern",
+            "passed": 12,
+            "failed": 0,
+            "skipped": 0
+          },
+          "validation": {
+            "publicContent": true,
+            "editableContent": true,
+            "prospectiveVisibleContent": true,
+            "allChapterIndexesExactlyOnce": true,
+            "old80RelativeSequenceRetained": true,
+            "publicContentSha256": "fc10b38e449f426f003b42894dc466ed84855d8f0561e67f191ef43f5bbe20cf",
+            "publicContentUnchanged": true,
+            "draftHidden": true,
+            "publishedAtAbsent": true
+          },
+          "publication": "No Git commit, push, production content update or deployment. Await explicit publication instruction because the owner previously required holding publication."
+        },
+        "verificationReport": ".portfolio-data/aman-review/presentation-verification.json",
+        "localWebAssetsReady": true,
+        "publicationAuthorized": true,
+        "ownerPublicationInstruction": "انشر المشروع على الموقع الآن",
+        "publicationTimestamp": "2026-12-14T04:34:16.427Z"
+      },
+      "publicUrl": "https://hboghdady.com/project.html?id=aman-holding-social-media-2025"
     }
   ],
   "mergedEntries": [

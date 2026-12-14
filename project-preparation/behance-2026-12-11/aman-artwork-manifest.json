@@ -1,0 +1,3301 @@
+{
+  "preparedOn": "2026-12-14",
+  "stage": "published",
+  "githubBaseline": "c5043e9d13dabd936cfe31032eb4a082852e493a",
+  "sourceCount": 96,
+  "uniqueSourceHashes": 96,
+  "identicalSourceGroups": [],
+  "sourceOrderPolicy": "Stable source IDs: original attachment batch 1-80 remains in exact owner order; new attachment batch 81-96 records its own 1-16 attachment order. No source ID is renumbered.",
+  "galleryOrderPolicy": "Newest-to-oldest monthly chapters. Insert new designs into their 2025 month without changing the relative order of any original 80 images. Intra-month exact dates are unconfirmed; attachment order is stable. POS source 81 is confirmed December 2025 by the owner correction.",
+  "publicationPolicy": "Owner explicitly authorized publication of the completed Aman presentation on 14 December 2026. Preserve the approved cover and all 96 original artworks and their relative order.",
+  "publicProjectSorting": "First website publication timestamp (publishedAt), newest first; design year remains 2025. Stamp only at actual publication.",
+  "chapters": [
+    {
+      "title": "December",
+      "sourceOrders": [
+        1,
+        2,
+        3,
+        81,
+        87
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "November",
+      "sourceOrders": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        88,
+        89
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "October",
+      "sourceOrders": [
+        11,
+        12
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "September",
+      "sourceOrders": [
+        13,
+        14,
+        15,
+        90,
+        91
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "August",
+      "sourceOrders": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        92,
+        93,
+        94,
+        96
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "July",
+      "sourceOrders": [
+        26,
+        27
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "June",
+      "sourceOrders": [
+        28,
+        95
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "May",
+      "sourceOrders": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "April and adjacent City Club variants",
+      "sourceOrders": [
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        84,
+        85,
+        86
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "March and Ramadan",
+      "sourceOrders": [
+        55,
+        56,
+        57,
+        58,
+        59,
+        82,
+        83
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "February and 3.3",
+      "sourceOrders": [
+        60,
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "layout": "grid"
+    },
+    {
+      "title": "January",
+      "sourceOrders": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80
+      ],
+      "layout": "grid"
+    }
+  ],
+  "relatedCampaigns": [
+    {
+      "title": "November 28 teaser and reveal",
+      "sourceOrders": [
+        4,
+        6
+      ]
+    },
+    {
+      "title": "November triple-zero variations",
+      "sourceOrders": [
+        8,
+        9
+      ]
+    },
+    {
+      "title": "Wadi Degla Damietta post and story",
+      "sourceOrders": [
+        11,
+        12
+      ]
+    },
+    {
+      "title": "Miami Centers variants",
+      "sourceOrders": [
+        19,
+        20
+      ]
+    },
+    {
+      "title": "Ehab Center teaser and reveal",
+      "sourceOrders": [
+        22,
+        23
+      ]
+    },
+    {
+      "title": "French University post and story",
+      "sourceOrders": [
+        26,
+        27
+      ]
+    },
+    {
+      "title": "May all-products carousel",
+      "sourceOrders": [
+        29,
+        30,
+        31
+      ]
+    },
+    {
+      "title": "City Club May activation 2 post and story",
+      "sourceOrders": [
+        32,
+        33
+      ]
+    },
+    {
+      "title": "April all-products carousel",
+      "sourceOrders": [
+        42,
+        43,
+        44
+      ]
+    },
+    {
+      "title": "City Club May activation 1 post and story",
+      "sourceOrders": [
+        45,
+        46
+      ]
+    },
+    {
+      "title": "City Club April-labelled post and story",
+      "sourceOrders": [
+        48,
+        49
+      ]
+    },
+    {
+      "title": "Sham El Nessim engagement designs",
+      "sourceOrders": [
+        52,
+        53
+      ]
+    },
+    {
+      "title": "Ramadan carousel",
+      "sourceOrders": [
+        57,
+        58,
+        59
+      ]
+    },
+    {
+      "title": "3.3 supplied carousel slides",
+      "sourceOrders": [
+        61,
+        62
+      ]
+    },
+    {
+      "title": "Zohor and Cairo clubs post and story",
+      "sourceOrders": [
+        63,
+        64
+      ]
+    },
+    {
+      "title": "Ahlan Ramadan post and story",
+      "sourceOrders": [
+        66,
+        67
+      ]
+    },
+    {
+      "title": "Matrouh 2 opening post and story",
+      "sourceOrders": [
+        68,
+        69
+      ]
+    },
+    {
+      "title": "City Club Shorouk and Obour post and story",
+      "sourceOrders": [
+        70,
+        71
+      ]
+    },
+    {
+      "title": "City Club Luxor and Aswan post and story",
+      "sourceOrders": [
+        75,
+        76
+      ]
+    },
+    {
+      "title": "March microfinance teaser and reveal",
+      "sourceOrders": [
+        82,
+        83
+      ]
+    },
+    {
+      "title": "April microfinance offer series",
+      "sourceOrders": [
+        84,
+        85,
+        86
+      ]
+    },
+    {
+      "title": "Late-year microfinance offer campaign",
+      "sourceOrders": [
+        87,
+        88,
+        89
+      ]
+    },
+    {
+      "title": "September microfinance competition",
+      "sourceOrders": [
+        90,
+        91
+      ]
+    },
+    {
+      "title": "August e-payment and Aman Accept",
+      "sourceOrders": [
+        92,
+        93,
+        94
+      ]
+    },
+    {
+      "title": "Seasonal brand greetings",
+      "sourceOrders": [
+        95,
+        96
+      ]
+    }
+  ],
+  "carouselReadingSuggestions": [
+    {
+      "title": "May all-products",
+      "sourceOrders": [
+        31,
+        30,
+        29
+      ]
+    },
+    {
+      "title": "April all-products",
+      "sourceOrders": [
+        44,
+        43,
+        42
+      ]
+    },
+    {
+      "title": "Ramadan",
+      "sourceOrders": [
+        59,
+        58,
+        57
+      ]
+    },
+    {
+      "title": "3.3 supplied slides only",
+      "sourceOrders": [
+        62,
+        61
+      ],
+      "coverSupplied": false
+    }
+  ],
+  "notes": [
+    "Owner confirmed the project title Aman Holding: Social Media Calendar 2025 and supplied the company logo; further project instructions are pending.",
+    "City Club sources 45-46 have May filenames but follow the April carousel in owner order. Sources 48-49 have April filenames and May 1-3 event dates. Keep all versions and supplied order; do not infer exact creation dates.",
+    "Carousel subsets are intentionally incomplete as supplied. Do not invent missing slides or import unrequested neighbouring files.",
+    "Sources 52-53 are complete independent square designs; preserve each whole.",
+    "All original text, legal notices, QR codes and footers remain within the artwork.",
+    "Current CMS validation allows 60 gallery images/captions. Before publishing, extend both bounds coherently and verify an 96-image presentation; do not discard artwork.",
+    "Working assets and the selected generated draft cover are private and ignored by Git. No publication has been performed.",
+    "16 additional originals reviewed from the latest owner attachment batch: POS launch, microfinance, e-payment/Aman Accept and seasonal greetings. They belong to the same project, not new public project records.",
+    "POS-Launch-2 is December 2025. The owner corrected their initial December 2026 answer immediately; the correction is authoritative. Do not use 2026 for this asset.",
+    "Folder names are source provenance only; do not infer individual design credits or author roles from folder names.",
+    "Greeting filename months are treated as artwork production grouping, not asserted event dates."
+  ],
+  "imageFormatCounts": {
+    "Square post": 83,
+    "Story": 12,
+    "Portrait post": 1
+  },
+  "sourceProfileCounts": {
+    "Untagged RGB": 46,
+    "sRGB IEC61966-2.1": 50
+  },
+  "publicContentSha256Before": "fc10b38e449f426f003b42894dc466ed84855d8f0561e67f191ef43f5bbe20cf",
+  "publicContentSha256After": "fc10b38e449f426f003b42894dc466ed84855d8f0561e67f191ef43f5bbe20cf",
+  "images": [
+    {
+      "sourceOrder": 1,
+      "proposedGalleryOrder": 1,
+      "sourceFilename": "Infinix-Note-50s-Available-Now---Dec-25'-01.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Infinix-Note-50s-Available-Now---Dec-25'-01.jpg",
+      "sourceSha256": "0543a64a4c93c2bfa77a0d5b39ddf1dea731042c8907892f6f37d4edfb837564",
+      "sourceBytes": 800782,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Infinix NOTE 50S launch and instalment offer",
+      "section": "December",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/01-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 954524,
+      "webSha256": "956ceb2584b0d75ee29dfd34adb5a1f29979d130d6aea7c323e8a3667736e40c",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 2,
+      "proposedGalleryOrder": 2,
+      "sourceFilename": "Marketplace Carousel - Dec 25' 1.0 - Cover.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Marketplace Carousel - Dec 25' 1.0 - Cover.jpg",
+      "sourceSha256": "dcc6789a740ceffd89b48d2767ff226a3a0e96c1b01b6829ae496e6c77410dae",
+      "sourceBytes": 677064,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "December marketplace campaign cover",
+      "section": "December",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/02-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 836584,
+      "webSha256": "d68304242681e1f5fafe103cd5c8fe1dd1defd81ba23fd2a57470abb57a45bc8",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 3,
+      "proposedGalleryOrder": 3,
+      "sourceFilename": "CFYE 20% Loan Inerest Offer - Dec 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\CFYE 20% Loan Inerest Offer - Dec 25' 1.0.jpg",
+      "sourceSha256": "72d37cd5752f62f166984568ab63082c7bb92b2d9d26a540884874f46f91b4c8",
+      "sourceBytes": 677821,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "CFYE business finance campaign: tailor portrait",
+      "section": "December",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/03-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1014614,
+      "webSha256": "c90ee25d38a0dac22fdc536636d3bd42e73a17dad47926a548bee6797ad89060",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 4,
+      "proposedGalleryOrder": 6,
+      "sourceFilename": "All Website Offer 28 Post -  Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Website Offer 28 Post -  Nov 25' 1.0.jpg",
+      "sourceSha256": "5c32a9dca8c7c9050afc4f6bcb404d328983f5d66a64faeaf61e194c866f9ee9",
+      "sourceBytes": 617194,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "November 28 website offer reveal",
+      "section": "November",
+      "relatedGroup": "November 28 teaser and reveal",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/04-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 811830,
+      "webSha256": "9e4b8786aa3ce7a65e1b2496e605f180caf2a2a449a0d27ce8a52595d0e53dc2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 5,
+      "proposedGalleryOrder": 7,
+      "sourceFilename": "Generic ACs Post - Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Generic ACs Post - Nov 25' 1.0.jpg",
+      "sourceSha256": "41312b6eb81e03cce5c22ba636aa7539eb37683dc9e385bd776dac50a1a35cc0",
+      "sourceBytes": 688373,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "November air conditioner offer",
+      "section": "November",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/05-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1033536,
+      "webSha256": "f3f86a5e29ad163840625a8011d38c3f49025e47da9bf059c477903f0a99638e",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 6,
+      "proposedGalleryOrder": 8,
+      "sourceFilename": "All Website Offer 28 Teaser -  Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Website Offer 28 Teaser -  Nov 25' 1.0.jpg",
+      "sourceSha256": "fd42634e4c7f324b6e33be40403742adb68affda937cba31e7f60c126442c671",
+      "sourceBytes": 534217,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "November 28 website offer teaser",
+      "section": "November",
+      "relatedGroup": "November 28 teaser and reveal",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/06-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 754404,
+      "webSha256": "87688d8e3d053658f66ed8ed2cd26d007badaa6aa464ec1107eb411ba625dc61",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 7,
+      "proposedGalleryOrder": 9,
+      "sourceFilename": "Aman Limit - Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Aman Limit - Nov 25' 1.0.jpg",
+      "sourceSha256": "a23719e9d41c2f870d506b2916c6b114dda00fba218948bfa54e6cdc09cba9db",
+      "sourceBytes": 499583,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Aman Limit app service promotion",
+      "section": "November",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/07-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 639022,
+      "webSha256": "fd6468bb2e468b5abe455ed064f32a3a94d2d0a3fb6abfa1fd291f3497d9f6c7",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 8,
+      "proposedGalleryOrder": 10,
+      "sourceFilename": "Market place triple 0 12M Post - Nov 25' 1.2.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Market place triple 0 12M Post - Nov 25' 1.2.jpg",
+      "sourceSha256": "5d6c854d4e21f504eb087ec93d33754383cf1b5ed2688261124913391fc0073b",
+      "sourceBytes": 786539,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "November triple-zero marketplace offer variation",
+      "section": "November",
+      "relatedGroup": "November triple-zero variations",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/08-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1157862,
+      "webSha256": "2f464f06e59d4ce9cdaabe689242f558f04f0650b8882324b4e0c6afededc54b",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 9,
+      "proposedGalleryOrder": 11,
+      "sourceFilename": "Market place triple 0 12M - Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Market place triple 0 12M - Nov 25' 1.0.jpg",
+      "sourceSha256": "a9d0bf69c50d9a363ecb107f7bfab54d0ffd1abedb6c1c99fb1fd8f44d60aeda",
+      "sourceBytes": 534461,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "November triple-zero marketplace campaign announcement",
+      "section": "November",
+      "relatedGroup": "November triple-zero variations",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/09-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 668506,
+      "webSha256": "dfdc549dab01eab8c6fe4a305635cf3a4ca86eaf6b940da7aa3fa8c54ec1aef3",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 10,
+      "proposedGalleryOrder": 12,
+      "sourceFilename": "On Ground Store Activations Arab Maadi - Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\On Ground Store Activations Arab Maadi - Nov 25' 1.0.jpg",
+      "sourceSha256": "f289f08b5dd75e0d0829a0899ca4a7f69673d5586b6630454efb937ce0a6dece",
+      "sourceBytes": 693989,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "Arab Maadi store activation",
+      "section": "November",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/10-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 1191216,
+      "webSha256": "063634f0743cc551bd51a9eee4e164df2d7c6ce544c9a93d4f3af4dc05b801c0",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 11,
+      "proposedGalleryOrder": 15,
+      "sourceFilename": "Wadi Degla Damietta Activation Post - Oct 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Wadi Degla Damietta Activation Post - Oct 25' 1.0.jpg",
+      "sourceSha256": "9cda590c586f34b142fd87a2f4c027cf7b9123cec9508feb81e8a19a2394c319",
+      "sourceBytes": 1995508,
+      "nativeDimensions": [
+        4500,
+        4500
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Wadi Degla Damietta activation: post",
+      "section": "October",
+      "relatedGroup": "Wadi Degla Damietta post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/11-artwork.webp",
+      "webDimensions": [
+        1800,
+        1800
+      ],
+      "webBytes": 317098,
+      "webSha256": "e5a65aafa2e37eff3cfbb4fbd13d2677d9a1b6303b0acb247bd2013279d740f7",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 12,
+      "proposedGalleryOrder": 16,
+      "sourceFilename": "Wadi Degla Damietta Activation Story - Oct 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Wadi Degla Damietta Activation Story - Oct 25' 1.0.jpg",
+      "sourceSha256": "ce0c931c8fc615bf8db7b7619b25e5e5995466de733a2a1ce689aba74032a760",
+      "sourceBytes": 2727065,
+      "nativeDimensions": [
+        4500,
+        8000
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "Wadi Degla Damietta activation: story",
+      "section": "October",
+      "relatedGroup": "Wadi Degla Damietta post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/12-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 196510,
+      "webSha256": "be3a4b5487bdbebbe327abb873b3bbe382739b092b96e02fbef6b8d32369edd1",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 13,
+      "proposedGalleryOrder": 17,
+      "sourceFilename": "Merchandising Mobiles Generic - Sep 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Merchandising Mobiles Generic - Sep 25' 1.0.jpg",
+      "sourceSha256": "b12f378cbf8a90271231d04dc8d9045ca9c5cb7fb30e9afeeff43e0a25654936",
+      "sourceBytes": 628266,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Mobile and tablet merchandising promotion",
+      "section": "September",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/13-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 757780,
+      "webSha256": "7e04b171d0d84ca87b436c8ae416c449ea0bee7d163e1014c7fee2b239614914",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 14,
+      "proposedGalleryOrder": 18,
+      "sourceFilename": "Weekend Offer Teaser 25-27 - Sep 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Weekend Offer Teaser 25-27 - Sep 25' 1.0.jpg",
+      "sourceSha256": "d596ac8bd4b33968762dc7a92fb3bab686d29531cce5ad55016136e999667f21",
+      "sourceBytes": 155481,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "September 25-27 weekend offer teaser",
+      "section": "September",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/14-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 90522,
+      "webSha256": "62eac223457209c48d3525442f36d7486f37e658a7814c87e9b7148a753bda21",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 15,
+      "proposedGalleryOrder": 19,
+      "sourceFilename": "Market Place 1 Day Offer - Sep 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Market Place 1 Day Offer - Sep 25' 1.0.jpg",
+      "sourceSha256": "725d352e75ab975379160ced60c8516b59168fc7f86952b4bab833838cb4158c",
+      "sourceBytes": 403964,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "September one-day marketplace offer",
+      "section": "September",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/15-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 373662,
+      "webSha256": "54f68a61544aef63a21015f21070bc4817fc7bf2983ade764d4e5cbbe9665112",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 16,
+      "proposedGalleryOrder": 22,
+      "sourceFilename": "RealMe P1 Pro Offer - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\RealMe P1 Pro Offer - Aug 25' 1.0.jpg",
+      "sourceSha256": "812c82064c2cf9d2ec271c6325a78050c19c6d9b612019542c53391d3540fb06",
+      "sourceBytes": 392944,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Realme P1 Pro product offer",
+      "section": "August",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/16-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 400364,
+      "webSha256": "3d3908699b6e34d0a235819bbfa21b57b36da77c278268df329b2669a2cc98a0",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 17,
+      "proposedGalleryOrder": 23,
+      "sourceFilename": "Engagment Post - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Engagment Post - Aug 25' 1.0.jpg",
+      "sourceSha256": "4a875afd58cdaad811aa68834218f083bc761c94478539c0cc9fbafb606ab051",
+      "sourceBytes": 490431,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "August back-to-school engagement post",
+      "section": "August",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/17-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 511256,
+      "webSha256": "9125ccae403d1f8ac7cdaf36a93af23e8a901922e4ce951e9ecb1ddc64c30601",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 18,
+      "proposedGalleryOrder": 24,
+      "sourceFilename": "Dream 2000 Special Offer - Aug 25' 2.1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Dream 2000 Special Offer - Aug 25' 2.1.jpg",
+      "sourceSha256": "8ba828502e00a1bd743af12eeb19f7ecfead913afaedae5ae5706377e0dc2500",
+      "sourceBytes": 670682,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Dream 2000 special offer",
+      "section": "August",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/18-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 950262,
+      "webSha256": "ba53798e1fea2195974f09b79d8f36f7542fc4c287ecb1b80b11a167bbe93edf",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 19,
+      "proposedGalleryOrder": 25,
+      "sourceFilename": "Miami Centers Special Offer - Aug 25' 2.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Miami Centers Special Offer - Aug 25' 2.0.jpg",
+      "sourceSha256": "fef0e9e7f591fe2219cc6270a83a49b54e34ad62dbd6e4a29463076b7803dc1a",
+      "sourceBytes": 438254,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Miami Centers special offer: variation 2",
+      "section": "August",
+      "relatedGroup": "Miami Centers variants",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/19-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 494610,
+      "webSha256": "e976ede9a16b23f904b84e7009a4b837d89b8daa0db67f897b14600cb360a1c2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 20,
+      "proposedGalleryOrder": 26,
+      "sourceFilename": "Miami Centers Special Offer - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Miami Centers Special Offer - Aug 25' 1.0.jpg",
+      "sourceSha256": "4040d97da46406921a50d90f2a2824056be291c60331010b137b69af8c55bf8f",
+      "sourceBytes": 674165,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Miami Centers special offer: variation 1",
+      "section": "August",
+      "relatedGroup": "Miami Centers variants",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/20-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 881180,
+      "webSha256": "b31f4566a359fb659f84a8590caa038136b2639a812b91fd9477042d710b78cf",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 21,
+      "proposedGalleryOrder": 27,
+      "sourceFilename": "2B Special Offer - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\2B Special Offer - Aug 25' 1.0.jpg",
+      "sourceSha256": "6cae4214490786e0e88b5374a17e7d856b68047a659a5089913cd408d06f10eb",
+      "sourceBytes": 663669,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "2B August special offer",
+      "section": "August",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/21-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 945734,
+      "webSha256": "ffca9745b2ab97dd30cd1435247600bc54f5d69ca21adceaa68b37f3cd2d2f04",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 22,
+      "proposedGalleryOrder": 28,
+      "sourceFilename": "Ehab Center Special Offer - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ehab Center Special Offer - Aug 25' 1.0.jpg",
+      "sourceSha256": "a47e7e1320072cb996facdfdaec5f212570cb89279c7311865f0abda39c2ddee",
+      "sourceBytes": 651325,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Ehab Center special offer reveal",
+      "section": "August",
+      "relatedGroup": "Ehab Center teaser and reveal",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/22-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 914004,
+      "webSha256": "f1bab28faeac52f31294b00fceafe3d84046169a059c0bbe1635b7de9e7c6da8",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 23,
+      "proposedGalleryOrder": 29,
+      "sourceFilename": "Ehab Center Special Offer (Teaser) - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ehab Center Special Offer (Teaser) - Aug 25' 1.0.jpg",
+      "sourceSha256": "5c8ffbc448e7f696a6bfef2747ce4c601adfa505decb89b262efbecd4544ccc4",
+      "sourceBytes": 430229,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Ehab Center special offer teaser",
+      "section": "August",
+      "relatedGroup": "Ehab Center teaser and reveal",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/23-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 493322,
+      "webSha256": "6e29d6331c86d54b3ccccf954fbdc5938cdbb4f89f686636c79273594999a88f",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 24,
+      "proposedGalleryOrder": 30,
+      "sourceFilename": "Oppo Reno 14 Pre-Order - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Oppo Reno 14 Pre-Order - Aug 25' 1.0.jpg",
+      "sourceSha256": "0adfee097c03f5ad4394e65cd0bba89f85d5645dc2b1a942615b1ef2601198ec",
+      "sourceBytes": 486225,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "OPPO Reno14 preorder promotion",
+      "section": "August",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/24-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 638146,
+      "webSha256": "8471ac759c6ab43d70e723546323bf4b12af03d1fd48d5392dda5886c530bd21",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 25,
+      "proposedGalleryOrder": 31,
+      "sourceFilename": "ACs Marketplace Teaser Post - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\ACs Marketplace Teaser Post - Aug 25' 1.0.jpg",
+      "sourceSha256": "d827d421c5e748ce45b20e3e3512451d05c14d8a87c205d63acc7667ce2f9802",
+      "sourceBytes": 537989,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "August air conditioner marketplace teaser",
+      "section": "August",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/25-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 681814,
+      "webSha256": "8130db89996d0e313ba16c934edd958021ccc3916464dbf1b1c11ef9dc642ee2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 26,
+      "proposedGalleryOrder": 36,
+      "sourceFilename": "French Univessity Activation Post - Jul 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\French Univessity Activation Post - Jul 25' 1.0.jpg",
+      "sourceSha256": "1e57b777af3fcee23ca78e46e8259ca40bbf6bb98794e7f30f246ca595ad51b3",
+      "sourceBytes": 700208,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "French University activation: post",
+      "section": "July",
+      "relatedGroup": "French University post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/26-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 878144,
+      "webSha256": "eb38b364a3e2a94382938be6443971394244adcf21d78fec55cf3a11f40ec422",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 27,
+      "proposedGalleryOrder": 37,
+      "sourceFilename": "French Univessity Activation Story - Jul 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\French Univessity Activation Story - Jul 25' 1.0.jpg",
+      "sourceSha256": "3f889aad6e67d7ea6c17eb2ad9e5a7f4b298f9bf242547c8f9419b7e17a19da5",
+      "sourceBytes": 986740,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "French University activation: story",
+      "section": "July",
+      "relatedGroup": "French University post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/27-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 1253602,
+      "webSha256": "4566907c69438779673405bea74c608a909b9aa80f0ae489a57f14bb6f8f976d",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 28,
+      "proposedGalleryOrder": 38,
+      "sourceFilename": "Waffarha Eid Offer - Jun 25' 1.0-01.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Waffarha Eid Offer - Jun 25' 1.0-01.jpg",
+      "sourceSha256": "8c697deed7a1e8238d4c3a6fadcd35ccde9a6aed9d847e9128dae18e7e7b4cba",
+      "sourceBytes": 3032313,
+      "nativeDimensions": [
+        4500,
+        4500
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Waffarha Eid partner offer",
+      "section": "June",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/28-artwork.webp",
+      "webDimensions": [
+        1800,
+        1800
+      ],
+      "webBytes": 610362,
+      "webSha256": "05085b1762e904ac8202f5808155fd158dd3f102f0015f5aba54b814e94d1bb9",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 29,
+      "proposedGalleryOrder": 40,
+      "sourceFilename": "All Products Carousel - May' 25' 1.0 - 05.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Products Carousel - May' 25' 1.0 - 05.jpg",
+      "sourceSha256": "cc457dc927f7ad6ae80743af36e745289128903c435e50630c8dfa20da854bf9",
+      "sourceBytes": 783923,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "May all-products carousel: supplied slide 05",
+      "section": "May",
+      "relatedGroup": "May all-products carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/29-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1187574,
+      "webSha256": "ff5b23457c1641f9f753ad92e2a399cf004ddaeba700f14fb8a850e1e3cf8648",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 30,
+      "proposedGalleryOrder": 41,
+      "sourceFilename": "All Products Carousel - May' 25' 1.0 - 04.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Products Carousel - May' 25' 1.0 - 04.jpg",
+      "sourceSha256": "c41cba0997bfba5321618af5351962a542e0d613fc9eadc65c173e21451754a7",
+      "sourceBytes": 765114,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "May all-products carousel: supplied slide 04",
+      "section": "May",
+      "relatedGroup": "May all-products carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/30-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1153886,
+      "webSha256": "7e46e03d03a69d42a7391ca0bf559ee27857fbfb9ee06871d41e0062a3a427be",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 31,
+      "proposedGalleryOrder": 42,
+      "sourceFilename": "All Products Carousel Cover - May' 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Products Carousel Cover - May' 25' 1.0.jpg",
+      "sourceSha256": "674411e29bddea0730e78a9f5a95cd8826e295b630e3b426f67f4daaadec15ef",
+      "sourceBytes": 835957,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "May all-products carousel: cover",
+      "section": "May",
+      "relatedGroup": "May all-products carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/31-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1199640,
+      "webSha256": "c2f6ea8d50cb7eb3f65cdb994e83168d41d31d91930daa13e1d54442ff3dd587",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 32,
+      "proposedGalleryOrder": 43,
+      "sourceFilename": "City-Club-Activation-Post---May-25'-2.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Post---May-25'-2.0.jpg",
+      "sourceSha256": "4dd9091d05190d6bed2535282e7a6829aa39193a451cfe9c2c29f55803a60fdf",
+      "sourceBytes": 398170,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "City Club May activation 2: post",
+      "section": "May",
+      "relatedGroup": "City Club May activation 2 post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/32-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 458034,
+      "webSha256": "c6542017db3a49fc36f16c2682d58aeda1d6192972ae32ee7fe31ec554b6e0b1",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 33,
+      "proposedGalleryOrder": 44,
+      "sourceFilename": "City-Club-Activation-Story---May-25'-2.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Story---May-25'-2.0.jpg",
+      "sourceSha256": "39d2cb0666556363106d0a640ec35b9bf5bea5d95dd5f6ae7ffa5c17849a05be",
+      "sourceBytes": 695689,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "City Club May activation 2: story",
+      "section": "May",
+      "relatedGroup": "City Club May activation 2 post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/33-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 697286,
+      "webSha256": "8ea7fdbe2b782805b535dccdcaee9a0d667dd98f91d757f8a268c7c724fd1f13",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 34,
+      "proposedGalleryOrder": 45,
+      "sourceFilename": "Waffarha-Offer---May-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Waffarha-Offer---May-25'-1.jpg",
+      "sourceSha256": "135b488af41be8e18c4d34bf5b926db8d52832b44592e85ad97b715ed6979e1b",
+      "sourceBytes": 516897,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Waffarha May partner offer",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/34-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 598228,
+      "webSha256": "ddd88617c1424936a43cce99b89dfbfb8ea073a3df38f1cbbb553f60f21684fe",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 35,
+      "proposedGalleryOrder": 46,
+      "sourceFilename": "IQ-Offer---May-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\IQ-Offer---May-25'-1.0.jpg",
+      "sourceSha256": "c92b381f601b16cea93a76d7ddb354bf6fd99aa09a79bbdcbf0cbbf90be529c8",
+      "sourceBytes": 387259,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "IQ May partner offer",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/35-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 500766,
+      "webSha256": "960db4b421e2d69a83db0146fe662f316d19555a2aa3d2b4f5abf5ba126b69a8",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 36,
+      "proposedGalleryOrder": 47,
+      "sourceFilename": "Weekend-Offer-8-10---May-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Weekend-Offer-8-10---May-25'-1.0.jpg",
+      "sourceSha256": "82d1c65d8330ce2d063b928715cd89342323868e92d3c31bd5a24b4941f584f0",
+      "sourceBytes": 502348,
+      "nativeDimensions": [
+        1080,
+        1350
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Portrait post",
+      "draftCaption": "May 8-10 weekend offer",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/36-artwork.webp",
+      "webDimensions": [
+        1080,
+        1350
+      ],
+      "webBytes": 483406,
+      "webSha256": "3dae29d2fd10484883239c76fadcfd8066835b687030510928d12fa5e23c5a81",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 37,
+      "proposedGalleryOrder": 48,
+      "sourceFilename": "Generic-HA-Offer---May-25'-3.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Generic-HA-Offer---May-25'-3.jpg",
+      "sourceSha256": "cfac45cd7449bd3ad218e1fe389e3c8057db4ff0029fa6dec2d4dde10589dba8",
+      "sourceBytes": 505692,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "May home appliance offer: variation 3",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/37-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 688836,
+      "webSha256": "15dbe97ed3c16c9034192deb3365a1a55b7cf482b4a6e01c0348afad28fceb0e",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 38,
+      "proposedGalleryOrder": 49,
+      "sourceFilename": "Generic-TVs-Offer---May-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Generic-TVs-Offer---May-25'-1.jpg",
+      "sourceSha256": "9b856cdfb176a4a4514097d3d1b44fed69834c87be0fb9fbe20123d7ebeac53d",
+      "sourceBytes": 651843,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "May television offer",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/38-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 892490,
+      "webSha256": "8b0d1cb84329c14c78675d2ba5e0e039889dfa4d653c587e51881d94b880e4c2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 39,
+      "proposedGalleryOrder": 50,
+      "sourceFilename": "Generic-HA-Offer---May-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Generic-HA-Offer---May-25'-1.jpg",
+      "sourceSha256": "29ab1e7b397dfee6f58e0309fbf8f4e896c154d661e402eb917b4527662b62e9",
+      "sourceBytes": 555428,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "May home appliance offer: variation 1",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/39-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 813124,
+      "webSha256": "68ff015be196641e2d531804947940b8177bfb28b66b0c5615a3bee67f0f029a",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 40,
+      "proposedGalleryOrder": 51,
+      "sourceFilename": "Kimo-Store-Offer---May-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Kimo-Store-Offer---May-25'-1.jpg",
+      "sourceSha256": "e8add19b9351d295d3ec71847b095a5674b9bd6a0ab664dc52db137d17a083ee",
+      "sourceBytes": 524575,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Kimo Store partner offer",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/40-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 722522,
+      "webSha256": "22c9d7686d6dadda451b8850e9b8e4b33410f009c318b40ff2a6a9e9287a844e",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 41,
+      "proposedGalleryOrder": 52,
+      "sourceFilename": "Kanawat-Offer---May-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Kanawat-Offer---May-25'-1.jpg",
+      "sourceSha256": "9ebcbc84af046dfd1cd90a0cc3b06dbe5def7308338f8ff5abbaa11eebc9c803",
+      "sourceBytes": 537912,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Kanawat partner offer",
+      "section": "May",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/41-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 747728,
+      "webSha256": "897237dbf094ab6ca67e256509c9131b95b2a786e5aef088f9c276b0a0132cd2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 42,
+      "proposedGalleryOrder": 53,
+      "sourceFilename": "All Products Carousel - Apr' 25' 1.0 - 5.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Products Carousel - Apr' 25' 1.0 - 5.jpg",
+      "sourceSha256": "d16dba0fbcd477104e42d820f6704120406020bf9abd9fcb460eec2f78e333a3",
+      "sourceBytes": 321492,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "April all-products carousel: supplied slide 5",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "April all-products carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/42-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 315524,
+      "webSha256": "2c0816d5bf29527cb5c6722daced0f5b21f8804bd6ce3da50b50cac7fb5f5d8e",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 43,
+      "proposedGalleryOrder": 54,
+      "sourceFilename": "All Products Carousel - Apr' 25' 1.0 - 4.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Products Carousel - Apr' 25' 1.0 - 4.jpg",
+      "sourceSha256": "9e02f92c272d937d9993187c2d3982a882908fbfa05cf94baed5782ed337a535",
+      "sourceBytes": 298657,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "April all-products carousel: supplied slide 4",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "April all-products carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/43-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 306220,
+      "webSha256": "b6f6df8a87dc2ca80401cdc239063e6db36c4c6dc542e37dd31637e2f19f3e01",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 44,
+      "proposedGalleryOrder": 55,
+      "sourceFilename": "All Products Carousel - Apr' 25' 1.0 - Cover.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\All Products Carousel - Apr' 25' 1.0 - Cover.jpg",
+      "sourceSha256": "81ee2656a9f100a515dcf0f4f6dea5f2ae6c61900c8054f01036d1ff3815bbd7",
+      "sourceBytes": 457899,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "April all-products carousel: cover",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "April all-products carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/44-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 546818,
+      "webSha256": "0263f9be6ea71788ce03b979043acccc24a905c7c8fe32593598faf150163020",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 45,
+      "proposedGalleryOrder": 56,
+      "sourceFilename": "City-Club-Activation-Story---May-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Story---May-25'-1.0.jpg",
+      "sourceSha256": "aae66f076bc5f0a903f70e5c587e19ba3230854cab76c6ca8c0689280b23dbfc",
+      "sourceBytes": 493448,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "City Club May activation 1: story",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "City Club May activation 1 post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/45-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 485552,
+      "webSha256": "4e5bae0215db6f2e62d9849ce5f2144587161a806efe93c8baa099dc74813b4f",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 46,
+      "proposedGalleryOrder": 57,
+      "sourceFilename": "City-Club-Activation-Post---May-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Post---May-25'-1.0.jpg",
+      "sourceSha256": "a52e1f0f1ae87c96cf6f708352843cb0d235e661d69096750fa1d463fb65a27e",
+      "sourceBytes": 340126,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "City Club May activation 1: post",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "City Club May activation 1 post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/46-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 331288,
+      "webSha256": "3f7dc4a03bd7d3717dcccbb2dd07eb76a37fe0e77af71bc20c4b9a8c20a7ceab",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 47,
+      "proposedGalleryOrder": 58,
+      "sourceFilename": "Scooters-Offer---Apr-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Scooters-Offer---Apr-25'-1.jpg",
+      "sourceSha256": "057751e1d06a872bda69384aada67331702f73a1c0cf2403571f451d3a2d4775",
+      "sourceBytes": 449306,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Scooter instalment offer",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/47-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 509964,
+      "webSha256": "070a1b49585d23d14d9353e996ebae4efde338cc4b006e5c73116c2562e604e8",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 48,
+      "proposedGalleryOrder": 59,
+      "sourceFilename": "City-Club-Activation-Post---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Post---Apr-25'-1.0.jpg",
+      "sourceSha256": "c4bcc261c16e13f15f363bfc5c6f9b889a1200ab772dd6531b02e4ffe704d844",
+      "sourceBytes": 376243,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "City Club activation: April-labelled post with May 1-3 event dates",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "City Club April-labelled post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/48-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 441448,
+      "webSha256": "fd5f68946579dc533447fa6cfe2e233418fe83f1695aaec09e1957d83178ea7e",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 49,
+      "proposedGalleryOrder": 60,
+      "sourceFilename": "City-Club-Activation-Story---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Story---Apr-25'-1.0.jpg",
+      "sourceSha256": "a8c8a6bf318ed0944ca1125019b9e272036db41396c66683d2c80e47f56f8f66",
+      "sourceBytes": 525414,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "City Club activation: April-labelled story with May 1-3 event dates",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "City Club April-labelled post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/49-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 629190,
+      "webSha256": "9ae2fab584c2396397db4f3a379cae8437c004be98cdfb4750f2c3878051fa47",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 50,
+      "proposedGalleryOrder": 61,
+      "sourceFilename": "Oppo-A5-Pro-Offer---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Oppo-A5-Pro-Offer---Apr-25'-1.0.jpg",
+      "sourceSha256": "3e38ff7915b6559ebc5b99c5003fc1c0e7c21bb9879c887870a2acf065177eda",
+      "sourceBytes": 325261,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "OPPO A5 Pro offer with tic-tac-toe composition",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/50-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 339100,
+      "webSha256": "4c66a7ce3c228bf2f749699a6baf504517f0454abba60b98904c91e85e0dbe73",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 51,
+      "proposedGalleryOrder": 62,
+      "sourceFilename": "CFYE-Campaign---Apr-25'-1.1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\CFYE-Campaign---Apr-25'-1.1.jpg",
+      "sourceSha256": "c15549e7faa214ef82321603e942855334912210f6b692aa50b32b88a52e5372",
+      "sourceBytes": 638595,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "CFYE business campaign: business owner portrait",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/51-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 889672,
+      "webSha256": "e4bd45034cec2664800328707e41f519c397b5e00974719a5a44c621cb32fc4f",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 52,
+      "proposedGalleryOrder": 63,
+      "sourceFilename": "Engagment Post - Apr 25' 1.0-01.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Engagment Post - Apr 25' 1.0-01.jpg",
+      "sourceSha256": "fcc1cbc397dddf65abc45a67f81e8f476ad4f8c10bd4c1f0dffc272814e7ff01",
+      "sourceBytes": 2955700,
+      "nativeDimensions": [
+        4500,
+        4500
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Sham El Nessim engagement: personality wheel",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "Sham El Nessim engagement designs",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/52-artwork.webp",
+      "webDimensions": [
+        1800,
+        1800
+      ],
+      "webBytes": 797296,
+      "webSha256": "14c98dfdabf0102fa4a994ea00f074788983869454192e1a0f7651a73c6933e9",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 53,
+      "proposedGalleryOrder": 64,
+      "sourceFilename": "Engagment Post - Apr 25' 1.0-02.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Engagment Post - Apr 25' 1.0-02.jpg",
+      "sourceSha256": "d32f7a09bc1fed3b0b3baffca8a38c41ecf970b33de616a1ed12a3eb0aa1c206",
+      "sourceBytes": 3387160,
+      "nativeDimensions": [
+        4500,
+        4500
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Sham El Nessim engagement: app services collage",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "Sham El Nessim engagement designs",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/53-artwork.webp",
+      "webDimensions": [
+        1800,
+        1800
+      ],
+      "webBytes": 972260,
+      "webSha256": "73bde3a4db547642b3531d7bc4a95d749679f484982e03c0380ff176d64aba45",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 54,
+      "proposedGalleryOrder": 65,
+      "sourceFilename": "Corporate-2B---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Corporate-2B---Apr-25'-1.0.jpg",
+      "sourceSha256": "7c827414a8124041f27231c61fd11edde5d6757c7c163cb34b448b71e61040a8",
+      "sourceBytes": 301242,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "2B April electronics partner offer",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/54-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 336436,
+      "webSha256": "c8aaf8d534af29fb105e084d50cbe1b789752a4758b59bbe31078b45fcbe2130",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 55,
+      "proposedGalleryOrder": 69,
+      "sourceFilename": "WhatsApp-Community-Post---Mar-25'-2.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\WhatsApp-Community-Post---Mar-25'-2.jpg",
+      "sourceSha256": "9922df624df0d9bbd3fbbd384a80c8f6f229e753186f0ec1b256b25112e68a07",
+      "sourceBytes": 428961,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "WhatsApp community channel promotion",
+      "section": "March and Ramadan",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/55-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 556052,
+      "webSha256": "dce4132435a1731c2f2b9137bdc41285a8ac3707cb1b9496eb2ca9601fadd421",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 56,
+      "proposedGalleryOrder": 70,
+      "sourceFilename": "Y04-Launch-Available-Now-Post---Mar-25'-2.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Y04-Launch-Available-Now-Post---Mar-25'-2.jpg",
+      "sourceSha256": "fb341e3422373f0ec49f847a3ca3543632e2cbf320ab4e3120a13b23afe3f943",
+      "sourceBytes": 455012,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "vivo Y04 launch: March available-now artwork",
+      "section": "March and Ramadan",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/56-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 566696,
+      "webSha256": "6a120c6a8f10a93db5f621029141f305f800fa081957edee26ff352284ca9a44",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 57,
+      "proposedGalleryOrder": 71,
+      "sourceFilename": "Ramadan 25' Carousel 1.0 - 15.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ramadan 25' Carousel 1.0 - 15.jpg",
+      "sourceSha256": "bd41b7f54ddd66779ad73d7b069cddd7d9308e6468e22c4d7c78c520d8763e1e",
+      "sourceBytes": 220834,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Ramadan carousel: supplied laptop slide 15",
+      "section": "March and Ramadan",
+      "relatedGroup": "Ramadan carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/57-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 548268,
+      "webSha256": "893bc8cf4625bf823bf4889d91a34a24bfa8b643e5071469399b4ecf85a06959",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 58,
+      "proposedGalleryOrder": 72,
+      "sourceFilename": "Ramadan 25' Carousel 1.0 - 11.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ramadan 25' Carousel 1.0 - 11.jpg",
+      "sourceSha256": "e96c166ad80abc1d92c92d5d2d287a389392789bdedd4fbcb41bb8aa184c64bf",
+      "sourceBytes": 219540,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Ramadan carousel: supplied accessories slide 11",
+      "section": "March and Ramadan",
+      "relatedGroup": "Ramadan carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/58-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 548822,
+      "webSha256": "34723509a8806b839e114ef3861e1708bbd8f5f949bb236dc709851334088133",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 59,
+      "proposedGalleryOrder": 73,
+      "sourceFilename": "Ramadan 25' Carousel 1.0 - Cover 1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ramadan 25' Carousel 1.0 - Cover 1.jpg",
+      "sourceSha256": "c1022ac53b27cc65ea1c0f92441c0ae6b2e9b1a341a8f314beef76405ae8e8d6",
+      "sourceBytes": 268815,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Ramadan carousel: cover",
+      "section": "March and Ramadan",
+      "relatedGroup": "Ramadan carousel",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/59-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 598686,
+      "webSha256": "eb4e21ae4f2e25fd5da354610fd03be1f8270655ba80aa8728976c80a0491751",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 60,
+      "proposedGalleryOrder": 76,
+      "sourceFilename": "Y04-Launch-Available-Now-Post---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Y04-Launch-Available-Now-Post---Feb-25'-1.0.jpg",
+      "sourceSha256": "8be815ac7026805fcd548544348ac8448fa0429fc62a245da1ec01240797bde5",
+      "sourceBytes": 447995,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "vivo Y04 launch: February available-now artwork",
+      "section": "February and 3.3",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/60-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 545628,
+      "webSha256": "36a22de7a53afa7241923ac5f3e54f7d7572abdaa8a8043f129908f6f98a7b5c",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 61,
+      "proposedGalleryOrder": 77,
+      "sourceFilename": "3-3 25' Carousel 1.0 - 14.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\3-3 25' Carousel 1.0 - 14.jpg",
+      "sourceSha256": "303e53b547cc7ae187b8d103001fd5d292bd4249966a7f799d35d617a0a676a2",
+      "sourceBytes": 253115,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "3.3 campaign: supplied laptop slide 14",
+      "section": "February and 3.3",
+      "relatedGroup": "3.3 supplied carousel slides",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/61-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 529468,
+      "webSha256": "26ae523c7873a964452ac001378b96c324ca8e83f3a1bf872c238bdb57b44d3d",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 62,
+      "proposedGalleryOrder": 78,
+      "sourceFilename": "3-3 25' Carousel 1.0 - 10.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\3-3 25' Carousel 1.0 - 10.jpg",
+      "sourceSha256": "a55b22c9b50b88fc5ee793068db117027068b53dadc4c2b84e0f001c1d7f25a5",
+      "sourceBytes": 254828,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "3.3 campaign: supplied accessories slide 10",
+      "section": "February and 3.3",
+      "relatedGroup": "3.3 supplied carousel slides",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/62-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 534766,
+      "webSha256": "884e5043cb805c542f23a975bc4d286eecf3b6c5d81c6937851885ba0c329370",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 63,
+      "proposedGalleryOrder": 79,
+      "sourceFilename": "(Zohor---Cairo)-Clubs-Activation-Story---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\(Zohor---Cairo)-Clubs-Activation-Story---Feb-25'-1.0.jpg",
+      "sourceSha256": "036bc0a05c34535b7e6a36f0aaee6172ed629a349d334cec7ee31c28ba591150",
+      "sourceBytes": 550750,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "Zohor and Cairo clubs activation: story",
+      "section": "February and 3.3",
+      "relatedGroup": "Zohor and Cairo clubs post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/63-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 546284,
+      "webSha256": "73edfd6b7d2219ae222925fea89a102e15715eb658b1e8b20d0b16c705dbf13f",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 64,
+      "proposedGalleryOrder": 80,
+      "sourceFilename": "(Zohor---Cairo)-Clubs-Activation-Post---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\(Zohor---Cairo)-Clubs-Activation-Post---Feb-25'-1.0.jpg",
+      "sourceSha256": "4b56e71046d574ce1d2f2fb42adbc28e1bd7b36fcb9cd3225113a76ab7165aa7",
+      "sourceBytes": 348605,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Zohor and Cairo clubs activation: post",
+      "section": "February and 3.3",
+      "relatedGroup": "Zohor and Cairo clubs post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/64-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 340920,
+      "webSha256": "262705bb13bd6db347214d631f66db6318adc8da43e43e769339025bad79f8a7",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 65,
+      "proposedGalleryOrder": 81,
+      "sourceFilename": "Y29-Launch-Coming-Soon-Post---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Y29-Launch-Coming-Soon-Post---Feb-25'-1.0.jpg",
+      "sourceSha256": "839b46bddd35d5b4569dcfa573c64c021147860ae3f0b60f2f1648bddcf822a3",
+      "sourceBytes": 390523,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "vivo Y29 launch: coming-soon teaser",
+      "section": "February and 3.3",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/65-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 423236,
+      "webSha256": "c00ea470ca2a07e5a79e310fc38ad8825fe5432da3ba334fe310a948d3396e60",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 66,
+      "proposedGalleryOrder": 82,
+      "sourceFilename": "Ahlan-Ramadan-Announcement-Story---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ahlan-Ramadan-Announcement-Story---Feb-25'-1.0.jpg",
+      "sourceSha256": "29d86c3bfb914983448e9af2988adc9c5255cd1c3a3345702624374143cb950d",
+      "sourceBytes": 494440,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "Ahlan Ramadan exhibition announcement: story",
+      "section": "February and 3.3",
+      "relatedGroup": "Ahlan Ramadan post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/66-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 539066,
+      "webSha256": "07f08b01701bd838a53a2d8dd6a5b2a60e5761917e19907d920cda83968fc020",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 67,
+      "proposedGalleryOrder": 83,
+      "sourceFilename": "Ahlan-Ramadan-Announcement-Post---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Ahlan-Ramadan-Announcement-Post---Feb-25'-1.0.jpg",
+      "sourceSha256": "66de2a82e2de66401b6acb31245bd6235c39f78af8bdab1c370807f70a0baca6",
+      "sourceBytes": 416356,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Ahlan Ramadan exhibition announcement: post",
+      "section": "February and 3.3",
+      "relatedGroup": "Ahlan Ramadan post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/67-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 490638,
+      "webSha256": "4acf70824a9c3e03fc5dd53ee1ab9c20eb0ac284b2bee17bbd00448ab8d0bed3",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 68,
+      "proposedGalleryOrder": 84,
+      "sourceFilename": "Matrouh-2-Opening-Post---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Matrouh-2-Opening-Post---Feb-25'-1.0.jpg",
+      "sourceSha256": "01e7b1dd80e55e1a28f15a3578bd48bfaef6c1135aba1b87523c7aaf386d9cc6",
+      "sourceBytes": 401295,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Matrouh 2 store opening: post",
+      "section": "February and 3.3",
+      "relatedGroup": "Matrouh 2 opening post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/68-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 437242,
+      "webSha256": "5db399f14a5e0933d15d855a6ecf4992cc83f012f92b878b282719f760869dca",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 69,
+      "proposedGalleryOrder": 85,
+      "sourceFilename": "Matrouh-2-Opening-Story---Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Matrouh-2-Opening-Story---Feb-25'-1.0.jpg",
+      "sourceSha256": "e8edc9477524764ad09eea89ed16893f52005d9ee02eb0425a5feffee3051f70",
+      "sourceBytes": 652942,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "Matrouh 2 store opening: story",
+      "section": "February and 3.3",
+      "relatedGroup": "Matrouh 2 opening post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/69-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 732712,
+      "webSha256": "2ce7a4c964838ed0374110122e84d1928e9751442aeb6e4240e6e6f77a3657f4",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 70,
+      "proposedGalleryOrder": 86,
+      "sourceFilename": "City-Club-Activation-Post---Feb-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Post---Feb-25'-1.jpg",
+      "sourceSha256": "f872a4a5b67509c37d9aeae9d3ee6ea20cc05c74ab325b9ad981b9853d5f5feb",
+      "sourceBytes": 751588,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "City Club Shorouk and Obour activation: post",
+      "section": "February and 3.3",
+      "relatedGroup": "City Club Shorouk and Obour post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/70-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 935632,
+      "webSha256": "a6e6e8a1626ef02ad1526c19e1c26b2162cd135ce5f2ccde623b6825357983d2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 71,
+      "proposedGalleryOrder": 87,
+      "sourceFilename": "City-Club-Activation-Story---Feb-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Story---Feb-25'-1.jpg",
+      "sourceSha256": "0f51689c0162b6b3e6016386a337cec28a45b0742e9e4145ccac6b4b9d5bc8f4",
+      "sourceBytes": 1149612,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "City Club Shorouk and Obour activation: story",
+      "section": "February and 3.3",
+      "relatedGroup": "City Club Shorouk and Obour post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/71-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 1372430,
+      "webSha256": "bcc21a4473be36b274f081797697767299a0a6ace64622410599e9abc39e3d24",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 72,
+      "proposedGalleryOrder": 88,
+      "sourceFilename": "Website-Offer-Feb-25'-1.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Website-Offer-Feb-25'-1.jpg",
+      "sourceSha256": "1b48612c857342028a1dd2579df38039b2d22baba14adb4b96be70cb1de90267",
+      "sourceBytes": 467683,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "February website shopping offer",
+      "section": "February and 3.3",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/72-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 556602,
+      "webSha256": "7ef3c9f70d90fe17edabca101af72e1bee3de73cc3c07a41166b46c69a684bf2",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 73,
+      "proposedGalleryOrder": 89,
+      "sourceFilename": "Corporate-Runner-Valentine-Offer-Feb-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Corporate-Runner-Valentine-Offer-Feb-25'-1.0.jpg",
+      "sourceSha256": "4976ef62c98a66ed5c398ad716d957bf50ae102ee0bc3cead656b3b12a14b0a1",
+      "sourceBytes": 460424,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Runner Valentine partner offer",
+      "section": "February and 3.3",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/73-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 426746,
+      "webSha256": "9bb71ad30ac948f5d5da9fc45e436207b0ebea4a265a99e3fbde3cee2edd80cb",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 74,
+      "proposedGalleryOrder": 90,
+      "sourceFilename": "Mobiles-Offer-Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Mobiles-Offer-Jan-25'-1.0.jpg",
+      "sourceSha256": "0850e9bfb1a83a3c3c2e7f315032b85eac709dc003bd05e420fb88ff8a511f62",
+      "sourceBytes": 442879,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "January mobile phone offer",
+      "section": "January",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/74-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 448496,
+      "webSha256": "027f54b474d963b58ddad5bffb86b7578abd382165b37924cf1a054b06cdf86f",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 75,
+      "proposedGalleryOrder": 91,
+      "sourceFilename": "City-Club-Activation-Post---Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Post---Jan-25'-1.0.jpg",
+      "sourceSha256": "398819bae02d104acb5593906514c59d9f0379f8106ba8c4c105e9d4eed9fa36",
+      "sourceBytes": 453214,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "City Club Luxor and Aswan activation: post",
+      "section": "January",
+      "relatedGroup": "City Club Luxor and Aswan post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/75-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 528784,
+      "webSha256": "8bddb910982f88197dccf9b95edc79643432cd35903706615f4d88df6b5b862c",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 76,
+      "proposedGalleryOrder": 92,
+      "sourceFilename": "City-Club-Activation-Story---Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\City-Club-Activation-Story---Jan-25'-1.0.jpg",
+      "sourceSha256": "edfaa998a04829d4bca4e97e3c5bed12edfca511356e7284984e1ae4bb3af33f",
+      "sourceBytes": 858986,
+      "nativeDimensions": [
+        1080,
+        1920
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "City Club Luxor and Aswan activation: story",
+      "section": "January",
+      "relatedGroup": "City Club Luxor and Aswan post and story",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/76-artwork.webp",
+      "webDimensions": [
+        1012,
+        1800
+      ],
+      "webBytes": 1104962,
+      "webSha256": "62df41c7fac45cffe9b005549a404cdb62b7bda8e703f06998c0acc1f0e1fb23",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 77,
+      "proposedGalleryOrder": 93,
+      "sourceFilename": "Weekend-Story-Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Weekend-Story-Jan-25'-1.0.jpg",
+      "sourceSha256": "78b31c611512da5d72063b13020edd2aab36016f79aa3bb4893cb9b57ae67750",
+      "sourceBytes": 224702,
+      "nativeDimensions": [
+        675,
+        1200
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Story",
+      "draftCaption": "Weekend engagement question: story",
+      "section": "January",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/77-artwork.webp",
+      "webDimensions": [
+        675,
+        1200
+      ],
+      "webBytes": 259090,
+      "webSha256": "84e20f0910d43b5f87ff0ccaa45d423196b6ab0dcfa6154d35cb317c4efaf840",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 78,
+      "proposedGalleryOrder": 94,
+      "sourceFilename": "Dream-2000-Offer-Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Dream-2000-Offer-Jan-25'-1.0.jpg",
+      "sourceSha256": "3d7130d451323305b462e69b2e19e042a17118747a0155d83c121014d64003d1",
+      "sourceBytes": 154351,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Dream 2000 January partner offer",
+      "section": "January",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/78-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 426284,
+      "webSha256": "f6cb01f5a63bb68099d9fd48d6bd2cfb36a474fa53f113dc40684a2fb18fb8d0",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 79,
+      "proposedGalleryOrder": 95,
+      "sourceFilename": "IQ-Offer-Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\IQ-Offer-Jan-25'-1.0.jpg",
+      "sourceSha256": "8e7e8471458475a9d2a8ab6b9dc9cb06616683c894aadcb9acb6765c54f83116",
+      "sourceBytes": 154604,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "IQ January partner offer",
+      "section": "January",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/79-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 416612,
+      "webSha256": "9e4267efeeb692c732303982bc43f6929237ffab768a254e3fb69c9d0487d337",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 80,
+      "proposedGalleryOrder": 96,
+      "sourceFilename": "Weekend-Offer-16-18-Jan-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Social Media\\Static\\Weekend-Offer-16-18-Jan-25'-1.0.jpg",
+      "sourceSha256": "c459bd18377113fac0f019558cda3c866d37f6f3bbbb50f37d958fcdaaa31468",
+      "sourceBytes": 181080,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "January 16-18 weekend website offer",
+      "section": "January",
+      "relatedGroup": null,
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/80-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 494338,
+      "webSha256": "7d52388baa14c28c1e21fc412c89f8afe35a3b5a48344cefcca2e419c6844b7e",
+      "losslessPreparedPixelsVerified": true
+    },
+    {
+      "sourceOrder": 81,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 1,
+      "sourceFilename": "POS-Launch-2.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Omar Attia\\POS-Launch-2.jpg",
+      "sourceSha256": "18dca36c249cccc024bb4f34a7aac182eb5c50f612a30391bf4125fc585020bf",
+      "sourceBytes": 560917,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "POS machine launch: turquoise terminal and orange cape",
+      "section": "December",
+      "relatedGroup": "POS launch",
+      "year": 2025,
+      "dateEvidence": "owner-confirmed December 2025; correction supersedes initial December 2026 reply",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/81-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 779890,
+      "webSha256": "b11d2c875145da2e7d3a788120b84fc99f9aa6d897af754e432fca8211d84b73",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 4,
+      "yearMonth": "2025-12"
+    },
+    {
+      "sourceOrder": 82,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 2,
+      "sourceFilename": "Microfinance-New-Offer-(Teaser)---Mar-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Omar Attia\\Social Media\\Microfinance-New-Offer-(Teaser)---Mar-25'-1.0.jpg",
+      "sourceSha256": "72bae78c2b61481dbe535441f810b3e0a24be89a6ec58856fa403423c25fc396",
+      "sourceBytes": 394543,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance March campaign: Eid offer teaser",
+      "section": "March and Ramadan",
+      "relatedGroup": "March microfinance teaser and reveal",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/82-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 484488,
+      "webSha256": "ddf2171132448ed4b7b68dfdbb8bffd8bdd62c6ada025d85709a4311ed75776f",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 74
+    },
+    {
+      "sourceOrder": 83,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 3,
+      "sourceFilename": "Microfinance-New-Offer-Post---Mar-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Omar Attia\\Social Media\\Microfinance-New-Offer-Post---Mar-25'-1.0.jpg",
+      "sourceSha256": "dae5fce2cff98e321766a0519c89696d5b60667eab178a247f604c3c908a815a",
+      "sourceBytes": 556504,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance March campaign: growth and coin-stack offer reveal",
+      "section": "March and Ramadan",
+      "relatedGroup": "March microfinance teaser and reveal",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/83-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 783626,
+      "webSha256": "cd41ab95c53474461a5f36f98cb0c304b589c6bbfb7803c72c3e290f48aa0963",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 75
+    },
+    {
+      "sourceOrder": 84,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 4,
+      "sourceFilename": "Micro-Finance-Cars-Offer---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Hagar\\Social Media\\Micro-Finance-Cars-Offer---Apr-25'-1.0.jpg",
+      "sourceSha256": "1c2168aa87e37590eb7847bf14ef36fd4967b28c9261d56ec62cd1fc21e86697",
+      "sourceBytes": 449903,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance April campaign: commercial vehicle finance",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "April microfinance offer series",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/84-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 407864,
+      "webSha256": "83cc54f3fe262c5850dff85904472eab7ea8aa22f2a528d0de40b236d37ec947",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 66
+    },
+    {
+      "sourceOrder": 85,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 5,
+      "sourceFilename": "Micro-Finance-Interest-Offer---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Hagar\\Social Media\\Micro-Finance-Interest-Offer---Apr-25'-1.0.jpg",
+      "sourceSha256": "9f883c1eb11874f20522ba0ff9f673ea67a42fc05070ba22bbbff1e621d84e83",
+      "sourceBytes": 499326,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance April campaign: business finance offer",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "April microfinance offer series",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/85-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 584070,
+      "webSha256": "45d5d57e80626b37a0b9e8776b1d68e8f5a6b9ac4a045ce1bb214afdc89acc28",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 67
+    },
+    {
+      "sourceOrder": 86,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 6,
+      "sourceFilename": "Micro-Finance-Islamic-Offer---Apr-25'-1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Hagar\\Social Media\\Micro-Finance-Islamic-Offer---Apr-25'-1.0.jpg",
+      "sourceSha256": "2ca89ca1b1563f56ce4ca00d8a8fbd5f2cadcbb0653e081eec92659009d2b6c4",
+      "sourceBytes": 559983,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "Untagged RGB",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance April campaign: Islamic finance offer",
+      "section": "April and adjacent City Club variants",
+      "relatedGroup": "April microfinance offer series",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/86-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 596628,
+      "webSha256": "bac18a79bfaa70003ee4b2f69566b9bb63a9f9c771a9df8619c235aa3269d11c",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 68
+    },
+    {
+      "sourceOrder": 87,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 7,
+      "sourceFilename": "MF 20% Loan Inerest Offer Reminder - Dec 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Micro\\MF 20% Loan Inerest Offer Reminder - Dec 25' 1.0.jpg",
+      "sourceSha256": "df510cd997c220be3d275dc159cef32a6d79054888beedffcee150a6bac3372c",
+      "sourceBytes": 792343,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance December campaign reminder: stopwatch and business icons",
+      "section": "December",
+      "relatedGroup": "Late-year microfinance offer campaign",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/87-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1255120,
+      "webSha256": "0aa7e9d110dc25123c14b964b036b74d834a35a531517a4927c1d11247563a7a",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 5
+    },
+    {
+      "sourceOrder": 88,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 8,
+      "sourceFilename": "MF 20% Loan Inerest Branches Competition - Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Micro\\MF 20% Loan Inerest Branches Competition - Nov 25' 1.0.jpg",
+      "sourceSha256": "f2a81c1e4c04ff7a86bbc99a8dbfe958f7142fd2cdf1d594891e901edff27f4b",
+      "sourceBytes": 759161,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance November branch competition: miniature branches on racetrack",
+      "section": "November",
+      "relatedGroup": "Late-year microfinance offer campaign",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/88-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1045188,
+      "webSha256": "464d0f0790795af69140002d27ff4ec1422e1b91d3cc7ec1086dc77aa415c320",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 13
+    },
+    {
+      "sourceOrder": 89,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 9,
+      "sourceFilename": "MF 20% Loan Inerest Offer - Nov 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Micro\\MF 20% Loan Inerest Offer - Nov 25' 1.0.jpg",
+      "sourceSha256": "fd1300cde9f97ff7137a4c7939e35b8eca6ed90090227ae22a8ed76cef67daf4",
+      "sourceBytes": 760622,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance November offer: tailor portrait",
+      "section": "November",
+      "relatedGroup": "Late-year microfinance offer campaign",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/89-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1087628,
+      "webSha256": "e7c022800af4a83c9d84d6db482946bd7b0324738f659f5c33834086cc278072",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 14
+    },
+    {
+      "sourceOrder": 90,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 10,
+      "sourceFilename": "MF Comptition Countries - Sep 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Micro\\MF Comptition Countries - Sep 25' 1.0.jpg",
+      "sourceSha256": "016ff6d8c7173b4145798c8c9919bcab4743b3fae6a01ad741595037f9d944df",
+      "sourceBytes": 1353654,
+      "nativeDimensions": [
+        1416,
+        1416
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance September engagement competition: destination guessing",
+      "section": "September",
+      "relatedGroup": "September microfinance competition",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/90-artwork.webp",
+      "webDimensions": [
+        1416,
+        1416
+      ],
+      "webBytes": 1814688,
+      "webSha256": "bd15ed3ee5c8bea481c499f57c85582f8899ea36b6924f5b62ff3de4134574c2",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 20
+    },
+    {
+      "sourceOrder": 91,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 11,
+      "sourceFilename": "MF Comptition Reminder - Sep 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Micro\\MF Comptition Reminder - Sep 25' 1.0.jpg",
+      "sourceSha256": "88b01c2a6ff2306d0475e086ca0615cec4d2842508c6203aad20f8ccead0539a",
+      "sourceBytes": 584804,
+      "nativeDimensions": [
+        1416,
+        1416
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Microfinance September engagement competition reminder",
+      "section": "September",
+      "relatedGroup": "September microfinance competition",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/91-artwork.webp",
+      "webDimensions": [
+        1416,
+        1416
+      ],
+      "webBytes": 771780,
+      "webSha256": "6e7141bf607bf57f4c55b6609a369565b1f90856231e7af845232521496ab327",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 21
+    },
+    {
+      "sourceOrder": 92,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 12,
+      "sourceFilename": "Mabile Tax Post - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\E-Payment\\Mabile Tax Post - Aug 25' 1.0.jpg",
+      "sourceSha256": "0965d7d63309ece634c1a601b8a329ee9a1c6be881e9f2c9e678cfa3f05f7872",
+      "sourceBytes": 462949,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "E-payment service promotion: mobile phone tax collection on POS",
+      "section": "August",
+      "relatedGroup": "August e-payment and Aman Accept",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/92-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 633244,
+      "webSha256": "32ba1219beb1dd65f80a3bfb39d366a6c2cf12967cb7f430942ffc875d4f3742",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 32
+    },
+    {
+      "sourceOrder": 93,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 13,
+      "sourceFilename": "Dentist Accept Annoncment - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\E-Payment\\Accept\\Dentist Accept Annoncment - Aug 25' 1.0.jpg",
+      "sourceSha256": "5699c384d346c7fc903e0b35e077c210665daf714cc58bd61901cae4da189e50",
+      "sourceBytes": 687754,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Aman Accept: dental clinic payment promotion",
+      "section": "August",
+      "relatedGroup": "August e-payment and Aman Accept",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/93-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1024056,
+      "webSha256": "abdf52ee1cea07dc4c66047d9f0fa81b81c4d66cc624831cc48e02986351ac13",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 33
+    },
+    {
+      "sourceOrder": 94,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 14,
+      "sourceFilename": "Cosmetic Accept Annoncment - Aug 25' 1.0.jpg",
+      "sourcePath": "E:\\Aman\\Online\\E-Payment\\Accept\\Cosmetic Accept Annoncment - Aug 25' 1.0.jpg",
+      "sourceSha256": "9682469dc6f4c4acd329c3f99465a6145e07152380d733f069a1447ffbc61da4",
+      "sourceBytes": 803496,
+      "nativeDimensions": [
+        1080,
+        1080
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Aman Accept: cosmetic clinic payment promotion",
+      "section": "August",
+      "relatedGroup": "August e-payment and Aman Accept",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/94-artwork.webp",
+      "webDimensions": [
+        1080,
+        1080
+      ],
+      "webBytes": 1129730,
+      "webSha256": "17fb904890f940aed396ce51676d404506c160443e5f0c24f1c16af9dcfe099d",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 34
+    },
+    {
+      "sourceOrder": 95,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 15,
+      "sourceFilename": "Hijri New Year - Jun 25' 1.0-01.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Greetings\\Hijri New Year - Jun 25' 1.0-01.jpg",
+      "sourceSha256": "81d404420b1538dfc385e1cf7ed6ce1921133574fc922bac5ad6d81464ed5fea",
+      "sourceBytes": 2561497,
+      "nativeDimensions": [
+        4500,
+        4500
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Hijri New Year 1447 greeting: calligraphy, crescent and camel caravan",
+      "section": "June",
+      "relatedGroup": "Seasonal brand greetings",
+      "year": 2025,
+      "dateEvidence": "filename month; exact day unconfirmed",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/95-artwork.webp",
+      "webDimensions": [
+        1800,
+        1800
+      ],
+      "webBytes": 876128,
+      "webSha256": "8980b20b5153b165c57bed7531a580c25b106e1104d6038b86acc900140489fe",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 39
+    },
+    {
+      "sourceOrder": 96,
+      "sourceBatch": 2,
+      "batchAttachmentOrder": 16,
+      "sourceFilename": "المولد النبوي - Aug 25' 1.4-01.jpg",
+      "sourcePath": "E:\\Aman\\Online\\Greetings\\المولد النبوي - Aug 25' 1.4-01.jpg",
+      "sourceSha256": "a887aebfc3fc79fc067be93e6443dc39f3e091437fd5bc4ccabfab573d3bf368",
+      "sourceBytes": 1608558,
+      "nativeDimensions": [
+        4500,
+        4500
+      ],
+      "sourceColourProfile": "sRGB IEC61966-2.1",
+      "colourManagedToSrgb": false,
+      "format": "Square post",
+      "draftCaption": "Mawlid Al Nabi greeting: orange and turquoise calligraphy",
+      "section": "August",
+      "relatedGroup": "Seasonal brand greetings",
+      "year": 2025,
+      "dateEvidence": "filename production month August 2025; event date not inferred",
+      "crop": null,
+      "preparedPath": ".portfolio-data/aman-review/web-assets/96-artwork.webp",
+      "webDimensions": [
+        1800,
+        1800
+      ],
+      "webBytes": 210566,
+      "webSha256": "cdffebb3ef713a0a44fe23106a6366c82a25dad36256ebfa4d232e71ab603a84",
+      "losslessPreparedPixelsVerified": true,
+      "proposedGalleryOrder": 35
+    }
+  ],
+  "visualReview": {
+    "reviewedOn": "2026-12-14",
+    "method": "First batch: 80 supplied designs reviewed in four contact sheets and attachments. Second batch: all 16 additions reviewed in one numbered contact sheet and attachments.",
+    "sheets": [
+      ".portfolio-data/aman-review/contact-sheet-1.jpg",
+      ".portfolio-data/aman-review/contact-sheet-2.jpg",
+      ".portfolio-data/aman-review/contact-sheet-3.jpg",
+      ".portfolio-data/aman-review/contact-sheet-4.jpg",
+      ".portfolio-data/aman-review/contact-sheet-additions-81-96.jpg"
+    ],
+    "result": "All 96 complete designs retained whole, no byte-identical duplicates. New campaigns and month groupings reviewed. POS confirmed December 2025 by owner correction. Original 80 relative order unchanged.",
+    "reviewedSourceCount": 96
+  },
+  "projectTitle": "Aman Holding: Social Media Calendar 2025",
+  "cover": {
+    "status": "draft-awaiting-owner-instructions",
+    "title": "Aman Holding: Social Media Calendar 2025",
+    "path": ".portfolio-data/aman-review/aman-social-media-calendar-2025-cover-draft-v5.png",
+    "webPath": ".portfolio-data/aman-review/aman-social-media-calendar-2025-cover-draft-v5.webp",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "sha256": "92489529d4f6589700f184efa7caeac1868b9b2811bf019cf62b0e34897b18a7",
+    "webSha256": "de79da4bb656441ae6136a229004b9a23b430f907d6c3a5d14a9d6bea136dcde",
+    "generationMode": "Built-in image_gen for background cleanup only; exact supplied PNG inserted with deterministic alpha compositing.",
+    "prompt": ".portfolio-data/aman-review/cover-prompt-v1.txt",
+    "logoCorrectionPrompt": ".portfolio-data/aman-review/cover-prompt-v2.txt",
+    "referenceSourceOrders": [
+      81,
+      4,
+      31
+    ],
+    "logoSource": {
+      "source": "E:\\Aman\\Aman Logo A-02.png",
+      "nativeDimensions": [
+        4500,
+        1728
+      ],
+      "mode": "RGBA",
+      "sha256": "52553d44089c92f7add07e610c5ad8286f19b2910a6db96d705812a00efa9c28"
+    },
+    "review": "The owner flagged altered logo geometry in previous generated covers. Draft v5 inserts the actual supplied white PNG with one uniform scale factor. Background reconstruction is restricted to the old logo area; all other saved PNG pixels match draft v4 exactly. No other cover content, gallery artwork or order changed.",
+    "publicAssetCreated": false,
+    "version": 5,
+    "editPrompt": ".portfolio-data/aman-review/cover-prompt-v5-background-cleanup.txt",
+    "previousDraft": ".portfolio-data/aman-review/aman-social-media-calendar-2025-cover-draft-v4.png",
+    "featuredArtwork": {
+      "sourceOrder": 81,
+      "filename": "POS-Launch-2.jpg",
+      "yearMonth": "2025-12",
+      "dateEvidence": "Owner corrected their initial answer to December 2025."
+    },
+    "cleanupArtifact": ".portfolio-data/aman-review/background-cleanup-v5.png",
+    "compositionScript": "../compose-aman-exact-logo.ps1",
+    "pixelVerification": {
+      "outsideLogoRegionChangedPixels": 0,
+      "changedPixels": 42323,
+      "changedBounds": [
+        104,
+        243,
+        429,
+        386
+      ],
+      "allowedLogoRegion": [
+        100,
+        240,
+        440,
+        390
+      ],
+      "logoPlacement": [
+        104.5,
+        251.1,
+        325,
+        124.8
+      ],
+      "logoSourceDimensions": [
+        4500,
+        1728
+      ],
+      "outputDimensions": [
+        1672,
+        941
+      ],
+      "sourceCoverSha256": "77e3619ea0b5c217a4ab44a1768d3ee23ceef11bedee99127b60f3aac4e0146c",
+      "logoSourceSha256": "52553d44089c92f7add07e610c5ad8286f19b2910a6db96d705812a00efa9c28",
+      "outputSha256": "92489529d4f6589700f184efa7caeac1868b9b2811bf019cf62b0e34897b18a7",
+      "method": "Original PNG inserted by alpha compositing with uniform scale; image_gen used only to reconstruct background under old logo. Every pixel outside the bounded logo region is unchanged from draft v4."
+    },
+    "pixelVerificationFile": ".portfolio-data/aman-review/exact-logo-v5-proof.json",
+    "logoPolicy": "Use the original Aman Logo A-02.png raster asset with uniform scaling only. Do not redraw or regenerate its letterforms, proportions, colour or triangle."
+  },
+  "gallerySourceOrder": [
+    1,
+    2,
+    3,
+    81,
+    87,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    88,
+    89,
+    11,
+    12,
+    13,
+    14,
+    15,
+    90,
+    91,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    92,
+    93,
+    94,
+    96,
+    26,
+    27,
+    28,
+    95,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    84,
+    85,
+    86,
+    55,
+    56,
+    57,
+    58,
+    59,
+    82,
+    83,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80
+  ],
+  "receivedBatches": [
+    {
+      "batch": 1,
+      "count": 80,
+      "sourceIds": [
+        1,
+        80
+      ]
+    },
+    {
+      "batch": 2,
+      "count": 16,
+      "sourceIds": [
+        81,
+        96
+      ]
+    }
+  ],
+  "presentation": {
+    "title": "Aman Holding: Social Media Calendar 2025",
+    "sourceCount": 96,
+    "chapterCount": 12,
+    "assetDirectory": "portfolio/site/assets/projects/aman-holding-social-media-2025",
+    "coverSha256": "de79da4bb656441ae6136a229004b9a23b430f907d6c3a5d14a9d6bea136dcde",
+    "status": "published",
+    "verificationReport": ".portfolio-data/aman-review/presentation-verification.json",
+    "coverUnchanged": true,
+    "publicUrl": "https://hboghdady.com/project.html?id=aman-holding-social-media-2025"
+  }
+}

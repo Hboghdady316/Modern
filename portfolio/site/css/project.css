@@ -24,7 +24,7 @@
 .project-section-nav { display: flex; flex-wrap: wrap; gap: .5rem; padding: .9rem 0; border-block: 1px solid var(--line); margin-block: 1rem 1.6rem; }
 .project-section-nav .project-action { background: #111527; }
 .project-detail { display: grid; gap: 1.25rem; margin-block: 1rem clamp(2rem, 5vw, 5rem); }
-.project-panel { scroll-margin-top: 1rem; padding: clamp(1.1rem, 3vw, 2.1rem); border: 1px solid #a78bfa40; border-radius: 1.15rem; background: #111527ee; }
+.project-panel { scroll-margin-top: 6rem; padding: clamp(1.1rem, 3vw, 2.1rem); border: 1px solid #a78bfa40; border-radius: 1.15rem; background: #111527ee; }
 .project-panel h2 { font-size: clamp(1.45rem, 3vw, 2rem); line-height: 1.25; margin-bottom: 1.1rem; }
 .project-panel video { display: block; width: 100%; max-height: 70vh; background: #050711; border-radius: .8rem; }
 .project-gallery, .project-facts-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,16rem),1fr)); gap: 1rem; }

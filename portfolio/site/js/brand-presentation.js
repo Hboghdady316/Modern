@@ -11,7 +11,7 @@ export function renderBrandPresentation(project, { section, make, artwork }) {
         panel.style.setProperty('--brand-palette-count', Math.max(1, Math.min(8, book.palette.length)));
     };
     const picture = index => artwork(project.galleryImages[index], `${project.client || project.title} / ${book.captions[index]}`);
-    const introduction = section('project-brand', 'The identity');
+    const introduction = section('project-brand', book.sectionTitle?.trim() || 'The identity');
     decorate(introduction);
     const intro = make('div', 'flavour-intro');
     const copy = make('div', 'flavour-intro-copy');
@@ -32,7 +32,8 @@ export function renderBrandPresentation(project, { section, make, artwork }) {
                 item.append(swatch, make('strong', '', colour.name), make('span', '', colour.colour.toUpperCase()));
                 colours.append(item);
             }
-            panel.append(colours, make('p', 'flavour-copy', `Typeface: ${book.typeface}`));
+            panel.append(colours);
+            if (book.typeface?.trim()) panel.append(make('p', 'flavour-copy', `Typeface: ${book.typeface}`));
         }
         const grid = make('div', `brand-artwork-grid brand-layout-${chapter.layout}`);
         for (const index of chapter.imageIndexes) {

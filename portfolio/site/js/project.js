@@ -1,7 +1,7 @@
 import { markProjectTransition } from './transition-elements.js';
 import { createProjectGalleryViewer } from './project-gallery-viewer.js';
 import { renderFlavourPresentation } from './flavour-presentation.js';
-import { renderBrandPresentation } from './brand-presentation.js?v=0a691836a68a';
+import { renderBrandPresentation } from './brand-presentation.js?v=32cedd552eee';
 import { renderProjectVideos } from './project-videos.js?v=04e760da98ac';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';

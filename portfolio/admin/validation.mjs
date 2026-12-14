@@ -1,5 +1,6 @@
 import { homeSections } from '../site/js/home-layout.js';
 const ids = ['social-media', 'logos-branding', 'outdoors', 'printings', 'magazines-catalogues', 'videos'];
+const maxGalleryImages = 120;
 function fail(message) { throw new Error(message); }
 function string(value, label, max = 2000, required = false) {
     if (typeof value !== 'string' || value.length > max || (required && !value.trim()))
@@ -137,7 +138,7 @@ export function validateContent(input) {
             }
             for (const key of ['galleryImages','processImages']) {
                 if (project[key] === undefined) continue;
-                list(project[key], key, key === 'galleryImages' ? 60 : 30);
+                list(project[key], key, key === 'galleryImages' ? maxGalleryImages : 30);
                 project[key].forEach(value => url(value, key, 'image'));
             }
             if (project.brandBook !== undefined) {
@@ -145,7 +146,8 @@ export function validateContent(input) {
                 if (!book || typeof book !== 'object' || Array.isArray(book)) fail('Invalid brand presentation.');
                 string(book.headline, 'Brand headline', 300, true);
                 string(book.introduction, 'Brand introduction', 2000, true);
-                string(book.typeface, 'Brand typeface', 200, true);
+                if (book.typeface !== undefined) string(book.typeface, 'Brand typeface', 200);
+                if (book.sectionTitle !== undefined) string(book.sectionTitle, 'Presentation section title', 200);
                 if (book.theme !== undefined) {
                     if (!book.theme || typeof book.theme !== 'object' || Array.isArray(book.theme)) fail('Invalid brand theme.');
                     for (const [key, value] of Object.entries(book.theme)) {
@@ -157,7 +159,7 @@ export function validateContent(input) {
                     if (!Number.isInteger(value) || value < 0 || value >= (project.galleryImages?.length || 0)) fail('Brand artwork must reference a gallery image.');
                 };
                 imageIndex(book.masterIndex);
-                strings(book.captions, 'Brand artwork captions', 60);
+                strings(book.captions, 'Brand artwork captions', maxGalleryImages);
                 if (book.captions.length !== project.galleryImages.length) fail('Provide a caption for every brand image.');
                 list(book.palette, 'Brand palette', 8);
                 for (const colour of book.palette) {
@@ -171,7 +173,7 @@ export function validateContent(input) {
                     string(chapter.description, 'Brand chapter description', 2000);
                     if (!['grid', 'wide', 'logos'].includes(chapter.layout)) fail('Invalid brand chapter layout.');
                     if (chapter.palette !== undefined) bool(chapter.palette, 'Brand chapter palette');
-                    list(chapter.imageIndexes, 'Brand chapter images', 60);
+                    list(chapter.imageIndexes, 'Brand chapter images', maxGalleryImages);
                     chapter.imageIndexes.forEach(imageIndex);
                 }
             }
