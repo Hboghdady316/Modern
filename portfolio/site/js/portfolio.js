@@ -4,6 +4,7 @@ import { siteContent, previewLink } from "./site-content.js";
 import { portfolioCategories } from "./portfolio-data.js";
 import { styleSelects } from './select-menu.js';
 import { populateSort, sortProjects, saveCollectionState } from './project-sorting.js';
+import { bindCollectionView } from './collection-view.js';
 
 const artworkSource = (value = '') => value.replace(/^(?:\.\.\/)?assets\//, '../assets/') || '../assets/placeholder.svg';
 
@@ -46,6 +47,7 @@ search.value = params.get('q') || '';
 populateSort(sort, params.get('sort'));
 document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
 styleSelects();
+bindCollectionView(list, { defaultView: 'list' });
 
 function openArtwork(project) {
   const image = document.getElementById("artwork-image");

@@ -2,6 +2,7 @@ import { styleSelects } from "./select-menu.js";
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { ordered, element, card } from './work-cards.js';
 import { populateSort, sortProjects, saveCollectionState } from './project-sorting.js';
+import { bindCollectionView } from './collection-view.js';
 
 const page = document.body.dataset.portfolioPage;
 if (isPreview) {
@@ -29,6 +30,7 @@ if (page === 'work') {
     const galaxy = document.getElementById('galaxy-link');
     galaxy.hidden = !siteContent.categories.some(category => category.visible !== false) || siteContent.settings.sections.projects === false;
     styleSelects();
+    bindCollectionView(grid, { count: document.getElementById('work-count') });
     filter.addEventListener('change', render);
     sort.addEventListener('change', render);
     search.addEventListener('input', render);
