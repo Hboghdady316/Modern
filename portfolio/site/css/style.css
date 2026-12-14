@@ -589,7 +589,7 @@ body:has(.category-dialog[open]) { overflow:hidden; }
 .work-page p, #about-extras p { margin-block: .75rem; }
 .work-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%, 16rem),1fr)); gap:1rem; margin-block:1.5rem; }
 .work-card { padding:1rem; border:1px solid #40435d; background:#15182a; border-radius:1rem; }
-.work-card img { display:block; width:100%; height:auto; aspect-ratio:4/3; object-fit:cover; border-radius:.5rem; }
+.work-card img { display:block; width:100%; height:auto; aspect-ratio:16/9; object-fit:contain; background:#0b1021; border-radius:.5rem; }
 .work-card h2 { font-size:1.2rem; margin-block:.5rem; }
 .work-page a, .work-card a, #featured-work ~ a, .contact-form a { color:#8eeaff; text-decoration:underline; text-underline-offset:.15em; }
 #project-detail h2 { margin-block:1.25rem .5rem; }

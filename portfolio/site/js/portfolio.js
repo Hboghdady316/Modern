@@ -5,6 +5,8 @@ import { portfolioCategories } from "./portfolio-data.js";
 import { styleSelects } from './select-menu.js';
 import { populateSort, sortProjects, saveCollectionState } from './project-sorting.js';
 
+const artworkSource = (value = '') => value.replace(/^(?:\.\.\/)?assets\//, '../assets/') || '../assets/placeholder.svg';
+
 const categoryId = document.body.dataset.category === 'dynamic' ? new URLSearchParams(location.search).get('id') : document.body.dataset.category;
 const category = siteContent.categories.find((item) => item.id === categoryId) || { id: document.body.dataset.category, name: document.querySelector('h1').textContent, visible: false, description: 'This collection is currently unavailable.', formats: [], projects: [] };
 const categoryProjects = category.visible ? category.projects.filter(project => project.visible) : [];
@@ -54,7 +56,7 @@ function openArtwork(project) {
   if (directVideo) video.src = project.videoUrl; else video.removeAttribute('src');
   videoLink.hidden = !project.videoUrl || !!directVideo;
   if (project.videoUrl) videoLink.href = project.videoUrl;
-  image.src = project.image || '../assets/placeholder.svg';
+  image.src = artworkSource(project.image);
   image.onerror = () => { image.onerror = null; image.src = '../assets/placeholder.svg'; };
   image.alt = project.alt || (project.placeholder ? `Layout preview for ${project.title}; original artwork to come` : project.title);
   document.getElementById("artwork-title").textContent = project.title;
@@ -81,7 +83,7 @@ function renderProjects() {
     row.querySelector(".platform").textContent = project.platform;
     row.querySelector(".format").textContent = project.format;
     const image = row.querySelector("img");
-    image.src = project.image || '../assets/placeholder.svg';
+    image.src = artworkSource(project.image);
     image.onerror = () => { image.onerror = null; image.src = '../assets/placeholder.svg'; };
     image.alt = project.alt || (project.placeholder ? `Placeholder composition for ${project.title}` : project.title);
     const link = row.querySelector(".view-button");

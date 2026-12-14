@@ -55,8 +55,7 @@
 .project-row { display: grid; grid-template-columns: 230px minmax(0, 1fr) 185px; gap: 28px; padding: 26px; margin-bottom: 20px; border: 1px solid var(--line); border-radius: 16px; background: rgba(255, 255, 255, .055); backdrop-filter: blur(10px); transition: border-color .2s; }
 .project-row:hover { border-color: rgba(192, 132, 252, .55); }
 .project-thumb { padding: 0; border: 1px solid var(--line); border-radius: 10px; background: #1a102b; align-self: start; overflow: hidden; }
-.project-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; transition: transform .3s; }
-.project-thumb:hover img { transform: scale(1.035); }
+.project-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; }
 .project-row h3 { font-family: var(--font-sora); font-size: 22px; line-height: 1.4; font-weight: 600; margin: 12px 0; }
 .project-row p { font-size: 14px; line-height: 1.8; color: var(--muted); }
 .project-row .eyebrow { font-size: 9px; color: #c084fc; letter-spacing: 1.5px; }
