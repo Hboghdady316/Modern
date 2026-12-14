@@ -30,7 +30,7 @@ if (page === 'work') {
     const galaxy = document.getElementById('galaxy-link');
     galaxy.hidden = !siteContent.categories.some(category => category.visible !== false) || siteContent.settings.sections.projects === false;
     styleSelects();
-    bindCollectionView(grid, { count: document.getElementById('work-count') });
+    bindCollectionView(grid);
     filter.addEventListener('change', render);
     sort.addEventListener('change', render);
     search.addEventListener('input', render);

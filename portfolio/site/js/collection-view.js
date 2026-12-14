@@ -5,9 +5,7 @@ const viewIcons = {
     list: '<path d="M9 5h12M9 12h12M9 19h12"/><path d="M3 5h1M3 12h1M3 19h1"/>',
 };
 
-export function bindCollectionView(container, { defaultView = 'grid', count } = {}) {
-    const bar = document.createElement('div');
-    bar.className = 'collection-display';
+export function bindCollectionView(container, { defaultView = 'grid' } = {}) {
     const controls = document.createElement('div');
     controls.className = 'collection-view';
     controls.setAttribute('role', 'group');
@@ -16,14 +14,14 @@ export function bindCollectionView(container, { defaultView = 'grid', count } = 
         const button = document.createElement('button');
         button.type = 'button';
         button.dataset.view = view;
+        button.setAttribute('aria-label', label);
+        button.title = label;
         button.setAttribute('aria-controls', container.id);
-        button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${viewIcons[view]}</svg><span>${label}</span>`;
+        button.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${viewIcons[view]}</svg>`;
         button.addEventListener('click', () => setView(view, true));
         controls.append(button);
     }
-    if (count) bar.append(count);
-    bar.append(controls);
-    container.before(bar);
+    container.parentElement.querySelector('.collection-controls').append(controls);
 
     function setView(view, save = false) {
         container.dataset.view = view;

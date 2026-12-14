@@ -1,16 +1,18 @@
-.collection-controls { flex-direction: row; flex-wrap: wrap; align-items: end; justify-content: start; gap: 1rem; margin-bottom: 1.5rem; }
-.collection-controls .filters { flex: 1 1 100%; }
-.collection-controls .collection-field { display: grid; gap: .4rem; min-width: 0; flex: 1 1 12rem; font-size: .9rem; color: #c0c4d8; }
+.collection-controls { display: flex; flex-direction: row; flex-wrap: nowrap; align-items: end; justify-content: start; gap: .75rem; margin-bottom: 1.25rem; }
+.collection-controls .filters { flex: 0 1 auto; min-width: 0; flex-wrap: nowrap; overflow-x: auto; padding: 2px; }
+.collection-controls .filters button { flex: none; white-space: nowrap; }
+.collection-controls .collection-field { display: grid; gap: .4rem; min-width: 0; flex: 0 0 10.5rem; font-size: .9rem; color: #c0c4d8; }
 .collection-controls .collection-field > .galaxy-select-label { font-size: .9rem; }
-.collection-controls .collection-field:has(input) { flex: 2 1 16rem; }
+.collection-controls .collection-field:has(input) { flex: 1 1 12rem; }
+.collection-controls .galaxy-select-trigger { gap: .5rem; }
+.collection-controls .galaxy-select-trigger span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.collection-controls .project-action { flex: none; min-height: 44px; padding-inline: .8rem; white-space: nowrap; }
 .collection-controls .collection-field input { box-sizing: border-box; width: 100%; min-width: 0; min-height: 44px; padding: .55rem .8rem; border: 1px solid #8e77bc; border-radius: .65rem; background: #15152a; font: inherit; color: #f2ebff; }
 .collection-controls .collection-field input::placeholder { color: #c0c4d8; }
 .collection-controls input:focus-visible { outline: 2px solid #9cecff; outline-offset: 2px; }
 .collection-count { color: #c0c4d8; margin: 0 0 1rem; font-size: .95rem; }
-.collection-display { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .8rem; margin-bottom: 1rem; }
-.collection-display .collection-count { margin: 0; }
-.collection-view { display: inline-flex; flex-wrap: wrap; gap: .3rem; margin-left: auto; padding: .25rem; border: 1px solid #5b5274; border-radius: .8rem; background: #111529; }
-.collection-view button { display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 44px; padding: .5rem .75rem; border: 1px solid transparent; border-radius: .55rem; background: transparent; font: inherit; font-size: .9rem; color: #c0c4d8; cursor: pointer; }
+.collection-view { display: inline-flex; flex: none; gap: .25rem; }
+.collection-view button { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: .55rem; background: transparent; color: #c0c4d8; cursor: pointer; }
 .collection-view svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
 .collection-view button[aria-pressed="true"] { border-color: #67e8f9; background: #123445; color: #bcf6ff; }
 .collection-view button:hover { color: #fff; background: #29233c; }
@@ -27,13 +29,24 @@
 [data-category] #project-list[data-view="grid"] .index { display: none; }
 [data-category] #project-list[data-view="grid"] .project-row h3 { font-size: 1.25rem; }
 [data-category] #project-list[data-view="grid"] .project-row .description { font-size: .95rem; }
-@media (max-width: 640px) {
-    .collection-controls { display: grid; grid-template-columns: minmax(0, 1fr); align-items: stretch; }
+@media (min-width: 901px) and (max-width: 1100px) {
+    .collection-controls .collection-field { flex-basis: 9rem; }
+    .collection-controls .collection-field:has(input) { flex-basis: 10rem; }
+}
+@media (max-width: 900px) {
+    .collection-controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; }
     .collection-controls .collection-field { width: 100%; }
-    .collection-controls .project-action { justify-self: start; }
-    .collection-view { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); width: 100%; }
-    .collection-view button { gap: .35rem; padding: .45rem .4rem; font-size: .82rem; }
-    .collection-view svg { width: 1rem; height: 1rem; }
+    .work-controls .collection-field:nth-child(1) { grid-column: 1; grid-row: 1; }
+    .work-controls .collection-field:nth-child(2) { grid-column: 2; grid-row: 1; }
+    .work-controls .collection-field:has(input) { grid-column: 1 / -1; grid-row: 2; }
+    .work-controls .project-action { grid-column: 1; grid-row: 3; justify-self: start; }
+    .work-controls .collection-view { grid-column: 2; grid-row: 3; justify-self: end; }
+    .collection-tools .filters { grid-column: 1 / -1; grid-row: 1; }
+    .collection-tools .collection-field:not(:has(input)) { grid-column: 1; grid-row: 2; }
+    .collection-tools .collection-view { grid-column: 2; grid-row: 2; justify-self: end; }
+    .collection-tools .collection-field:has(input) { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-width: 640px) {
     .work-grid[data-view="list"] .work-card { padding: .8rem; }
     .work-grid[data-view="list"] .work-card > a { grid-template-columns: clamp(4rem, 22vw, 8rem) minmax(0, 1fr); gap: .3rem .8rem; }
     .work-grid[data-view="list"] .work-card h2 { font-size: 1rem; }
