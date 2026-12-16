@@ -1,0 +1,780 @@
+{
+  "status": "publication-authorized-and-verified",
+  "publicationAuthorized": true,
+  "ownerAuthorization": "المسودة مظبوطة تقدر ترفعها على الويبسايت",
+  "url": "https://hboghdady.com/project.html?id=aman-outdoor-campaigns",
+  "publishedAt": "2026-12-16T22:25:36.483Z",
+  "scope": "Files present in the owner-supplied Drive archives; earlier absent Samsung Poly Mega references excluded by owner instruction.",
+  "sourceFileCount": 31,
+  "distinctOriginalImageCount": 24,
+  "originalVideoCount": 5,
+  "sourceByteIdenticalDuplicateImagePairs": 2,
+  "staticOriginalArtworkMockups": 23,
+  "liveMotionMockups": 5,
+  "galleryItemsIncludingCover": 25,
+  "campaigns": [
+    "Summer 2025",
+    "Aman 10th Anniversary 26'"
+  ],
+  "originalMediaIntegrity": [
+    {
+      "sourceId": "AOUT-001",
+      "sha256": "972c0fbcf5a7799a1099c72067ff897dbcbf589916ce9cea3f6f614ba64480ab"
+    },
+    {
+      "sourceId": "AOUT-002",
+      "sha256": "8515ab84b99f8efda5917d3b6937e765ef8b975ff9c25436c58cf5218cdc280e"
+    },
+    {
+      "sourceId": "AOUT-003",
+      "sha256": "a8be0d5a4ae85e282c55e40e36f7e6ed203e7ba9d643079029b71bdb5e83d852"
+    },
+    {
+      "sourceId": "AOUT-004",
+      "sha256": "02cb9f91b7761bc82528d9da13d5ff6b73730ef805de7e7f91c10ce008364db8"
+    },
+    {
+      "sourceId": "AOUT-005",
+      "sha256": "f66762db2b8ae60aa20047e22c7761673858e502c0c0ce12f5df476df64778a0"
+    },
+    {
+      "sourceId": "AOUT-006",
+      "sha256": "5b45354608dd74c6b76b6fc27f83845f3c9b8a75197379089876633664e67de9"
+    },
+    {
+      "sourceId": "AOUT-007",
+      "sha256": "7a5fa790a9c34d24efecbe43e677892b6cbadeb0da42e64185806c1786d3e4a1"
+    },
+    {
+      "sourceId": "AOUT-008",
+      "sha256": "1089b2100cc81724bbf9c311c895ffa9f1cb2595c11d59de0fa2494b976e0a30"
+    },
+    {
+      "sourceId": "AOUT-009",
+      "sha256": "484603b4458ea33eb228e153cfc380ed93f05cb144db7c6346fa7c789e0250ae"
+    },
+    {
+      "sourceId": "AOUT-010",
+      "sha256": "bf9ac37759accf68ee7f3fbe18dca6e91619eca2095b58d2e2611c7833a38a23"
+    },
+    {
+      "sourceId": "AOUT-011",
+      "sha256": "ee1bd7f3beb147866f4ba44ff6a692c1c0c63c48a7484dfd94e02f46281493c4"
+    },
+    {
+      "sourceId": "AOUT-012",
+      "sha256": "58a7b9b18289d16a1d240d74c5a4153f6cc0b39eecff738712f2878a34ce42c2"
+    },
+    {
+      "sourceId": "AOUT-013",
+      "sha256": "7b697d3893058ed51dbf80addb92df347507f1a8f1b3b37dc48ae365f5a34562"
+    },
+    {
+      "sourceId": "AOUT-014",
+      "sha256": "b8516c4adb14ec62a2c9d4d600ad08a0382e631ee966b91de794cbd24173e1f0"
+    },
+    {
+      "sourceId": "AOUT-015",
+      "sha256": "b8516c4adb14ec62a2c9d4d600ad08a0382e631ee966b91de794cbd24173e1f0"
+    },
+    {
+      "sourceId": "AOUT-016",
+      "sha256": "d75879d3f2a1e398d13e3ad1e36e399ea08837b02d058df37fe4bec510550aa7"
+    },
+    {
+      "sourceId": "AOUT-017",
+      "sha256": "d75879d3f2a1e398d13e3ad1e36e399ea08837b02d058df37fe4bec510550aa7"
+    },
+    {
+      "sourceId": "AOUT-018",
+      "sha256": "6d13f76b3e08cecd5b0381847a5c9eb807c07b30b8c4eaa0f39b5472f3b43063"
+    },
+    {
+      "sourceId": "AOUT-019",
+      "sha256": "a08be22c8499b161765f6b28d7b0b30c82230f8cab747663d5854a188c290e3c"
+    },
+    {
+      "sourceId": "AOUT-023",
+      "sha256": "3c986199c121a33babd6009dd554ec69fbefa5d4957f861086410be3d387dd18"
+    },
+    {
+      "sourceId": "AOUT-024",
+      "sha256": "c9cf87666c79ec623febb48fd405d1b153b79aff6b9bab9661742908af77a49c"
+    },
+    {
+      "sourceId": "AOUT-025",
+      "sha256": "a3ff0b8a0aa621c574acd6f5fe5fac0183d091332ad5e7bcbac9383be9d8a189"
+    },
+    {
+      "sourceId": "AOUT-026",
+      "sha256": "f922352a456b43ca843db6598456a4935c3750e13aff33625bfee7dd19db6f7a"
+    },
+    {
+      "sourceId": "AOUT-027",
+      "sha256": "1e6292125b5a80bb3e2314dee740315374d7a9c70ca14e12cc4f77055c78583a"
+    },
+    {
+      "sourceId": "AOUT-028",
+      "sha256": "00775cd97b3feb884951f2a8d481d9f0c6e517933f8683020b5d9b7d2e9cc80a"
+    },
+    {
+      "sourceId": "AOUT-029",
+      "sha256": "dc4b4b7f4ffa8fc3b692d24ba5a4e1c483e71d74970cd2375b53cd5b7b1e0aab"
+    },
+    {
+      "sourceId": "AOUT-030",
+      "sha256": "1ba0717a4332ac944cd4772770ace77e8f2f86461f4e3159e41e52d98d2eb040"
+    },
+    {
+      "sourceId": "AOUT-031",
+      "sha256": "7156829a882fd314a97eb0c8e906b34595aa2e499d929c13cdb4c9cc32f27c7b"
+    },
+    {
+      "sourceId": "AOUT-032",
+      "sha256": "d4a0b148a33943a08ff5a235472b57521c7f4f3ffbc2afbf44d57053d727bccd"
+    },
+    {
+      "sourceId": "AOUT-033",
+      "sha256": "2c44e09c73e28d60806ff9deb9a32c3db247661f591d0d4b407738070e1e7a6a"
+    },
+    {
+      "sourceId": "AOUT-034",
+      "sha256": "50c9b7598417791aa2be16ea5ed01ce84fe7104699a4822d5429407dee621fbc"
+    }
+  ],
+  "validation": {
+    "campaigns": 2,
+    "formatSections": 6,
+    "mediaReferences": 31,
+    "galleryItems": 25,
+    "staticOriginalArtworkMockups": 23,
+    "allImageAssetsDecoded": true,
+    "liveMotionMockupsPlayed": [
+      "AOUT-030",
+      "AOUT-031",
+      "AOUT-032",
+      "AOUT-033",
+      "AOUT-034"
+    ],
+    "masterHashesUnchanged": true,
+    "nativeVideoDimensionsVerified": true,
+    "artworkModeNativeAspectRatios": true,
+    "desktopGalleryNextPreviousKeyboardClose": true,
+    "mobileTouchSwipe": true,
+    "fullscreen": true,
+    "viewportsWithoutHorizontalOverflow": [
+      1440,
+      768,
+      390,
+      320
+    ],
+    "originalPhotoUnchanged": true,
+    "javascriptErrors": [],
+    "publicationAuthorized": true,
+    "existingProjectRegressions": [
+      "Novencci",
+      "Creamy Dip",
+      "YUKIDAMA"
+    ],
+    "workAndOutdoorsDiscoverable": true,
+    "originalImageReferencesStillMissing": 0,
+    "remainingStaticMockups": 0,
+    "testedVersion": "native-publication-candidate",
+    "adminTestsPassed": 13
+  },
+  "project": {
+    "id": "aman-outdoor-campaigns",
+    "title": "Aman: Outdoor Campaigns",
+    "client": "Aman",
+    "year": "2025–26",
+    "visible": true,
+    "placeholder": false,
+    "categoryId": "outdoors",
+    "format": "Outdoor campaigns",
+    "platform": "Billboards, flags, metro walls & digital screens",
+    "description": "Outdoor advertising and motion for Aman, across Summer 2025 and Aman 10th Anniversary 26'. Product-led designs adapt to billboards, flags, metro Poly Megas, ticket-window branding and outdoor digital displays.",
+    "image": "assets/projects/aman-outdoor-campaigns/cover.png",
+    "alt": "Aman: Outdoor Campaigns — dedicated landscape portfolio cover",
+    "galleryImages": [
+      "assets/projects/aman-outdoor-campaigns/cover.png",
+      "assets/projects/aman-outdoor-campaigns/aout-001.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-002.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-003.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-004.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-005.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-006.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-007.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-008.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-009.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-010.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-011.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-012.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-013.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-014.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-016.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-018.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-019.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-023.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-024.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-025.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-026.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-027.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-028.webp",
+      "assets/projects/aman-outdoor-campaigns/aout-029.jpeg"
+    ],
+    "videoUrl": "",
+    "objective": "Present Aman’s product-partner and retail-finance messages clearly across large-format print and outdoor motion.",
+    "deliverables": "23 distinct original print-design files, one unchanged ticket-window photograph and five digital-screen video formats. Two exact duplicate source-file pairs are retained in the inventory.",
+    "approach": "Retain the Arabic offer hierarchy, partner identities and complete product imagery; organise by campaign and application.",
+    "aiProcess": "AI-assisted cover and empty installation environments. Original artwork is inserted as image files and motion stays in the supplied MP4s. The ticket-window photograph is unmodified.",
+    "brandBook": {
+      "sectionTitle": "The outdoor campaigns",
+      "headline": "Aman, at the scale of the city.",
+      "introduction": "Two campaigns connected through Aman’s turquoise identity, offer-led Arabic typography and partner-led product compositions.",
+      "masterIndex": 0,
+      "theme": {
+        "background": "#071c2c",
+        "text": "#f7fafb",
+        "heading": "#00b7c7",
+        "copy": "#afc3cd",
+        "border": "#315669"
+      },
+      "palette": [
+        {
+          "name": "Aman turquoise",
+          "colour": "#00b7c7"
+        },
+        {
+          "name": "Deep navy",
+          "colour": "#071c2c"
+        },
+        {
+          "name": "Orange accent",
+          "colour": "#fb6426"
+        },
+        {
+          "name": "White",
+          "colour": "#ffffff"
+        }
+      ],
+      "captions": [
+        "Aman: Outdoor Campaigns — dedicated landscape portfolio cover",
+        "HONOR 400 / Cash-price instalments / Billboard",
+        "تكييفك من أمان وأنت الكسبان / Flag",
+        "أجهزتك المنزلية من أمان وأنت الكسبان / Flag",
+        "موبايلك من أمان وأنت الكسبان / Flag",
+        "أجهزتك المنزلية الصغيرة من أمان وأنت الكسبان / Flag",
+        "شاشتك من أمان وأنت الكسبان / Flag",
+        "هونر من أمان — H 400 Series / Flag",
+        "هونر من أمان — مجموعة موبايلات / Flag",
+        "هونر من أمان — X6b | X5b / Flag",
+        "هونر من أمان — X9C | X8C | X7C / Flag",
+        "سامسونج من أمان — A05S | A06 | A16 / Flag",
+        "سامسونج من أمان — A26 | A36 | A56 5G / Flag",
+        "سامسونج من أمان — S25 Series / Flag",
+        "Aman / Appliance and phone assortment / Poly Mega / Metro wall",
+        "HONOR 400 / Phones and gift bundles / Poly Mega / Metro wall",
+        "HONOR X9C / X8C / X7C / Poly Mega / Metro wall",
+        "HONOR X9C / X8C / X7C / Poly Mega / Metro wall",
+        "Beko / Household appliances / Poly Mega / Metro wall",
+        "Nouval / Household appliances / Poly Mega / Metro wall",
+        "Vivo / Mobile assortment / Poly Mega / Metro wall",
+        "Vivo V70FE / Poly Mega / Metro wall",
+        "Vivo Y31D / Poly Mega / Metro wall",
+        "Vivo Y500 / Poly Mega / Metro wall",
+        "Ticket Window Branding / Aman × Fresh / Original photograph"
+      ],
+      "chapters": [
+        {
+          "title": "Summer 2025 / HONOR 400 / Billboard",
+          "description": "A wide product-led composition for the HONOR 400 series and Aman cash-price instalment offer.",
+          "layout": "wide",
+          "imageIndexes": [
+            1
+          ]
+        },
+        {
+          "title": "Summer 2025 / وأنت الكسبان / Street flags",
+          "description": "Twelve portrait variants extend the offer language across air conditioning, household appliances, small appliances, TVs and mobile partners.",
+          "layout": "grid",
+          "imageIndexes": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ]
+        },
+        {
+          "title": "Summer 2025 / Poly Megas / Metro walls",
+          "description": "Aman assortment and HONOR layouts adapt Summer 2025 to underground metro walls.",
+          "layout": "wide",
+          "imageIndexes": [
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        {
+          "title": "Aman 10th Anniversary 26' / Poly Megas / Partner offers",
+          "description": "Six Beko, Nouval and Vivo versions share the anniversary system through turquoise arcs, orange highlights and the anniversary badge.",
+          "layout": "wide",
+          "imageIndexes": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23
+          ]
+        },
+        {
+          "title": "Aman 10th Anniversary 26' / Ticket Window Branding",
+          "description": "Aman × Fresh branding across a ticket-window frontage in the owner-supplied photograph.",
+          "layout": "wide",
+          "imageIndexes": [
+            24
+          ]
+        }
+      ]
+    },
+    "videos": [
+      {
+        "src": "assets/projects/aman-outdoor-campaigns/aout-030.mp4",
+        "poster": "assets/projects/aman-outdoor-campaigns/aout-030-poster.png",
+        "title": "HONOR / Generic mobiles",
+        "description": "Abd. Monem Riad / 1632 × 384 px / 10 seconds"
+      },
+      {
+        "src": "assets/projects/aman-outdoor-campaigns/aout-031.mp4",
+        "poster": "assets/projects/aman-outdoor-campaigns/aout-031-poster.png",
+        "title": "HONOR / X5C Plus, Play 20, T10",
+        "description": "Nasr City / Abbas Akkad St. / 1920 × 480 px / 10 seconds"
+      },
+      {
+        "src": "assets/projects/aman-outdoor-campaigns/aout-032.mp4",
+        "poster": "assets/projects/aman-outdoor-campaigns/aout-032-poster.png",
+        "title": "Nouval / Generic small household appliances",
+        "description": "Salah Salem / 1344 × 960 px / 10 seconds"
+      },
+      {
+        "src": "assets/projects/aman-outdoor-campaigns/aout-033.mp4",
+        "poster": "assets/projects/aman-outdoor-campaigns/aout-033-poster.png",
+        "title": "Vivo Y500 / 2040×450",
+        "description": "Salah Salem / 2040 × 450 px / 10 seconds"
+      },
+      {
+        "src": "assets/projects/aman-outdoor-campaigns/aout-034.mp4",
+        "poster": "assets/projects/aman-outdoor-campaigns/aout-034-poster.png",
+        "title": "Vivo Y500 / 2400×450",
+        "description": "Salah Salem / 2400 × 450 px / 10 seconds"
+      }
+    ],
+    "outdoorCampaigns": {
+      "version": 1,
+      "introduction": "Two campaigns. One connected visual language. Billboards, street flags, metro walls and outdoor motion.",
+      "scenes": {
+        "billboard": "assets/projects/aman-outdoor-campaigns/static-billboard-scene.png",
+        "flag": "assets/projects/aman-outdoor-campaigns/static-flag-scene.png",
+        "metro": "assets/projects/aman-outdoor-campaigns/static-metro-scene.png",
+        "wide": "assets/projects/aman-outdoor-campaigns/digital-wide-scene.png",
+        "standard": "assets/projects/aman-outdoor-campaigns/digital-standard-scene.png"
+      },
+      "campaigns": [
+        {
+          "id": "summer-2025",
+          "title": "Summer 2025",
+          "introduction": "Summer 2025 pairs the “وأنت الكسبان” message with product-led HONOR creative across a billboard, twelve street flags and metro-wall Poly Megas.",
+          "formats": [
+            {
+              "id": "honor-400",
+              "title": "HONOR 400 / Billboard",
+              "description": "A wide product-led composition for the HONOR 400 series and Aman cash-price instalment offer.",
+              "tag": "1200 × 500 CM",
+              "kind": "static",
+              "artworks": [
+                {
+                  "imageIndex": 1,
+                  "sourceId": "AOUT-001",
+                  "title": "HONOR 400 / Cash-price instalments",
+                  "dimensions": [
+                    2400,
+                    1000
+                  ],
+                  "scene": "billboard",
+                  "printSize": "1200 × 500 cm"
+                }
+              ]
+            },
+            {
+              "id": "wa-enta-el-kasban",
+              "title": "وأنت الكسبان / Street flags",
+              "description": "Twelve portrait variants extend the offer language across air conditioning, household appliances, small appliances, TVs and mobile partners.",
+              "tag": "100 × 200 CM",
+              "kind": "static",
+              "artworks": [
+                {
+                  "imageIndex": 2,
+                  "sourceId": "AOUT-002",
+                  "title": "تكييفك من أمان وأنت الكسبان",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 3,
+                  "sourceId": "AOUT-003",
+                  "title": "أجهزتك المنزلية من أمان وأنت الكسبان",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 4,
+                  "sourceId": "AOUT-004",
+                  "title": "موبايلك من أمان وأنت الكسبان",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 5,
+                  "sourceId": "AOUT-005",
+                  "title": "أجهزتك المنزلية الصغيرة من أمان وأنت الكسبان",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 6,
+                  "sourceId": "AOUT-006",
+                  "title": "شاشتك من أمان وأنت الكسبان",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 7,
+                  "sourceId": "AOUT-007",
+                  "title": "هونر من أمان — H 400 Series",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 8,
+                  "sourceId": "AOUT-008",
+                  "title": "هونر من أمان — مجموعة موبايلات",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 9,
+                  "sourceId": "AOUT-009",
+                  "title": "هونر من أمان — X6b | X5b",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 10,
+                  "sourceId": "AOUT-010",
+                  "title": "هونر من أمان — X9C | X8C | X7C",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 11,
+                  "sourceId": "AOUT-011",
+                  "title": "سامسونج من أمان — A05S | A06 | A16",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 12,
+                  "sourceId": "AOUT-012",
+                  "title": "سامسونج من أمان — A26 | A36 | A56 5G",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                },
+                {
+                  "imageIndex": 13,
+                  "sourceId": "AOUT-013",
+                  "title": "سامسونج من أمان — S25 Series",
+                  "dimensions": [
+                    1200,
+                    2400
+                  ],
+                  "scene": "flag",
+                  "printSize": "100 × 200 cm"
+                }
+              ]
+            },
+            {
+              "id": "metro-poly-megas",
+              "title": "Poly Megas / Metro walls",
+              "description": "Aman assortment and HONOR layouts adapt Summer 2025 to underground metro walls.",
+              "tag": "450 × 150 CM",
+              "kind": "static",
+              "artworks": [
+                {
+                  "imageIndex": 14,
+                  "sourceId": "AOUT-014",
+                  "title": "Aman / Appliance and phone assortment",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 15,
+                  "sourceId": "AOUT-016",
+                  "title": "HONOR 400 / Phones and gift bundles",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 16,
+                  "sourceId": "AOUT-018",
+                  "title": "HONOR X9C / X8C / X7C",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 17,
+                  "sourceId": "AOUT-019",
+                  "title": "HONOR X9C / X8C / X7C",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "aman-10th-anniversary-26",
+          "title": "Aman 10th Anniversary 26'",
+          "introduction": "Aman’s tenth-anniversary campaign brings partner offers into metro walls, ticket-window branding and outdoor motion. Turquoise, navy and orange connect the formats.",
+          "formats": [
+            {
+              "id": "poly-megas",
+              "title": "Poly Megas / Partner offers",
+              "description": "Six Beko, Nouval and Vivo versions share the anniversary system through turquoise arcs, orange highlights and the anniversary badge.",
+              "tag": "450 × 150 CM",
+              "kind": "static",
+              "artworks": [
+                {
+                  "imageIndex": 18,
+                  "sourceId": "AOUT-023",
+                  "title": "Beko / Household appliances",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 19,
+                  "sourceId": "AOUT-024",
+                  "title": "Nouval / Household appliances",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 20,
+                  "sourceId": "AOUT-025",
+                  "title": "Vivo / Mobile assortment",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 21,
+                  "sourceId": "AOUT-026",
+                  "title": "Vivo V70FE",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 22,
+                  "sourceId": "AOUT-027",
+                  "title": "Vivo Y31D",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                },
+                {
+                  "imageIndex": 23,
+                  "sourceId": "AOUT-028",
+                  "title": "Vivo Y500",
+                  "dimensions": [
+                    2400,
+                    800
+                  ],
+                  "scene": "metro",
+                  "printSize": "450 × 150 cm"
+                }
+              ]
+            },
+            {
+              "id": "ticket-window-branding",
+              "title": "Ticket Window Branding",
+              "description": "Aman × Fresh branding across a ticket-window frontage in the owner-supplied photograph.",
+              "tag": "AS SUPPLIED",
+              "kind": "photo",
+              "artworks": [
+                {
+                  "imageIndex": 24,
+                  "sourceId": "AOUT-029",
+                  "title": "Ticket Window Branding / Aman × Fresh",
+                  "dimensions": [
+                    1448,
+                    1086
+                  ],
+                  "scene": "metro",
+                  "printSize": ""
+                }
+              ]
+            },
+            {
+              "id": "outdoor-digital-screens",
+              "title": "Outdoor Digital Screens",
+              "description": "Five original ten-second animations inside screen mockups, with an original-artwork view for closer inspection.",
+              "tag": "MOTION / 10 SECONDS",
+              "kind": "motion",
+              "artworks": []
+            }
+          ]
+        }
+      ],
+      "videos": [
+        {
+          "videoIndex": 0,
+          "sourceId": "AOUT-030",
+          "dimensions": [
+            1632,
+            384
+          ],
+          "scene": "wide",
+          "locationAsNamedInFile": "Abd. Monem Riad"
+        },
+        {
+          "videoIndex": 1,
+          "sourceId": "AOUT-031",
+          "dimensions": [
+            1920,
+            480
+          ],
+          "scene": "wide",
+          "locationAsNamedInFile": "Nasr City / Abbas Akkad St."
+        },
+        {
+          "videoIndex": 2,
+          "sourceId": "AOUT-032",
+          "dimensions": [
+            1344,
+            960
+          ],
+          "scene": "standard",
+          "locationAsNamedInFile": "Salah Salem"
+        },
+        {
+          "videoIndex": 3,
+          "sourceId": "AOUT-033",
+          "dimensions": [
+            2040,
+            450
+          ],
+          "scene": "wide",
+          "locationAsNamedInFile": "Salah Salem"
+        },
+        {
+          "videoIndex": 4,
+          "sourceId": "AOUT-034",
+          "dimensions": [
+            2400,
+            450
+          ],
+          "scene": "wide",
+          "locationAsNamedInFile": "Salah Salem"
+        }
+      ]
+    },
+    "caption": "Outdoor campaign design across Summer 2025 and Aman 10th Anniversary 26'.",
+    "publishedAt": "2026-12-16T22:25:36.483Z"
+  }
+}

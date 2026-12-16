@@ -86,6 +86,6 @@ export function publicContent(document) {
 
 export function mediaReferences(content) {
     return new Set([content.profile.resumeUrl, content.profile.photoUrl, content.profile.shareImage,
-        ...content.categories.flatMap(c => [c.image, ...c.projects.flatMap(p => [p.image, p.videoUrl, p.captions, ...(p.processImages || []), ...(p.galleryImages || []), ...(p.videos || []).flatMap(video => [video.src, video.poster])])])]
+        ...content.categories.flatMap(c => [c.image, ...c.projects.flatMap(p => [p.image, p.videoUrl, p.captions, ...(p.processImages || []), ...(p.galleryImages || []), ...(p.videos || []).flatMap(video => [video.src, video.poster]), ...Object.values(p.outdoorCampaigns?.scenes || {})])])]
         .filter(Boolean).map(value => value.replace(/^\.\.\//, '')));
 }

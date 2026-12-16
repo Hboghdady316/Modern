@@ -141,6 +141,49 @@ export function validateContent(input) {
                 list(project[key], key, key === 'galleryImages' ? maxGalleryImages : 30);
                 project[key].forEach(value => url(value, key, 'image'));
             }
+            if (project.outdoorCampaigns !== undefined) {
+                const outdoor = project.outdoorCampaigns;
+                if (!outdoor || outdoor.version !== 1 || !outdoor.scenes || typeof outdoor.scenes !== 'object') fail('Invalid outdoor presentation.');
+                string(outdoor.introduction, 'Outdoor introduction', 2000, true);
+                for (const key of ['billboard', 'flag', 'metro', 'wide', 'standard']) url(outdoor.scenes[key], 'Outdoor scene', 'image');
+                if (Object.keys(outdoor.scenes).some(key => !['billboard', 'flag', 'metro', 'wide', 'standard'].includes(key))) fail('Invalid outdoor scene type.');
+                const dimensions = value => {
+                    if (!Array.isArray(value) || value.length !== 2 || value.some(n => !Number.isInteger(n) || n < 1 || n > 40000)) fail('Invalid outdoor artwork dimensions.');
+                };
+                list(outdoor.campaigns, 'Outdoor campaigns', 12);
+                if (!outdoor.campaigns.length) fail('Include an outdoor campaign.');
+                const anchors = new Set(['project-outdoor']);
+                for (const campaign of outdoor.campaigns) {
+                    if (typeof campaign.id !== 'string' || !/^[a-z][a-z0-9-]{0,80}$/.test(campaign.id) || anchors.has(campaign.id)) fail('Invalid outdoor campaign ID.');
+                    anchors.add(campaign.id);
+                    string(campaign.title, 'Outdoor campaign title', 200, true);
+                    string(campaign.introduction, 'Outdoor campaign introduction', 2000);
+                    list(campaign.formats, 'Outdoor formats', 12);
+                    for (const format of campaign.formats) {
+                        string(format.title, 'Outdoor format title', 200, true);
+                        string(format.description, 'Outdoor format description', 2000);
+                        string(format.tag, 'Outdoor format label', 100);
+                        if (!['static', 'photo', 'motion'].includes(format.kind)) fail('Invalid outdoor format type.');
+                        list(format.artworks, 'Outdoor artworks', maxGalleryImages);
+                        for (const item of format.artworks) {
+                            if (!Number.isInteger(item.imageIndex) || item.imageIndex < 0 || item.imageIndex >= (project.galleryImages?.length || 0)) fail('Outdoor artwork must reference a gallery image.');
+                            if (!['billboard', 'flag', 'metro'].includes(item.scene)) fail('Invalid outdoor artwork scene.');
+                            string(item.sourceId, 'Outdoor source ID', 100, true);
+                            string(item.title, 'Outdoor artwork title', 300, true);
+                            string(item.printSize, 'Outdoor print size', 100);
+                            dimensions(item.dimensions);
+                        }
+                    }
+                }
+                list(outdoor.videos, 'Outdoor videos', 12);
+                for (const item of outdoor.videos) {
+                    if (!Number.isInteger(item.videoIndex) || item.videoIndex < 0 || item.videoIndex >= (project.videos?.length || 0)) fail('Outdoor video must reference a project video.');
+                    if (!['wide', 'standard'].includes(item.scene)) fail('Invalid outdoor video scene.');
+                    string(item.sourceId, 'Outdoor video ID', 100, true);
+                    string(item.locationAsNamedInFile, 'Outdoor video location', 300);
+                    dimensions(item.dimensions);
+                }
+            }
             if (project.brandBook !== undefined) {
                 const book = project.brandBook;
                 if (!book || typeof book !== 'object' || Array.isArray(book)) fail('Invalid brand presentation.');

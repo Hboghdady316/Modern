@@ -224,6 +224,41 @@ test('campaign introductions can name their section without inventing a typeface
     assert(!publicContent(JSON.stringify(content)).categories.some(category => category.projects.some(item => item.id === project.id)));
 });
 
+test('outdoor scenes validate references and remain protected with their owning project', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    project.galleryImages = ['assets/uploads/original.webp'];
+    project.videos = [{ title: 'Digital screen', description: '', src: 'assets/uploads/screen.mp4' }];
+    project.outdoorCampaigns = {
+        version: 1, introduction: 'A campaign across print and motion.',
+        scenes: Object.fromEntries(['billboard', 'flag', 'metro', 'wide', 'standard'].map(type => [type, `assets/uploads/${type}.png`])),
+        campaigns: [{ id: 'summer-2025', title: 'Summer 2025', introduction: '', formats: [{
+            title: 'Flags', description: '', tag: '100 × 200 cm', kind: 'static',
+            artworks: [{ imageIndex: 0, sourceId: 'AOUT-002', title: 'Original artwork', printSize: '100 × 200 cm', scene: 'flag', dimensions: [1200, 2400] }],
+        }] }],
+        videos: [{ videoIndex: 0, sourceId: 'AOUT-030', scene: 'wide', dimensions: [1632, 384], locationAsNamedInFile: 'Supplied location' }],
+    };
+    assert.doesNotThrow(() => validateContent(content));
+    assert(!mediaReferences(publicContent(JSON.stringify(content))).has('assets/uploads/flag.png'));
+    project.placeholder = false;
+    assert(mediaReferences(publicContent(JSON.stringify(content))).has('assets/uploads/flag.png'));
+    project.visible = false;
+    assert(!mediaReferences(publicContent(JSON.stringify(content))).has('assets/uploads/flag.png'));
+    project.visible = true;
+    project.outdoorCampaigns.scenes.flag = 'javascript:alert(1)';
+    assert.throws(() => validateContent(content), /HTTP/);
+    project.outdoorCampaigns.scenes.flag = 'assets/uploads/flag.png';
+    const item = project.outdoorCampaigns.campaigns[0].formats[0].artworks[0];
+    item.imageIndex = 5;
+    assert.throws(() => validateContent(content), /gallery image/);
+    item.imageIndex = 0;
+    item.dimensions = [0, 2400];
+    assert.throws(() => validateContent(content), /dimensions/);
+    item.dimensions = [1200, 2400];
+    project.outdoorCampaigns.videos[0].videoIndex = 2;
+    assert.throws(() => validateContent(content), /project video/);
+});
+
 test('video collections validate media, protect private references and keep playback user-controlled', () => {
     const content = privateProjectFixture();
     const project = content.categories[0].projects[0];

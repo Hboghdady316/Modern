@@ -3,6 +3,7 @@ import { createProjectGalleryViewer } from './project-gallery-viewer.js';
 import { renderFlavourPresentation } from './flavour-presentation.js';
 import { renderBrandPresentation } from './brand-presentation.js?v=32cedd552eee';
 import { renderProjectVideos } from './project-videos.js?v=04e760da98ac';
+import { renderOutdoorPresentation } from './outdoor-presentation.js?v=16223898ac8e';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
@@ -116,7 +117,8 @@ if (!project) {
         } else panel.append(action(asset(project.videoUrl), 'Open video', true));
         actions.append(action('#project-film', videoTitle, true));
     }
-    const hasCustomPresentation = renderFlavourPresentation(project, { section, make, artwork }) || renderBrandPresentation(project, { section, make, artwork });
+    const hasOutdoorPresentation = renderOutdoorPresentation(project, { section, make, artwork, asset });
+    const hasCustomPresentation = hasOutdoorPresentation || renderFlavourPresentation(project, { section, make, artwork }) || renderBrandPresentation(project, { section, make, artwork });
     for (const [id, heading, images] of [['project-gallery', 'Final artwork', hasCustomPresentation ? [] : project.galleryImages], ['project-process', 'Behind the work', project.processImages]]) {
         if (!images?.length) continue;
         const panel = section(id, heading);
@@ -124,7 +126,7 @@ if (!project) {
         images.forEach((src, index) => gallery.append(artwork(src, `${project.title} / ${heading.toLowerCase()} ${index + 1}`)));
         panel.append(gallery);
     }
-    renderProjectVideos(project, { section, make, asset });
+    if (!hasOutdoorPresentation) renderProjectVideos(project, { section, make, asset });
     const groups = [
         ['Project at a glance', { client: 'Client', year: 'Year', industry: 'Industry', context: 'Context', role: 'My role' }],
         ['The brief', { objective: 'Objective', audience: 'Audience', deliverables: 'Deliverables' }],
