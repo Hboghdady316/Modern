@@ -11,6 +11,15 @@
 .collection-controls .collection-field input::placeholder { color: #c0c4d8; }
 .collection-controls input:focus-visible { outline: 2px solid #9cecff; outline-offset: 2px; }
 .collection-count { color: #c0c4d8; margin: 0 0 1rem; font-size: .95rem; }
+/* Put the large glass layer behind the content, so nested cards can blur independently. */
+[data-portfolio-page="work"] .galaxy-content { position: relative; isolation: isolate; background: transparent; border-color: rgba(255,255,255,.18); }
+[data-portfolio-page="work"] .galaxy-content::before { content: ''; position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: transparent; -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); pointer-events: none; }
+[data-category] .project-row { background: transparent; border-color: rgba(255,255,255,.18); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+[data-category] .project-thumb { background: transparent; }
+@media(max-width:640px) {
+    [data-portfolio-page="work"] .galaxy-content::before { -webkit-backdrop-filter: blur(2px); backdrop-filter: blur(2px); }
+    [data-category] .project-row { -webkit-backdrop-filter: blur(5px); backdrop-filter: blur(5px); }
+}
 .collection-view { display: inline-flex; flex: none; gap: .25rem; }
 .collection-view button { display: inline-flex; align-items: center; justify-content: center; flex: none; width: 44px; height: 44px; padding: 0; border: 1px solid transparent; border-radius: .55rem; background: transparent; color: #c0c4d8; cursor: pointer; }
 .collection-view svg { width: 1.1rem; height: 1.1rem; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }

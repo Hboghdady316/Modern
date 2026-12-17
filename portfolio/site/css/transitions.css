@@ -5,7 +5,8 @@
     --page-transition-easing: cubic-bezier(.4, 0, .2, 1);
 }
 #site-header { view-transition-name: site-header; }
-.page-motion-entry:not([data-native-transition]) main { animation: pageArrival var(--page-transition-duration) var(--page-transition-easing) both; }
+/* Release the entry opacity layer after fading in so glass can sample the moving star field. */
+.page-motion-entry:not([data-native-transition]) main { animation: pageArrival var(--page-transition-duration) var(--page-transition-easing) backwards; }
 ::view-transition-group(root) { animation-duration: var(--page-transition-duration); animation-timing-function: var(--page-transition-easing); }
 ::view-transition-old(root) { animation: pageDeparture var(--page-transition-duration) var(--page-transition-easing) both; }
 ::view-transition-new(root) { animation: pageArrival var(--page-transition-duration) var(--page-transition-easing) both; }
