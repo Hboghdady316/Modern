@@ -186,18 +186,18 @@
   },
   {
     "path": "assets/projects/aman-products-magazine/reader.css",
-    "bytes": 12288,
-    "sha256": "3f915e95baf1f63ccb610b68fbe485e893ab45d7b5344d6dcd485ca7f2e0cbac"
+    "bytes": 12713,
+    "sha256": "f92422358871d340715368b7080fdd02b85ea442cfe6ec4af19a25aeb54767eb"
   },
   {
     "path": "assets/projects/aman-products-magazine/reader.html",
     "bytes": 4508,
-    "sha256": "d1ff64f116fb82f9b12e1c74578308ccf201f407d6b58daf761c918f599f5f92"
+    "sha256": "401c79da13a8f0de5e410f33803c33574ea8d827da63c38a4c78509fa272a63b"
   },
   {
     "path": "assets/projects/aman-products-magazine/reader.js",
-    "bytes": 16714,
-    "sha256": "54cce2c7bf15a84e9841461189ab3797689511765837a5bd21b52c23df6c27fa"
+    "bytes": 16806,
+    "sha256": "209d264bd5c49734739b234e3e29fdec13a4cb6d3e54d0d06110217b6ff94e2b"
   },
   {
     "path": "assets/projects/aman-products-magazine/thumb-01.webp",

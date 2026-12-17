@@ -1,0 +1,55 @@
+/* Shared glass UI for every project; original artwork and media keep their own canvases. */
+.project-page .project-panel {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+  border-color: rgba(255, 255, 255, .18);
+}
+
+/* Blur behind the panel without making its children a backdrop root. */
+.project-page .project-panel::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: transparent;
+  -webkit-backdrop-filter: blur(3px);
+  backdrop-filter: blur(3px);
+  pointer-events: none;
+}
+
+.project-page :is(.project-cover-frame, .project-facts, .flavour-variant, .magazine-chapters a, .magazine-reader, .magazine-originals, .outdoor-campaign > h2) {
+  background: transparent;
+  border-color: rgba(255, 255, 255, .18);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.project-page .flavour-pair-board,
+.project-page .flavour-variant + .flavour-variant {
+  border-color: rgba(255, 255, 255, .18);
+}
+
+/* Brand chapter labels must remain legible over the website's dark star field. */
+.project-page :is(.flavour-story, .brand-story),
+.project-page :is(.flavour-story, .brand-story) :is(h2, h3, figcaption, .brand-palette) {
+  color: #f4ecff;
+}
+.project-page :is(.flavour-story, .brand-story) :is(.flavour-copy, .flavour-intro-copy > p:not(.flavour-eyebrow)) {
+  color: #cad0e6;
+}
+.project-page :is(.flavour-story, .brand-story) .flavour-eyebrow {
+  color: var(--accent);
+}
+
+@media (max-width: 640px) {
+  .project-page .project-panel::before {
+    -webkit-backdrop-filter: blur(2px);
+    backdrop-filter: blur(2px);
+  }
+  .project-page :is(.project-cover-frame, .project-facts, .flavour-variant, .magazine-chapters a, .magazine-reader, .magazine-originals, .outdoor-campaign > h2) {
+    -webkit-backdrop-filter: blur(5px);
+    backdrop-filter: blur(5px);
+  }
+}

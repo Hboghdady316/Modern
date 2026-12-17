@@ -1,6 +1,7 @@
 import { bindBackdropClose } from '../../../js/dialog-controls.js?v=fd29b45445d3';
 (async () => {
   'use strict';
+  document.documentElement.classList.toggle('embedded-reader', window.self !== window.top);
   const preview = new URLSearchParams(location.search).get('preview')==='1';
   const endpoint = new URL('../../../data/content.json', import.meta.url);
   if(preview)endpoint.searchParams.set('preview','1');
