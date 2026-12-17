@@ -4,6 +4,7 @@ import { renderFlavourPresentation } from './flavour-presentation.js';
 import { renderBrandPresentation } from './brand-presentation.js?v=32cedd552eee';
 import { renderProjectVideos } from './project-videos.js?v=04e760da98ac';
 import { renderOutdoorPresentation } from './outdoor-presentation.js?v=16223898ac8e';
+import { renderMagazinePresentation } from './magazine-presentation.js?v=a70a04a13844';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
@@ -66,7 +67,7 @@ if (!project) {
     byId('project-title').textContent = 'Project unavailable';
     actions.append(action('work.html', 'Browse all work', true));
 } else {
-    const category = project.groups[0];
+    const category = (project.magazine && project.groups.find(group => group.id === 'magazines-catalogues')) || project.groups[0];
     const hero = document.querySelector('.project-hero');
     if (/^#[0-9a-f]{6}$/i.test(category?.color)) hero.style.setProperty('--project-glow', category.color);
     byId('project-title').textContent = project.title;
@@ -117,8 +118,9 @@ if (!project) {
         } else panel.append(action(asset(project.videoUrl), 'Open video', true));
         actions.append(action('#project-film', videoTitle, true));
     }
-    const hasOutdoorPresentation = renderOutdoorPresentation(project, { section, make, artwork, asset });
-    const hasCustomPresentation = hasOutdoorPresentation || renderFlavourPresentation(project, { section, make, artwork }) || renderBrandPresentation(project, { section, make, artwork });
+    const hasMagazinePresentation = renderMagazinePresentation(project, { section, make, artwork, asset, actions, previewLink });
+    const hasOutdoorPresentation = !hasMagazinePresentation && renderOutdoorPresentation(project, { section, make, artwork, asset });
+    const hasCustomPresentation = hasMagazinePresentation || hasOutdoorPresentation || renderFlavourPresentation(project, { section, make, artwork }) || renderBrandPresentation(project, { section, make, artwork });
     for (const [id, heading, images] of [['project-gallery', 'Final artwork', hasCustomPresentation ? [] : project.galleryImages], ['project-process', 'Behind the work', project.processImages]]) {
         if (!images?.length) continue;
         const panel = section(id, heading);
@@ -155,7 +157,7 @@ if (!project) {
     markProjectTransition(hero, project.id, showcase.querySelector('img'), byId('project-title'));
 
     const back = action(category?.url || 'work.html', category ? `Back to ${category.name}` : 'Browse all work', !actions.childElementCount && !project.galleryImages?.length);
-    if (!actions.childElementCount && project.galleryImages?.length) actions.append(action('#project-gallery', 'Explore the artwork', true));
+    if (!actions.childElementCount && project.galleryImages?.length && !hasMagazinePresentation) actions.append(action('#project-gallery', 'Explore the artwork', true));
     actions.append(back);
 
     const closing = make('aside', 'project-panel project-contact');

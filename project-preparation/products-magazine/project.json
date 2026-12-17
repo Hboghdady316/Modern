@@ -1,0 +1,103 @@
+{
+  "id": "aman-products-magazine",
+  "title": "Aman: Products Magazine",
+  "client": "Aman",
+  "edition": "July 2026",
+  "year": "2026",
+  "category": "magazines-catalogues",
+  "status": "published",
+  "visible": true,
+  "publicationAuthorized": true,
+  "sourceFolder": "https://drive.google.com/drive/folders/11JqpgJf-CwK0i-V-y8HNwDjNf1V5W1NO",
+  "sourceCount": 36,
+  "uniqueSourceCount": 36,
+  "sourceDimensions": [
+    2480,
+    3508
+  ],
+  "sourceOrder": "Numeric filenames: 1–34, 36, 37; approved by owner to continue with existing files. No placeholder page.",
+  "readerPageCount": 36,
+  "direction": "rtl",
+  "presentation": "Responsive page-turning magazine, desktop spreads and mobile single pages",
+  "portfolioCover": "Separate conceptual image_gen mockup; original magazine cover remains page 1",
+  "chapters": [
+    {
+      "page": 1,
+      "title": "الغلاف"
+    },
+    {
+      "page": 2,
+      "title": "الموبايلات والتابلت"
+    },
+    {
+      "page": 11,
+      "title": "إكسسوارات الموبايل"
+    },
+    {
+      "page": 15,
+      "title": "الإلكترونيات"
+    },
+    {
+      "page": 16,
+      "title": "الشاشات"
+    },
+    {
+      "page": 21,
+      "title": "الأجهزة المنزلية"
+    },
+    {
+      "page": 27,
+      "title": "الأجهزة المنزلية الصغيرة"
+    },
+    {
+      "page": 34,
+      "title": "فروع وخدمات أمان"
+    }
+  ],
+  "privateReview": "/workspace/products-magazine-delivery/Products-Magazine-Aman-July-2026-Draft.html",
+  "privateBundle": "/workspace/products-magazine-delivery/Products-Magazine-Aman-Review.zip",
+  "verification": "checks/interaction-proof.json",
+  "queue": "All currently supplied projects published; next project awaits owner artwork.",
+  "extraCategories": [
+    "printings"
+  ],
+  "discipline": "Editorial Design",
+  "verificationSummary": {
+    "interactionGroupsPassed": 13,
+    "javascriptErrors": [],
+    "standaloneExternalRequests": [],
+    "testedWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "unchangedOriginals": 36,
+    "htmlSHA256": "9e7492713d134e5a6cbdb8fe0d664ab3e20c35ad01127ea86a23b455f8806b56",
+    "exactOriginalLogoVerified": true,
+    "adminTestsPassed": 14,
+    "sortingTestsPassed": 4,
+    "readerInteractionGroupsPassed": 12,
+    "nativeWebsiteGroupsPassed": 6,
+    "publicAssets": 80
+  },
+  "portfolioCoverRevision": {
+    "status": "published-approved-cover",
+    "request": "Use complete owner-supplied Aman logo without modification or redrawing",
+    "asset": "review/assets/portfolio-cover-exact-logo.svg",
+    "sha256": "de8ccf0c6a199b32290f06fc725ad8707d6fd44e1041bcef7faca04cca3172bb",
+    "logoSourceURL": "https://drive.google.com/file/d/1QO3JMEEJezCICSdyIveRCaDqcOm-eyLX/view",
+    "logoOriginalName": "Aman Logo A-02.png",
+    "logoSHA256": "52553d44089c92f7add07e610c5ad8286f19b2910a6db96d705812a00efa9c28",
+    "logoDimensions": [
+      4500,
+      1728
+    ],
+    "logoBytesUnchanged": true,
+    "logoComposition": "Full-frame original PNG rendered proportionally, no crop, recolour, filter, redraw or opacity change.",
+    "originalMagazinePagesChanged": false
+  },
+  "publishedAt": "2026-12-17T07:52:07.842Z",
+  "publicURL": "https://hboghdady.com/project.html?id=aman-products-magazine",
+  "publicProjectCount": 20
+}

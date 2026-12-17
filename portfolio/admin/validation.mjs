@@ -141,6 +141,29 @@ export function validateContent(input) {
                 list(project[key], key, key === 'galleryImages' ? maxGalleryImages : 30);
                 project[key].forEach(value => url(value, key, 'image'));
             }
+            if (project.magazine !== undefined) {
+                const magazine = project.magazine;
+                if (!magazine || magazine.version !== 1 || magazine.direction !== 'rtl') fail('Invalid magazine presentation.');
+                string(magazine.edition, 'Magazine edition', 100, true);
+                string(magazine.introduction, 'Magazine introduction', 2000, true);
+                const prefix = `assets/projects/${project.id}/`;
+                if (magazine.readerUrl !== prefix + 'reader.html') fail('Magazine reader must be a local HTML reader owned by this project.');
+                if (!project.galleryImages?.length) fail('Include original magazine pages.');
+                strings(magazine.captions, 'Magazine captions', maxGalleryImages);
+                list(magazine.thumbnails, 'Magazine thumbnails', maxGalleryImages);
+                if (magazine.captions.length !== project.galleryImages.length || magazine.thumbnails.length !== project.galleryImages.length) fail('Provide one magazine caption and thumbnail for every original page.');
+                magazine.thumbnails.forEach(value => { url(value, 'Magazine thumbnail', 'image'); if (!value.startsWith(prefix) || value.split('/').includes('..')) fail('Magazine thumbnails must be local to this project.'); });
+                list(magazine.assets, 'Magazine reader assets', 12);
+                magazine.assets.forEach(value => { url(value, 'Magazine reader asset', 'image'); if (!value.startsWith(prefix) || value.split('/').includes('..')) fail('Magazine reader assets must be local to this project.'); });
+                list(magazine.sections, 'Magazine sections', 20);
+                if (!magazine.sections.length) fail('Include magazine sections.');
+                let previousPage = 0;
+                for (const chapter of magazine.sections) {
+                    string(chapter.title, 'Magazine section title', 200, true);
+                    if (!Number.isInteger(chapter.page) || chapter.page <= previousPage || chapter.page > project.galleryImages.length) fail('Magazine sections must reference original pages in reading order.');
+                    previousPage = chapter.page;
+                }
+            }
             if (project.outdoorCampaigns !== undefined) {
                 const outdoor = project.outdoorCampaigns;
                 if (!outdoor || outdoor.version !== 1 || !outdoor.scenes || typeof outdoor.scenes !== 'object') fail('Invalid outdoor presentation.');

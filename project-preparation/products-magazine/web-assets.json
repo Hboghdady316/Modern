@@ -1,0 +1,402 @@
+[
+  {
+    "path": "assets/projects/aman-products-magazine/cover.svg",
+    "bytes": 587690,
+    "sha256": "de8ccf0c6a199b32290f06fc725ad8707d6fd44e1041bcef7faca04cca3172bb"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-01.webp",
+    "bytes": 1444278,
+    "sha256": "5550aeac476d8cac2ffc9dd701ca16947abfb9381f5bf7e7275119fabeb26ba8"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-02.webp",
+    "bytes": 606322,
+    "sha256": "91fb161238739ce727cf99d553823808f6a20bcc2db3bfbcbabce635fa1a7169"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-03.webp",
+    "bytes": 662044,
+    "sha256": "0de6456ee2b5786b828a4a3b4686a34aa04d5bcfb19ad4cc6263ff6657a129bb"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-04.webp",
+    "bytes": 552504,
+    "sha256": "25e27bdd6fe869415f3adb188ae01eaf3c8ea298061f8aa77985c8fb1aa3fddb"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-05.webp",
+    "bytes": 678002,
+    "sha256": "bb09c57274b31788e9c0e33e7fe85e5b5bdeee2417363e702ef648257afb8897"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-06.webp",
+    "bytes": 638034,
+    "sha256": "a8c21d5d629f82e6aae4501e6a1d2577b5fa46a738b76388b168fa8957571b9f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-07.webp",
+    "bytes": 627612,
+    "sha256": "94c19c058650b82c53f17abf96b8a7d04a4ac779fd979c5ff6b724eb007ec519"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-08.webp",
+    "bytes": 636912,
+    "sha256": "c6eab7a6a2befd3df38e93df25b077d39c9fd6980fcc5e0b831596dddb9eaf16"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-09.webp",
+    "bytes": 598136,
+    "sha256": "5fd6ffc8ce444c49b33bf79956199a62da7f7188eb53e7608ba42cd290c025df"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-10.webp",
+    "bytes": 607226,
+    "sha256": "e710c114d3ae573e474b94dc8e31e9ddc0d27cd75a70c7901856c7cf66f51895"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-11.webp",
+    "bytes": 636380,
+    "sha256": "5fe40c9c4c000982a55d97b8600dead3a712aca8aa2a93e8a41833f50e70907a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-12.webp",
+    "bytes": 690480,
+    "sha256": "9fbe592ab217cd7c250080433570c516c01671e43bda856a23be0dcfcb7f5758"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-13.webp",
+    "bytes": 599912,
+    "sha256": "8532531de9a4f59c0c5132fef138b8ec16835caeb767dbede2b880c252412d27"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-14.webp",
+    "bytes": 775906,
+    "sha256": "aa460805fbaf7815cc42dbe82480b5f14a306f72afec76faed716e9b81d44e9c"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-15.webp",
+    "bytes": 592594,
+    "sha256": "d6fb21565f931490c20111436b0c7cf3c17a59605c005f8c05705d08c740de8f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-16.webp",
+    "bytes": 774590,
+    "sha256": "32e75fc074bc8be1282b87b5822b6c952524df72f046158761e4692f092dbd90"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-17.webp",
+    "bytes": 825618,
+    "sha256": "292fc7be1ec59c951c39d3b9151906883f14b67e1c35d66eef1b272186c6ee2f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-18.webp",
+    "bytes": 784364,
+    "sha256": "fc8b170b851873e1da69a8b4cf1c8927220ac4964e18d4c4bf5178539613809f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-19.webp",
+    "bytes": 730442,
+    "sha256": "9d5fd7db66c873ee30afd19a418590b9bc5b34d46135d73a51e147ef39f844d1"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-20.webp",
+    "bytes": 721908,
+    "sha256": "9b8ad8d296845377a4b8a7c6cacd3165dbe902cefa7233f2aa3cee4258c15174"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-21.webp",
+    "bytes": 635794,
+    "sha256": "06b111bbcaa119828f4741d368e3c75cf41f494e135aa4d1f3412435f5c680ae"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-22.webp",
+    "bytes": 578088,
+    "sha256": "d8add9afc4edaacefad59d785d38ba08f0ed7ee61384734ac43ff085da90963f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-23.webp",
+    "bytes": 479624,
+    "sha256": "17d437964f0580f4228b97fd36a0055351addc5f6e4c41b372c8e9ac91aac000"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-24.webp",
+    "bytes": 569762,
+    "sha256": "83086988bbb8369d2f267dc3fd98ac84fee2b28ec901a9f29f68cdb0934dae4d"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-25.webp",
+    "bytes": 510594,
+    "sha256": "0ebb305fe56f81fe83a3e2498a3977f9a0143b2cc3118d3d7e77a2f84f682aff"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-26.webp",
+    "bytes": 531164,
+    "sha256": "ad83130c642cbbf64448928077c466951abbcfa517f618f0378dd432baa44c00"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-27.webp",
+    "bytes": 671698,
+    "sha256": "e361c16993812e9f580e9d3d60cc2b0e68a89ed259b964b60276ea0a0589d84f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-28.webp",
+    "bytes": 523988,
+    "sha256": "11d100dd68fb6d31f657991a453a774aaedb22308d265ba4231b344a129cad70"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-29.webp",
+    "bytes": 679332,
+    "sha256": "dd4c979c9db72e753f314b5abaf0a2d418bc10f0f6482c14826a222566728ec1"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-30.webp",
+    "bytes": 555078,
+    "sha256": "3872b04e6f87a53cbf93c32c048a8c5acf865aca251b121c1928d9041502cb3b"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-31.webp",
+    "bytes": 551084,
+    "sha256": "77f2e02b800a2cf6fbb1e0a3bf34cd76072017778d3849be142defc2d750c6e6"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-32.webp",
+    "bytes": 636960,
+    "sha256": "562c4540daa6f49c41a2ba9f9da4943d0a379afc6ed9d8de08006acea46a0d5a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-33.webp",
+    "bytes": 565912,
+    "sha256": "3b4a39c59018112b453fd3b763670de9e78f2da9a01223cf82e7e5f8b0d71d3b"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-34.webp",
+    "bytes": 337792,
+    "sha256": "86cb97c17cf49a6d0716b8f35a38a750f10f729ee84c4b0029b0cc6804879704"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-35.webp",
+    "bytes": 2479746,
+    "sha256": "08d9bd7256cdbc622a5b87eab9f7f5e78e1eec0703f119f6300ced4cc872b55a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/page-36.webp",
+    "bytes": 708416,
+    "sha256": "7979dd2ac3af9e2051ef3484cc8ad1559df5d00c6a9b23c0da7c9fe3b26ff588"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/reader.css",
+    "bytes": 12157,
+    "sha256": "6dea37ada5affdba597fd3546ff286607d32d9531e1ab2e165c3628f4ed31f20"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/reader.html",
+    "bytes": 4508,
+    "sha256": "e181d464fced3dc04d801266d19876b1127ce9cbc0a83911cb1df1aa71acdeec"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/reader.js",
+    "bytes": 16714,
+    "sha256": "54cce2c7bf15a84e9841461189ab3797689511765837a5bd21b52c23df6c27fa"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-01.webp",
+    "bytes": 13126,
+    "sha256": "8493d2ee419cf734de6aa084d13a6eaab385c1fa6468bcd1339588c90a45f08a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-02.webp",
+    "bytes": 10716,
+    "sha256": "95434fb07d485a0eb3d3184f8f8e52449bc751b7c04c8b2c12487901ba3c6a83"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-03.webp",
+    "bytes": 10416,
+    "sha256": "e77cdcd3f9ac702b92b2de12b3e86ab6539750a8aef09f3487c42c2e0d151ef3"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-04.webp",
+    "bytes": 8376,
+    "sha256": "4209affad8208fe5064fcc81f11a03d6872d103b164ceee41dc12c0d81fcc10c"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-05.webp",
+    "bytes": 11114,
+    "sha256": "6488ea3dadc041a385589a6f84ab21d5b0f0b5ab406963b0d36a08e12cdc936a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-06.webp",
+    "bytes": 9596,
+    "sha256": "d827908383c828eef4097f276dae2536794d7b8391bdcb988d5e8d5e68708cb1"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-07.webp",
+    "bytes": 10192,
+    "sha256": "7ce607838bd7a67af60a7889db93efbe2a0dabe73e2a4020372e08905ba1107a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-08.webp",
+    "bytes": 10470,
+    "sha256": "23149014ba722f99d84e052485e86e219bc503e2e88a6a336743da0c46786b6f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-09.webp",
+    "bytes": 9050,
+    "sha256": "bc16c5c916c555eb2f171b0786abc6b40d011150e2b68a34f57f51d5044266a0"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-10.webp",
+    "bytes": 10812,
+    "sha256": "f587f4b3d8b0268ae08f00d1f3287599cdb6d1e499ebbbf9565efb052dc344b0"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-11.webp",
+    "bytes": 11442,
+    "sha256": "75bc60c74cc046c3bb81a71a4aca483469c6a431fcfe47dd67d9f6d3c0d1b374"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-12.webp",
+    "bytes": 11534,
+    "sha256": "f45bf3e15dbee52bf16e6520da4c61d84798036d656560a004bdfa2dffe7b14e"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-13.webp",
+    "bytes": 9528,
+    "sha256": "e4ec3fb8159c2268f58477bd4b0c0aec9afa61aa50d064c3bbfbe9f8bee0f8c2"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-14.webp",
+    "bytes": 11812,
+    "sha256": "0322f8f8e52dee1cf638159a09b8fe619dd32f0a1a2b5b6a4d14e9243951df4a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-15.webp",
+    "bytes": 8032,
+    "sha256": "53f702ed7ba58d3daa2bcacfe610c77136c5628d72ffc2aa28064c9c65884105"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-16.webp",
+    "bytes": 10386,
+    "sha256": "78f849d5d7e1fd342c1c2e67be0329f7da56b52179681cabd97429218dc5372c"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-17.webp",
+    "bytes": 11044,
+    "sha256": "a474c7a7b9eb5baaae5599f3a3edcde9eed5e15ee16427cec499b4f5aab101bb"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-18.webp",
+    "bytes": 9796,
+    "sha256": "bfecc81ffbde295c5c05a2b0fa33a2797cee8947f0a35268e3b2f4dfe0d4e04f"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-19.webp",
+    "bytes": 10252,
+    "sha256": "7791ec34aee99bb3933ef4cfd1a757748a71617db946a75229e8994e02ff8d10"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-20.webp",
+    "bytes": 8746,
+    "sha256": "6041e47d495a881304a55f4ad3077717231f12ac8092bfb842dadd12e388232c"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-21.webp",
+    "bytes": 9676,
+    "sha256": "297010c8950aa932343c3e42b385dfd3a69c1f783f70b7d36c2aace7ef8d5a9a"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-22.webp",
+    "bytes": 9208,
+    "sha256": "d246bc7e7995636f40309e675100412c09ccd7db9a07fd27c20891e038bcadf0"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-23.webp",
+    "bytes": 7838,
+    "sha256": "17e106ac6dca843d7e466b1d18571454c7a0d394609fe5f8484e4844615d295d"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-24.webp",
+    "bytes": 8416,
+    "sha256": "33f4eac4f715266e9cfed85477a8bc8ed90f3d28a7fcf32b24162798277c8170"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-25.webp",
+    "bytes": 8014,
+    "sha256": "375f5b293f0b1290ca11c402f651f61b876550a7f971ca983e9fb777d89bf46d"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-26.webp",
+    "bytes": 8878,
+    "sha256": "ba90538560187a8973bca87d4347ac968b72804aec7d62ad8243071e699938aa"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-27.webp",
+    "bytes": 10138,
+    "sha256": "78047c81ca9a4cdf9bda797ff16ea633ffc7542e5692c2c28ea7b19e2f2091f0"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-28.webp",
+    "bytes": 8154,
+    "sha256": "02ab367a34d22299ca6e32e3c4807da84d120d02f51be92fb107599fde3b597b"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-29.webp",
+    "bytes": 10158,
+    "sha256": "58824f31038988eb29c979ad6f8bbe2bff0279cdff3b457201cea08f607170ea"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-30.webp",
+    "bytes": 9344,
+    "sha256": "6e51d9d3d6d8e9ad4ca55493f3811d7e5591907504675322c51c02c82e47b809"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-31.webp",
+    "bytes": 8896,
+    "sha256": "530bdcea704d55393215d14bb62808a956174acec70721fc5d79051b86833943"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-32.webp",
+    "bytes": 10198,
+    "sha256": "5571505ad700459795819e44abb76549d8134abcc4894f8f86a3f2e326970b1c"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-33.webp",
+    "bytes": 9746,
+    "sha256": "edf705aa580ed2977a07a5ba3cea688f14c3fec6df5ad480757cab5b206f951c"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-34.webp",
+    "bytes": 6502,
+    "sha256": "3a48e16c1c78d93e0d09d9f8aee9351463571171883acaf87ec8d4bf2787f2de"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-35.webp",
+    "bytes": 14532,
+    "sha256": "9ced10730b43265a465b82bbf73687477caa8a62732db9f9c289d87383b19612"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/thumb-36.webp",
+    "bytes": 7312,
+    "sha256": "b53519f24f965f6bdc983323c6a354caf97b2cc60bf233eac1cdbf36987d61b2"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/vendor/LICENSE",
+    "bytes": 1063,
+    "sha256": "88d7b609a3be5efa2abe8648ddc35d5489579db5e06299545760df45c2c32d66"
+  },
+  {
+    "path": "assets/projects/aman-products-magazine/vendor/page-flip.browser.js",
+    "bytes": 44058,
+    "sha256": "bbaca0bbef57a22bb66a3fc69d67baf9a17fb9a9c89ec9ed35e2b91abe4bd1e7"
+  },
+  {
+    "path": "js/magazine-presentation.js",
+    "bytes": 2989,
+    "sha256": "a70a04a13844d5226d037091f0915839c8b48284f0b6fa5986080eba965bdee8"
+  },
+  {
+    "path": "css/magazine-presentation.css",
+    "bytes": 3503,
+    "sha256": "977e826ef721ebf55baa7793451f581c5815a55bf82e2ff22623607711b5a540"
+  }
+]

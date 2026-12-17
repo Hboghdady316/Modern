@@ -1,0 +1,562 @@
+{
+  "status": "owner-authorized-publication",
+  "authorization": "ابدأ نشر المشروع تحت اسم \"Aman: Products Magazine\"",
+  "project": {
+    "id": "aman-products-magazine",
+    "title": "Aman: Products Magazine",
+    "platform": "Print & Digital",
+    "format": "Product Magazine",
+    "description": "Aman’s July 2026 product magazine, bringing mobiles, electronics and home appliances into one connected retail edition. Explore the original 36-page layout as a right-to-left flipbook.",
+    "client": "Aman",
+    "year": "2026",
+    "industry": "Retail & Consumer Finance",
+    "context": "July 2026 product magazine. Presented in the owner-approved order of the supplied artwork.",
+    "role": "Editorial design",
+    "approach": "A turquoise, navy and orange system connects category headers, product cards and offer details across a broad product range. The digital edition mirrors the right-to-left reading direction of the original layouts.",
+    "deliverables": "36 original magazine page layouts, from the summer front cover through product ranges and Aman services. Separate landscape portfolio presentation cover.",
+    "credits": "Design: Haitham Boghdady. Brand: Aman.",
+    "aiProcess": "The portfolio cover uses a conceptual magazine mockup. The original magazine pages are preserved, and the complete Aman logo is embedded from the owner’s original transparent PNG.",
+    "image": "assets/projects/aman-products-magazine/cover.svg",
+    "alt": "Aman product magazine presentation with the complete white Aman logo and orange-red symbol, Products Magazine title, July 2026 label and magazine mockup on navy.",
+    "caption": "Aman: Products Magazine — July 2026. Conceptual portfolio mockup; original layouts appear in the magazine below.",
+    "galleryImages": [
+      "assets/projects/aman-products-magazine/page-01.webp",
+      "assets/projects/aman-products-magazine/page-02.webp",
+      "assets/projects/aman-products-magazine/page-03.webp",
+      "assets/projects/aman-products-magazine/page-04.webp",
+      "assets/projects/aman-products-magazine/page-05.webp",
+      "assets/projects/aman-products-magazine/page-06.webp",
+      "assets/projects/aman-products-magazine/page-07.webp",
+      "assets/projects/aman-products-magazine/page-08.webp",
+      "assets/projects/aman-products-magazine/page-09.webp",
+      "assets/projects/aman-products-magazine/page-10.webp",
+      "assets/projects/aman-products-magazine/page-11.webp",
+      "assets/projects/aman-products-magazine/page-12.webp",
+      "assets/projects/aman-products-magazine/page-13.webp",
+      "assets/projects/aman-products-magazine/page-14.webp",
+      "assets/projects/aman-products-magazine/page-15.webp",
+      "assets/projects/aman-products-magazine/page-16.webp",
+      "assets/projects/aman-products-magazine/page-17.webp",
+      "assets/projects/aman-products-magazine/page-18.webp",
+      "assets/projects/aman-products-magazine/page-19.webp",
+      "assets/projects/aman-products-magazine/page-20.webp",
+      "assets/projects/aman-products-magazine/page-21.webp",
+      "assets/projects/aman-products-magazine/page-22.webp",
+      "assets/projects/aman-products-magazine/page-23.webp",
+      "assets/projects/aman-products-magazine/page-24.webp",
+      "assets/projects/aman-products-magazine/page-25.webp",
+      "assets/projects/aman-products-magazine/page-26.webp",
+      "assets/projects/aman-products-magazine/page-27.webp",
+      "assets/projects/aman-products-magazine/page-28.webp",
+      "assets/projects/aman-products-magazine/page-29.webp",
+      "assets/projects/aman-products-magazine/page-30.webp",
+      "assets/projects/aman-products-magazine/page-31.webp",
+      "assets/projects/aman-products-magazine/page-32.webp",
+      "assets/projects/aman-products-magazine/page-33.webp",
+      "assets/projects/aman-products-magazine/page-34.webp",
+      "assets/projects/aman-products-magazine/page-35.webp",
+      "assets/projects/aman-products-magazine/page-36.webp"
+    ],
+    "processImages": [],
+    "extraCategories": [
+      "printings"
+    ],
+    "placeholder": false,
+    "visible": true,
+    "archived": false,
+    "videoUrl": "",
+    "magazine": {
+      "version": 1,
+      "edition": "July 2026",
+      "direction": "rtl",
+      "readerUrl": "assets/projects/aman-products-magazine/reader.html",
+      "introduction": "Turn the pages as a magazine, jump to a product category, or zoom in to read the original layouts in detail. Desktop shows facing pages; mobile keeps one page in view.",
+      "captions": [
+        "الغلاف — صفحة 1",
+        "الموبايلات والتابلت — صفحة 2",
+        "الموبايلات والتابلت — صفحة 3",
+        "الموبايلات والتابلت — صفحة 4",
+        "الموبايلات والتابلت — صفحة 5",
+        "الموبايلات والتابلت — صفحة 6",
+        "الموبايلات والتابلت — صفحة 7",
+        "الموبايلات والتابلت — صفحة 8",
+        "الموبايلات والتابلت — صفحة 9",
+        "الموبايلات والتابلت — صفحة 10",
+        "إكسسوارات الموبايل — صفحة 11",
+        "إكسسوارات الموبايل — صفحة 12",
+        "إكسسوارات الموبايل — صفحة 13",
+        "إكسسوارات الموبايل — صفحة 14",
+        "الإلكترونيات — صفحة 15",
+        "الشاشات — صفحة 16",
+        "الشاشات — صفحة 17",
+        "الشاشات — صفحة 18",
+        "الشاشات — صفحة 19",
+        "الشاشات — صفحة 20",
+        "الأجهزة المنزلية — صفحة 21",
+        "الأجهزة المنزلية — صفحة 22",
+        "الأجهزة المنزلية — صفحة 23",
+        "الأجهزة المنزلية — صفحة 24",
+        "الأجهزة المنزلية — صفحة 25",
+        "الأجهزة المنزلية — صفحة 26",
+        "الأجهزة المنزلية الصغيرة — صفحة 27",
+        "الأجهزة المنزلية الصغيرة — صفحة 28",
+        "الأجهزة المنزلية الصغيرة — صفحة 29",
+        "الأجهزة المنزلية الصغيرة — صفحة 30",
+        "الأجهزة المنزلية الصغيرة — صفحة 31",
+        "الأجهزة المنزلية الصغيرة — صفحة 32",
+        "الأجهزة المنزلية الصغيرة — صفحة 33",
+        "فروع وخدمات أمان — صفحة 34",
+        "فروع وخدمات أمان — صفحة 35",
+        "فروع وخدمات أمان — صفحة 36"
+      ],
+      "thumbnails": [
+        "assets/projects/aman-products-magazine/thumb-01.webp",
+        "assets/projects/aman-products-magazine/thumb-02.webp",
+        "assets/projects/aman-products-magazine/thumb-03.webp",
+        "assets/projects/aman-products-magazine/thumb-04.webp",
+        "assets/projects/aman-products-magazine/thumb-05.webp",
+        "assets/projects/aman-products-magazine/thumb-06.webp",
+        "assets/projects/aman-products-magazine/thumb-07.webp",
+        "assets/projects/aman-products-magazine/thumb-08.webp",
+        "assets/projects/aman-products-magazine/thumb-09.webp",
+        "assets/projects/aman-products-magazine/thumb-10.webp",
+        "assets/projects/aman-products-magazine/thumb-11.webp",
+        "assets/projects/aman-products-magazine/thumb-12.webp",
+        "assets/projects/aman-products-magazine/thumb-13.webp",
+        "assets/projects/aman-products-magazine/thumb-14.webp",
+        "assets/projects/aman-products-magazine/thumb-15.webp",
+        "assets/projects/aman-products-magazine/thumb-16.webp",
+        "assets/projects/aman-products-magazine/thumb-17.webp",
+        "assets/projects/aman-products-magazine/thumb-18.webp",
+        "assets/projects/aman-products-magazine/thumb-19.webp",
+        "assets/projects/aman-products-magazine/thumb-20.webp",
+        "assets/projects/aman-products-magazine/thumb-21.webp",
+        "assets/projects/aman-products-magazine/thumb-22.webp",
+        "assets/projects/aman-products-magazine/thumb-23.webp",
+        "assets/projects/aman-products-magazine/thumb-24.webp",
+        "assets/projects/aman-products-magazine/thumb-25.webp",
+        "assets/projects/aman-products-magazine/thumb-26.webp",
+        "assets/projects/aman-products-magazine/thumb-27.webp",
+        "assets/projects/aman-products-magazine/thumb-28.webp",
+        "assets/projects/aman-products-magazine/thumb-29.webp",
+        "assets/projects/aman-products-magazine/thumb-30.webp",
+        "assets/projects/aman-products-magazine/thumb-31.webp",
+        "assets/projects/aman-products-magazine/thumb-32.webp",
+        "assets/projects/aman-products-magazine/thumb-33.webp",
+        "assets/projects/aman-products-magazine/thumb-34.webp",
+        "assets/projects/aman-products-magazine/thumb-35.webp",
+        "assets/projects/aman-products-magazine/thumb-36.webp"
+      ],
+      "sections": [
+        {
+          "page": 1,
+          "title": "Front cover"
+        },
+        {
+          "page": 2,
+          "title": "Mobiles & tablets"
+        },
+        {
+          "page": 11,
+          "title": "Mobile accessories"
+        },
+        {
+          "page": 15,
+          "title": "Electronics"
+        },
+        {
+          "page": 16,
+          "title": "Televisions"
+        },
+        {
+          "page": 21,
+          "title": "Home appliances"
+        },
+        {
+          "page": 27,
+          "title": "Small home appliances"
+        },
+        {
+          "page": 34,
+          "title": "Aman branches & services"
+        }
+      ],
+      "assets": [
+        "assets/projects/aman-products-magazine/reader.js",
+        "assets/projects/aman-products-magazine/reader.css",
+        "assets/projects/aman-products-magazine/vendor/page-flip.browser.js",
+        "assets/projects/aman-products-magazine/vendor/LICENSE"
+      ]
+    },
+    "publishedAt": "2026-12-17T07:52:07.842Z"
+  },
+  "sourceFolder": "https://drive.google.com/drive/folders/11JqpgJf-CwK0i-V-y8HNwDjNf1V5W1NO",
+  "sourcePageCount": 36,
+  "sourceOrderingApproval": "Numeric filenames: 1–34, 36, 37; approved by owner to continue with existing files. No placeholder page.",
+  "sources": [
+    {
+      "sourceNumber": 1,
+      "originalName": "Monthly Magazine - Jul 26' (Complete).jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "a9eefd6c9e268196fef8bd59b7917aeaa42dbabb106df9364f09204852e149dc"
+    },
+    {
+      "sourceNumber": 2,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)2.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "a9834d3cb1f7cb105a4a1edacf1b382bb18ef37dd8aa8616a9ff94353276183a"
+    },
+    {
+      "sourceNumber": 3,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)3.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "815853807429eb166641430d9ac4ba59533c9f2d14a0b3af54df23e4003d85bd"
+    },
+    {
+      "sourceNumber": 4,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)4.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "06f847d235a2f269e9e483359e51dd01ce3c3dd573ae4367001282681ceb0ce9"
+    },
+    {
+      "sourceNumber": 5,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)5.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "6aef8ce8dd17210ef52bf946927b698c6aa07f1d9b500d6cd9a3e91ac680f6ef"
+    },
+    {
+      "sourceNumber": 6,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)6.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "c7af57fce1f159d4330b91a99b73d908ffe07f52d2d881c6e922d0a9a3a1e4f3"
+    },
+    {
+      "sourceNumber": 7,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)7.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "5928b8666fc328927c42b78c8f3392e64861f1ab197085300505580f3106e903"
+    },
+    {
+      "sourceNumber": 8,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)8.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "017d679001806e7da6a5be9ee4a92d35e6dc5f448b497d5c10d9a0a8cc07fdf4"
+    },
+    {
+      "sourceNumber": 9,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)9.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "7f2b005611cde488ef1190bf67d6bfdc47c2ab9d5c736046a166733abca97dc0"
+    },
+    {
+      "sourceNumber": 10,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)10.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "c9df0b5b647bdc37afd4ea6cf5fea231a645521927c081513e225a55cd94a0a3"
+    },
+    {
+      "sourceNumber": 11,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)11.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "e268e3422b80fd511cd965172359014b50d1013904c46ddec1afb5f901164c6e"
+    },
+    {
+      "sourceNumber": 12,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)12.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "57c5ee00cebb73d82819d033cc9059951af45ffe2077c52651c401ba3938fb19"
+    },
+    {
+      "sourceNumber": 13,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)13.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "5682b73a3d08f95975fdde52c475bb19a04965e852b8efcea77fcf915df610bc"
+    },
+    {
+      "sourceNumber": 14,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)14.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "641cc06ed393049d2b7919335e9c1a1c7c53099b499a889a251a508d39b5d0f2"
+    },
+    {
+      "sourceNumber": 15,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)15.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "b1074e016c2b06ac6e9c81028ebb1b970d724b545272ab3cfc30883e8702a9b0"
+    },
+    {
+      "sourceNumber": 16,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)16.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "d2d90fa3f1e20b4cb408fd692834cf5399a1b862622df58ca1369e26782d58c8"
+    },
+    {
+      "sourceNumber": 17,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)17.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "63cfbfeb40a81067dc6071d9e0f059143a15b064ab1955816d234b3d23e0eb21"
+    },
+    {
+      "sourceNumber": 18,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)18.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "50459a29fe84c4d35917a3863efaf4f0888edaf6a108510f823550340f47bee0"
+    },
+    {
+      "sourceNumber": 19,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)19.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "56835564c0223013f2c9bcae79b021444583a72515465648817f8b704dce5ab1"
+    },
+    {
+      "sourceNumber": 20,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)20.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "a103a604d133f6d6c5dc579d2df8e55c2ea4fd4d00adab0909d68413981735df"
+    },
+    {
+      "sourceNumber": 21,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)21.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "1b15f72baf5efca550988fbdc30bcfd3c8b6a9a2dceef041da2f7d134be82b8e"
+    },
+    {
+      "sourceNumber": 22,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)22.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "5ee96e13767e49ae30d83096d101fe840787f8d9e9ecd2c677dae041702aadf6"
+    },
+    {
+      "sourceNumber": 23,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)23.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "86895cd399f7f8636b1d78c0fed8062ddadf23e6bec3c34b9511b8cbc2e94a8b"
+    },
+    {
+      "sourceNumber": 24,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)24.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "e9dd269a464df5f50935e8d7ed12365b39baa8fb2eae16ddf8d8d692510f0229"
+    },
+    {
+      "sourceNumber": 25,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)25.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "b8cc49b6982977bdccc540f6c3ad540e11cd81e6379e380c3e13716625fb3099"
+    },
+    {
+      "sourceNumber": 26,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)26.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "ba3b56bf46c524ef2ac4026308bd88e4f5ab023e457563c0de2151b45c8409a8"
+    },
+    {
+      "sourceNumber": 27,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)27.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "25264f6a1049caaf6ae344f4ec24561e9ecea917199f8caaa30fbc2a142f5c0a"
+    },
+    {
+      "sourceNumber": 28,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)28.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "4ba0f4f42c4e2c094ec5210591cb9c781b324a34db1ade2502a83d18446baf80"
+    },
+    {
+      "sourceNumber": 29,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)29.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "ad12d409c61fc436beaf0c775c647f8941b9e6ee2f57bdd5c9a535c160c7f315"
+    },
+    {
+      "sourceNumber": 30,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)30.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "0fab9b5e73a5a6c010d78ee54a42902d32467dd8f4d070b01d7d05edad1f1246"
+    },
+    {
+      "sourceNumber": 31,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)31.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "1c196189f97e4a75f823622d003d59f00694b8ab71606ec692c4daed5e9ac269"
+    },
+    {
+      "sourceNumber": 32,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)32.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "a3e1862d455520e24366d6b07bba130ed2d51f2632595e25fc2a1e0e59f53295"
+    },
+    {
+      "sourceNumber": 33,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)33.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "6dfa37909352fe822cb4e21a2408bccc6ab67f172de1dac8bae8505f1048475f"
+    },
+    {
+      "sourceNumber": 34,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)34.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "d2494c4d88dbf781f3b638b453a22eca4a0766047cd63132a04c07bcc1a186e7"
+    },
+    {
+      "sourceNumber": 36,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)36.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "e23ecab23201a3f37a30f5e024aa59615f6d96235143ec841856e6f4102fe45d"
+    },
+    {
+      "sourceNumber": 37,
+      "originalName": "Monthly Magazine - Jul 26' (Complete)37.jpg",
+      "dimensions": [
+        2480,
+        3508
+      ],
+      "sha256": "bfb8481cb09ba56adfcc1ffba602f4b39e63cd0b280715591cfad68ba56f3c7f"
+    }
+  ],
+  "logo": {
+    "status": "published-approved-cover",
+    "request": "Use complete owner-supplied Aman logo without modification or redrawing",
+    "asset": "review/assets/portfolio-cover-exact-logo.svg",
+    "sha256": "de8ccf0c6a199b32290f06fc725ad8707d6fd44e1041bcef7faca04cca3172bb",
+    "logoSourceURL": "https://drive.google.com/file/d/1QO3JMEEJezCICSdyIveRCaDqcOm-eyLX/view",
+    "logoOriginalName": "Aman Logo A-02.png",
+    "logoSHA256": "52553d44089c92f7add07e610c5ad8286f19b2910a6db96d705812a00efa9c28",
+    "logoDimensions": [
+      4500,
+      1728
+    ],
+    "logoBytesUnchanged": true,
+    "logoComposition": "Full-frame original PNG rendered proportionally, no crop, recolour, filter, redraw or opacity change.",
+    "originalMagazinePagesChanged": false
+  },
+  "assetsManifest": "web-assets.json",
+  "webPreparation": "Full-frame full-resolution WebP copies, quality 94, with the original embedded ICC profiles. Original JPEG masters remain unchanged in the private preparation.",
+  "presentation": "Isolated RTL reading canvas in the native project, with spreads/single pages, paper folding, page/chapter/index navigation, zoom/pan/pinch, fullscreen and reduced motion. A separate native 37-image cover/original-page gallery remains available.",
+  "license": "StPageFlip / page-flip 2.0.7, MIT, bundled locally with LICENSE.",
+  "verification": {
+    "interactionGroupsPassed": 13,
+    "javascriptErrors": [],
+    "standaloneExternalRequests": [],
+    "testedWidths": [
+      320,
+      390,
+      768,
+      1440
+    ],
+    "unchangedOriginals": 36,
+    "htmlSHA256": "9e7492713d134e5a6cbdb8fe0d664ab3e20c35ad01127ea86a23b455f8806b56",
+    "exactOriginalLogoVerified": true,
+    "adminTestsPassed": 14,
+    "sortingTestsPassed": 4,
+    "readerInteractionGroupsPassed": 12,
+    "nativeWebsiteGroupsPassed": 6,
+    "publicAssets": 80
+  },
+  "nextProject": "Awaiting owner artwork; current queue complete."
+}

@@ -224,6 +224,38 @@ test('campaign introductions can name their section without inventing a typeface
     assert(!publicContent(JSON.stringify(content)).categories.some(category => category.projects.some(item => item.id === project.id)));
 });
 
+test('magazines keep a local reader, aligned original pages and private dependent assets', () => {
+    const content = privateProjectFixture();
+    const project = content.categories[0].projects[0];
+    const prefix = `assets/projects/${project.id}/`;
+    project.galleryImages = [prefix + 'page-01.webp', prefix + 'page-02.webp'];
+    project.magazine = {
+        version: 1, edition: 'July 2026', direction: 'rtl', readerUrl: prefix + 'reader.html',
+        introduction: 'Read the original layouts as facing pages or individual pages.',
+        captions: ['Front cover', 'Product page'], thumbnails: [prefix + 'thumb-01.webp', prefix + 'thumb-02.webp'],
+        sections: [{ page: 1, title: 'Cover' }, { page: 2, title: 'Products' }], assets: [prefix + 'reader.js'],
+    };
+    assert.doesNotThrow(() => validateContent(content));
+    assert(!mediaReferences(publicContent(JSON.stringify(content))).has(prefix + 'reader.html'));
+    project.placeholder = false;
+    const references = mediaReferences(publicContent(JSON.stringify(content)));
+    for (const name of ['reader.html', 'reader.js', 'thumb-01.webp', 'page-02.webp']) assert(references.has(prefix + name));
+    project.visible = false;
+    assert(!mediaReferences(publicContent(JSON.stringify(content))).has(prefix + 'thumb-01.webp'));
+    project.visible = true;
+    project.magazine.readerUrl = 'https://example.com/reader.html';
+    assert.throws(() => validateContent(content), /local HTML reader/);
+    project.magazine.readerUrl = prefix + 'reader.html';
+    project.magazine.thumbnails.pop();
+    assert.throws(() => validateContent(content), /every original page/);
+    project.magazine.thumbnails.push(prefix + 'thumb-02.webp');
+    project.magazine.sections[1].page = 3;
+    assert.throws(() => validateContent(content), /original pages in reading order/);
+    project.magazine.sections[1].page = 2;
+    project.magazine.assets[0] = prefix + '../private.js';
+    assert.throws(() => validateContent(content));
+});
+
 test('outdoor scenes validate references and remain protected with their owning project', () => {
     const content = privateProjectFixture();
     const project = content.categories[0].projects[0];
