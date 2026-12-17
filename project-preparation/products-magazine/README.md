@@ -4,6 +4,8 @@ The owner reviewed the draft and complete original-logo cover, then explicitly a
 
 Project: https://hboghdady.com/project.html?id=aman-products-magazine
 
+Following the owner's theme review, the public page title, background, actions, panels and reading interface use the shared website theme. Aman colours remain in the supplied artwork and approved cover. See `../site-theme-consistency-2026-12-17.md`; original media and the publication timestamp are unchanged.
+
 The project is canonical under **Magazines & Catalogues**, with **Printings** as an additional category. The July 2026 magazine has 36 supplied pages in the owner-approved numeric filename order: 1–34, 36, 37. No blank or invented page was added. The unchanged original cover starts the reader; the supplied closing artwork ends it.
 
 The native portfolio page includes the approved landscape cover, a short introduction, eight chapter links and a right-to-left flipbook. Desktop uses facing pages; mobile uses one page. Physical page folds, touch gestures, thumbnail index, keyboard navigation, zoom/pan/pinch, fullscreen and reduced motion are supported. An additional native gallery provides the cover plus all 36 captioned original pages with enlargement and swipes. The reader follows the current project data and owner-preview state.

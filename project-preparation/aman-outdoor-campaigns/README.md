@@ -4,6 +4,8 @@ The owner reviewed the complete draft and explicitly authorized production publi
 
 Project: https://hboghdady.com/project.html?id=aman-outdoor-campaigns
 
+Following the owner's theme review, the public page, campaign headings, panels and presentation controls use the shared website theme. Original artwork, mockups and video colours remain unchanged. See `../site-theme-consistency-2026-12-17.md`; the publication timestamp is preserved.
+
 Two campaigns remain within one canonical Outdoors project: **Summer 2025** and **Aman 10th Anniversary 26'**. The approved scope uses only files in the supplied source archives. Earlier Samsung Poly Mega references absent from those archives were excluded by owner instruction.
 
 ## Media and presentation
