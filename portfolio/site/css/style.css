@@ -49,14 +49,11 @@ button, input, textarea { font: inherit; color: inherit; }
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.brand-logo {
-  background: linear-gradient(-45deg, #00ffff, #ff00ff, #ffff00, #00ff00);
-  background-size: 400% 400%;
-  animation: liquidFlow 4s ease infinite;
+.liquid-gradient, .brand-logo {
+  background: linear-gradient(90deg, #ed00ff 0%, #a855f7 48%, #38bdf8 100%);
 }
 
 .liquid-gradient {
-  background: linear-gradient(90deg, #ed00ff 0%, #a855f7 48%, #38bdf8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -73,7 +70,7 @@ button, input, textarea { font: inherit; color: inherit; }
 /* Keep large gradient headings open and readable across every page. */
 .liquid-gradient:is(h1, h2, h3, h4, h5, h6) { letter-spacing: .015em; }
 
-/* Preserve the logo's existing colour animation. */
+/* Keep the logo on the same fixed gradient as the text. */
 .brand-logo {
   display: block;
   width: 100%;
@@ -82,12 +79,6 @@ button, input, textarea { font: inherit; color: inherit; }
   mask: url('../assets/hb-logo-mask.png') center / contain no-repeat;
 }
 .brand-logo[hidden], [data-profile-portrait][hidden] { display: none; }
-
-@keyframes liquidFlow {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
 
 @keyframes float {
   0%, 100% { transform: translateY(0px); }

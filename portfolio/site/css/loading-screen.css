@@ -14,10 +14,10 @@ html.site-loading { overflow: hidden; }
 .site-splash-emblem { width: clamp(7.5rem, 25vw, 10rem); aspect-ratio: 1; position: relative; }
 .site-splash-logo {
     position: absolute; inset: 0; display: block;
-    background: linear-gradient(-45deg, #00ffff, #ff00ff, #ffff00, #00ff00); background-size: 400% 400%;
+    background: linear-gradient(90deg, #ed00ff 0%, #a855f7 48%, #38bdf8 100%);
     mask: url('../assets/hb-loading-mask.png') center / contain no-repeat;
     -webkit-mask: url('../assets/hb-loading-mask.png') center / contain no-repeat;
-    animation: splash-colour 4s ease infinite, splash-breathe 2.6s ease-in-out infinite;
+    animation: splash-breathe 2.6s ease-in-out infinite;
 }
 .site-splash-name { margin: 0; font: 600 clamp(.85rem, 2.8vw, 1rem)/1.6 'Sora', sans-serif; letter-spacing: .12em; }
 .site-splash-progress { width: 5.5rem; height: 2px; overflow: hidden; border-radius: 2px; background: #a8abcf24; }
@@ -27,7 +27,6 @@ html.site-loading { overflow: hidden; }
 }
 .site-splash-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .site-loading-enabled .site-splash.is-leaving { opacity: 0; visibility: hidden; }
-@keyframes splash-colour { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 @keyframes splash-breathe { 0%,100% { transform: scale(.97); opacity: .85; } 50% { transform: scale(1); opacity: 1; } }
 @keyframes splash-progress { 0% { transform: translateX(-110%); } 100% { transform: translateX(220%); } }
 @media (prefers-reduced-motion: reduce) {
