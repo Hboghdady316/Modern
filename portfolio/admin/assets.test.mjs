@@ -5,7 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../site/', import.meta.url));
 
-test('homepage sharing metadata is static and points to a real social-sized JPEG', async () => {
+test('homepage sharing metadata is static and points to a real square JPEG', async () => {
   const html = await readFile(path.join(root, 'index.html'), 'utf8');
   const head = html.split('</head>')[0];
   const tags = [...head.matchAll(/<meta\s+(?:property|name)="([^"]+)"\s+content="([^"]*)"\s*\/?\s*>/g)];
@@ -17,7 +17,7 @@ test('homepage sharing metadata is static and points to a real social-sized JPEG
   assert.equal(values.get('og:url'), 'https://hboghdady.com/');
   assert.equal(values.get('og:type'), 'website');
   assert.equal(values.get('og:image:secure_url'), values.get('og:image'));
-  assert.equal(values.get('twitter:card'), 'summary_large_image');
+  assert.equal(values.get('twitter:card'), 'summary');
   assert.equal(values.get('twitter:image'), values.get('og:image'));
   const imageUrl = new URL(values.get('og:image'));
   assert.equal(imageUrl.origin, 'https://hboghdady.com');
@@ -36,7 +36,7 @@ test('homepage sharing metadata is static and points to a real social-sized JPEG
     assert.ok(length >= 2);
     offset += length + 2;
   }
-  assert.deepEqual(dimensions, [1200, 630]);
+  assert.deepEqual(dimensions, [1200, 1200]);
   assert.equal(values.get('og:image:width'), String(dimensions[0]));
   assert.equal(values.get('og:image:height'), String(dimensions[1]));
   assert.equal(values.get('og:image:type'), 'image/jpeg');
