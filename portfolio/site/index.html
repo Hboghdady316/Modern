@@ -265,13 +265,14 @@
               <div class="card-title">💬 Send a Message</div>
             </div>
             <div class="card-body">
-              <form class="contact-form" id="contact-form">
+              <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                <input type="hidden" name="access_key" value="ac82e1f1-a2f9-4b5f-a269-f20b17dcd04f" />
                 <label>Inquiry type <select name="type" class="input"><option value="project">Project inquiry</option><option value="job">Job opportunity</option><option value="other">Collaboration / other</option></select></label>
                 <label>Name <input class="input" name="name" autocomplete="name" maxlength="150" required /></label>
                 <label>Email <input class="input" name="email" type="email" autocomplete="email" maxlength="250" required /></label>
                 <div id="inquiry-fields"></div>
                 <label>Message <textarea class="textarea" name="message" maxlength="5000" required></textarea></label>
-                <label hidden>Leave blank <input name="website" tabindex="-1" autocomplete="off"></label>
+                <label hidden>Leave blank <input name="botcheck" tabindex="-1" autocomplete="off"></label>
                 <p><a href="privacy.html">How inquiry information is used</a></p>
                 <p id="inquiry-status" role="status"></p>
                 <button type="submit" class="btn btn-lg btn-cyan-solid glass-morphism hover-glow" style="width:100%;">
@@ -347,7 +348,7 @@
 <script type="module" src="js/timeline.js?v=6a5ccaaa18c9"></script>
 <script type="module" src="js/widgets.js?v=a671a3a007c8"></script>
 <script type="module" src="js/blog.js"></script>
-<script type="module" src="js/contact.js?v=ab96a7b39a5f"></script>
+<script type="module" src="js/contact.js?v=20e4cf9b3233"></script>
 <script type="module" src="js/services.js"></script>
 <script type="module" src="js/home-navigation.js"></script>
 </body>

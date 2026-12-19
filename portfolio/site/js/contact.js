@@ -1,5 +1,6 @@
 import { styleSelects } from "./select-menu.js";
 import { siteContent, whenReady } from './site-content.js';
+import { sendInquiry } from './inquiry-delivery.js';
 
 whenReady(() => {
     const profile = siteContent.profile;
@@ -51,11 +52,11 @@ whenReady(() => {
     form.addEventListener('submit', async event => {
         event.preventDefault();
         const status = document.getElementById('inquiry-status'), button = form.querySelector('button[type=submit]');
+        if (button.disabled) return;
         button.disabled = true;
         status.textContent = 'Sending…';
         try {
-            const response = await fetch('/api/inquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(Object.fromEntries(new FormData(form))) });
-            if (!response.ok) throw Error((await response.json()).error);
+            await sendInquiry(Object.fromEntries(new FormData(form)), { accessKey: form.elements.access_key?.value, pageUrl: location.origin + location.pathname });
             status.textContent = 'Message sent. Thank you for getting in touch.';
             form.reset(); refreshFields();
         } catch (e) {

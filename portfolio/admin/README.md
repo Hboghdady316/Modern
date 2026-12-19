@@ -26,6 +26,14 @@ Open [Admin](http://127.0.0.1:8080/admin/) and [Website](http://127.0.0.1:8080/)
 
 ## Production handover
 
+### Published static-site inquiries
+
+The GitHub Pages website sends inquiries directly to Web3Forms through `portfolio/site/js/inquiry-delivery.js`. Both public forms have a public Web3Forms access key; it is an email routing identifier intended for client-side use, not a secret credential. Manage the form and verified recipient in the owner's Web3Forms dashboard. The sender's email is explicitly set as `replyto`, with inquiry-specific subjects and all supplied optional fields. A successful provider response is required before clearing the form; failures retain the visitor's input. The hidden `botcheck` field and the provider's enabled spam filtering protect submissions.
+
+Local static previews use the same delivery integration and send real email. Use clearly labelled, owner-authorized tests. The Node server's `/api/inquiry` webhook below remains a separate server-hosted option; GitHub Pages does not execute it. Verify actual inbox delivery and the email's Reply-To header after changing the key or provider.
+
+Run `node --test portfolio/site/js/inquiry-delivery.test.mjs` for the public delivery adapter's tests.
+
 The existing static preview and GitHub Pages cannot run this Node/SQLite app. SQLite is the default for this single-server portfolio. Reconsider PostgreSQL if deployment requires multiple app servers sharing one database or sustained concurrent writes. Deploy to a Node 24 host with a persistent disk and an HTTPS reverse proxy on the same machine. Proxy the canonical Host over to the loopback listener. Set secrets through the host configuration; never commit them.
 
 | Setting | Purpose |
