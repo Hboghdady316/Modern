@@ -5,6 +5,43 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../site/', import.meta.url));
 
+test('homepage sharing metadata is static and points to a real social-sized JPEG', async () => {
+  const html = await readFile(path.join(root, 'index.html'), 'utf8');
+  const head = html.split('</head>')[0];
+  const tags = [...head.matchAll(/<meta\s+(?:property|name)="([^"]+)"\s+content="([^"]*)"\s*\/?\s*>/g)];
+  const values = new Map(tags.map(([, key, value]) => [key, value]));
+  for (const key of ['og:title', 'og:description', 'og:url', 'og:image', 'og:image:alt']) {
+    assert.equal(tags.filter(([, name]) => name === key).length, 1, `${key} must be available once without running JavaScript`);
+    assert.ok(values.get(key));
+  }
+  assert.equal(values.get('og:url'), 'https://hboghdady.com/');
+  assert.equal(values.get('og:type'), 'website');
+  assert.equal(values.get('og:image:secure_url'), values.get('og:image'));
+  assert.equal(values.get('twitter:card'), 'summary_large_image');
+  assert.equal(values.get('twitter:image'), values.get('og:image'));
+  const imageUrl = new URL(values.get('og:image'));
+  assert.equal(imageUrl.origin, 'https://hboghdady.com');
+  assert.equal(imageUrl.search, '');
+  const bytes = await readFile(path.join(root, imageUrl.pathname));
+  assert.equal(bytes.readUInt16BE(0), 0xffd8, 'social image must be JPEG data');
+  assert.ok(bytes.length < 5_000_000, 'social image must fit the LinkedIn sharing size limit');
+  let dimensions;
+  for (let offset = 2; offset < bytes.length - 9;) {
+    assert.equal(bytes[offset], 0xff);
+    const marker = bytes[offset + 1], length = bytes.readUInt16BE(offset + 2);
+    if ([0xc0, 0xc1, 0xc2].includes(marker)) {
+      dimensions = [bytes.readUInt16BE(offset + 7), bytes.readUInt16BE(offset + 5)];
+      break;
+    }
+    assert.ok(length >= 2);
+    offset += length + 2;
+  }
+  assert.deepEqual(dimensions, [1200, 630]);
+  assert.equal(values.get('og:image:width'), String(dimensions[0]));
+  assert.equal(values.get('og:image:height'), String(dimensions[1]));
+  assert.equal(values.get('og:image:type'), 'image/jpeg');
+});
+
 test('every public page resolves Three.js from bundled local assets', async () => {
   const pages = ['index.html', 'work.html', 'services.html', 'contact.html', 'privacy.html', 'project.html', '404.html', ...(await readdir(path.join(root, 'portfolio'))).filter(file => file.endsWith('.html')).map(file => `portfolio/${file}`)];
   for (const page of pages) {
