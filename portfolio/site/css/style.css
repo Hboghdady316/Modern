@@ -49,19 +49,20 @@ button, input, textarea { font: inherit; color: inherit; }
   border: 1px solid rgba(255, 255, 255, 0.2);
 }
 
-.liquid-gradient, .brand-logo {
+.brand-logo {
   background: linear-gradient(-45deg, #00ffff, #ff00ff, #ffff00, #00ff00);
   background-size: 400% 400%;
   animation: liquidFlow 4s ease infinite;
 }
 
 .liquid-gradient {
+  background: linear-gradient(90deg, #ed00ff 0%, #a855f7 48%, #38bdf8 100%);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
   color: transparent;
   display: inline-block;
-  /* Keep glyph edges and descenders inside the animated gradient. */
+  /* Keep glyph edges and descenders inside the gradient. */
   line-height: 1.2;
   padding: .12em .16em;
   min-width: 0;
@@ -72,7 +73,7 @@ button, input, textarea { font: inherit; color: inherit; }
 /* Keep large gradient headings open and readable across every page. */
 .liquid-gradient:is(h1, h2, h3, h4, h5, h6) { letter-spacing: .015em; }
 
-/* The logo uses the same animated gradient as the owner's name. */
+/* Preserve the logo's existing colour animation. */
 .brand-logo {
   display: block;
   width: 100%;
