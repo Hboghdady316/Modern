@@ -12,10 +12,10 @@ whenReady(() => {
         phone: '<path d="m5 3 4 1 1 5-3 2a16 16 0 0 0 6 6l2-3 5 1 1 4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"/>',
     };
     const actions = [
-        { name: 'Email', href: `mailto:${profile.email}`, icon: 'mail', available: profile.email },
-        { name: 'LinkedIn', href: linkedin?.url, icon: 'linkedin', available: linkedin },
+        { name: 'E-Mail', href: `mailto:${profile.email}`, icon: 'mail', available: profile.email },
         { name: 'WhatsApp', href: `https://wa.me/${phone}`, icon: 'message', available: phone },
-        { name: 'Make a Call', href: `tel:+${phone}`, icon: 'phone', available: phone },
+        { name: 'LinkedIn', href: linkedin?.url, icon: 'linkedin', available: linkedin },
+        { name: 'Make A Call', href: `tel:+${phone}`, icon: 'phone', available: phone },
     ];
     const wrap = document.getElementById('contact-actions');
     const links = actions.filter(link => link.available).map(link => {
