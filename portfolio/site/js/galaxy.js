@@ -189,9 +189,12 @@ function initScene(container, onUnavailable) {
       ring.rotation.x = Math.PI / 2;
       group.add(ring);
 
-      const label = document.createElement("div");
+      const label = document.createElement("button");
+      label.type = 'button';
       label.className = "skills-label";
       label.textContent = project.name;
+      label.setAttribute('aria-label', `Explore ${project.name}`);
+      label.addEventListener('click', () => openModal(project));
       const labelObj = new CSS2DObject(label);
       labelObj.position.set(0, -0.8, 0);
       group.add(labelObj);
@@ -301,21 +304,9 @@ async function init() {
     return;
   }
 
-  const access = document.querySelector('.category-access');
-  access.replaceChildren();
-  projectsData.forEach(category => {
-    const entry = document.createElement('div'); entry.className = 'category-entry glass-morphism';
-    const button = document.createElement('button'); button.type = 'button'; button.className = 'btn btn-md btn-ghost'; button.dataset.categoryDetails = category.id; button.textContent = category.name;
-    const link = document.createElement('a'); link.href = previewLink(category.url); link.textContent = 'View Projects ↗'; link.setAttribute('aria-label', `View ${category.name} projects`);
-    entry.append(button, link); access.append(entry);
-  });
   initFilters();
   initArrangement();
   initModalClose();
-  document.querySelectorAll("[data-category-details]").forEach((button) => {
-    const category = projectsData.find((item) => item.id === button.dataset.categoryDetails);
-    if (category) button.addEventListener("click", () => openModal(category));
-  });
 
   function useFallback() {
     try { sceneApi?.dispose?.(); } catch (error) { console.warn('Could not release Galaxy graphics.', error); }
