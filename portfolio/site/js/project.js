@@ -4,11 +4,11 @@ import { renderFlavourPresentation } from './flavour-presentation.js';
 import { renderBrandPresentation } from './brand-presentation.js?v=32cedd552eee';
 import { renderProjectVideos } from './project-videos.js?v=04e760da98ac';
 import { renderOutdoorPresentation } from './outdoor-presentation.js?v=16223898ac8e';
-import { renderMagazinePresentation } from './magazine-presentation.js?v=a70a04a13844';
+import { renderMagazinePresentation } from './magazine-presentation.js?v=b3ef9a428a6b';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 
-const project = projects.get(new URLSearchParams(location.search).get('id'));
+const project = projects.get(document.body.dataset.projectId || new URLSearchParams(location.search).get('id'));
 const byId = id => document.getElementById(id);
 const detail = byId('project-detail');
 const actions = byId('project-actions');
@@ -31,7 +31,7 @@ function make(tag, className, text) {
 
 function action(href, text, primary = false) {
     const anchor = href.startsWith('#') ? element('a', text) : link(href, text);
-    if (href.startsWith('#')) anchor.href = href;
+    if (href.startsWith('#')) anchor.href = location.pathname + location.search + href;
     anchor.className = 'project-action' + (primary ? ' project-action-primary' : '');
     return anchor;
 }
@@ -71,7 +71,6 @@ if (!project) {
     const hero = document.querySelector('.project-hero');
     if (/^#[0-9a-f]{6}$/i.test(category?.color)) hero.style.setProperty('--project-glow', category.color);
     byId('project-title').textContent = project.title;
-    document.title = `${project.title} | ${siteContent.profile.name}`;
     byId('project-kicker').textContent = project.placeholder ? 'LAYOUT PREVIEW' : category?.name || 'SELECTED WORK';
     const trail = byId('project-trail');
     if (category) trail.append(' / ', link(category.url, category.name));

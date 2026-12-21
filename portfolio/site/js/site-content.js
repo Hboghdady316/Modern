@@ -1,10 +1,11 @@
 import { takeNavigationContent, offerNavigationContent } from './navigation-content.js';
 import { homeSectionOrder, homeSectionVisible } from './home-layout.js';
+import { applyPageMetadata } from './seo-metadata.js?v=fe67ab9c4d67';
 import "./site-header.js";
 export const isPreview = new URLSearchParams(location.search).get('preview') === '1';
 export function previewLink(href) {
     if (!isPreview) return href;
-    const url = new URL(href, location.href);
+    const url = new URL(href, document.baseURI);
     if (url.origin !== location.origin) return href;
     url.searchParams.set('preview', '1');
     return url.href;
@@ -77,7 +78,7 @@ export function escapeHtml(value) {
 }
 export function applySiteContent() {
     const p = siteContent.profile;
-    if (!document.body.dataset.category && !document.body.dataset.portfolioPage) document.title = p.siteTitle || `${p.name}: ${p.role}`;
+    applyPageMetadata(siteContent);
     const set = (selector, text) => document.querySelectorAll(selector).forEach(element => { element.textContent = text; });
     set('.hero-role', p.role);
     if (isPreview) for (const anchor of document.querySelectorAll('a[href]')) {

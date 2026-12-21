@@ -383,6 +383,9 @@ test('owner sign-in, drafts, publishing, private media, recovery and inbox deliv
     assert.equal((rawHome.match(/<a class="fallback-planet"/g) || []).length, initial.categories.length);
     assert.equal((rawHome.match(/class="timeline-item(?: reverse)?"/g) || []).length, initial.timeline.length);
     assert.match(rawHome, /id="initial-site-content"/);
+    assert.equal((rawHome.match(/property="og:title"/g) || []).length, 1);
+    assert.equal((rawHome.match(/rel="canonical"/g) || []).length, 1);
+    assert.match(rawHome, /jobTitle[^<]+Senior Graphic Designer/);
     const menu = html => [...html.match(/<nav\b(?=[^>]*aria-label="Main navigation")(?=[^>]*class="site-menu")[^>]*>([\s\S]*?)<\/nav>/)[1].matchAll(/>([^<>]+)<\/a>/g)].map(match => match[1]);
     assert.deepEqual(menu(rawHome), menu(rawContact));
     const footer = html => html.match(/<footer id="site-footer" class="shared-footer">([\s\S]*?)<\/footer>/)?.[1];

@@ -1,6 +1,6 @@
 # Portfolio publishing
 
-The portfolio website is `portfolio/site`, deployed from `main` to https://hboghdady.com by GitHub Pages. The original unused Next.js template has been removed. Root development commands run the local portfolio editor; `npm run build` validates the static site.
+The portfolio website is `portfolio/site`, deployed from `main` to https://hboghdady.com by GitHub Pages. The original unused Next.js template has been removed. Root development commands run the local portfolio editor; `npm run build` prepares public SEO metadata and validates the static site. Generated project sharing pages in `portfolio/site/projects` come from `project.html` and published content; edit the sources and rebuild.
 
 ## Page loading and transitions
 

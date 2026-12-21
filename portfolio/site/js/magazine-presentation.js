@@ -18,7 +18,7 @@ export function renderMagazinePresentation(project, { section, make, artwork, as
     const direct = make('a', 'project-action', 'Open the reader on its own');
     direct.href = readerUrl;
     const readAction = make('a', 'project-action project-action-primary', 'Read the magazine');
-    readAction.href = '#project-magazine';
+    readAction.href = location.pathname + location.search + '#project-magazine';
     actions.append(readAction);
     const chapters = make('nav', 'magazine-chapters');
     chapters.setAttribute('aria-label', 'Magazine chapters');

@@ -1,6 +1,6 @@
 import { markProjectTransition } from './transition-elements.js';
 import { bindBackdropClose } from './dialog-controls.js';
-import { siteContent, previewLink } from "./site-content.js";
+import { siteContent, isPreview, previewLink } from "./site-content.js";
 import { portfolioCategories } from "./portfolio-data.js";
 import { styleSelects } from './select-menu.js';
 import { populateSort, sortProjects, saveCollectionState } from './project-sorting.js';
@@ -11,7 +11,6 @@ const artworkSource = (value = '') => value.replace(/^(?:\.\.\/)?assets\//, '../
 const categoryId = document.body.dataset.category === 'dynamic' ? new URLSearchParams(location.search).get('id') : document.body.dataset.category;
 const category = siteContent.categories.find((item) => item.id === categoryId) || { id: document.body.dataset.category, name: document.querySelector('h1').textContent, visible: false, description: 'This collection is currently unavailable.', formats: [], projects: [] };
 const categoryProjects = category.visible ? category.projects.filter(project => project.visible) : [];
-document.title = `${category.name} | ${siteContent.profile.name}`;
 document.querySelector('h1').textContent = category.name;
 document.querySelector('.breadcrumb [aria-current]').textContent = category.name;
 document.querySelector('.intro-copy').textContent = category.description;
@@ -89,7 +88,7 @@ function renderProjects() {
     image.onerror = () => { image.onerror = null; image.src = '../assets/placeholder.svg'; };
     image.alt = project.alt || (project.placeholder ? `Placeholder composition for ${project.title}` : project.title);
     const link = row.querySelector(".view-button");
-    link.href = previewLink(`../project.html?id=${encodeURIComponent(project.id)}`);
+    link.href = previewLink(isPreview ? `../project.html?id=${encodeURIComponent(project.id)}` : `../projects/${encodeURIComponent(project.id)}.html`);
     link.textContent = "View project";
     link.setAttribute("aria-label", `View project: ${project.title}`);
     const thumbnail = row.querySelector(".project-thumb");

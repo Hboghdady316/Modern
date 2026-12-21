@@ -3,6 +3,7 @@ import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { randomBytes, randomUUID, createHash, timingSafeEqual } from 'node:crypto';
+import { pageMetadata, replacePageMetadata, publicProjects, siteOrigin } from '../site/js/seo-metadata.js';
 import { openStore, publicContent, mediaReferences } from './store.mjs';
 import { renderPublicPage } from './public-page.mjs';
 import { validateContent } from './validation.mjs';
@@ -219,15 +220,15 @@ export function createAdminServer(root = repoRoot, options = {}) {
             }
             if (pathname === '/robots.txt') {
                 res.writeHead(200, { 'Content-Type': 'text/plain; charset=utf-8' });
-                return res.end('User-agent: *\nDisallow: /admin/\nDisallow: /api/\nDisallow: /*preview=1\n' + (origin ? `Sitemap: ${origin}/sitemap.xml\n` : ''));
+                return res.end(`User-agent: *\nDisallow: /admin/\nDisallow: /api/\nSitemap: ${siteOrigin}/sitemap.xml\n`);
             }
             if (pathname === '/sitemap.xml' && origin) {
                 const content = publicContent(store.get('published'));
                 const routes = ['/', '/work.html', '/services.html', '/contact.html', '/privacy.html',
                     ...content.categories.map(c => '/' + c.url),
-                    ...new Set(content.categories.flatMap(c => c.projects.map(p => '/project.html?id=' + encodeURIComponent(p.id))))];
+                    ...publicProjects(content).map(p => '/projects/' + p.id + '.html')];
                 res.writeHead(200, { 'Content-Type': 'application/xml; charset=utf-8', 'Cache-Control': 'no-store' });
-                return res.end(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(route => `<url><loc>${escape(origin + route)}</loc></url>`).join('')}</urlset>`);
+                return res.end(`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.map(route => `<url><loc>${escape(siteOrigin + route)}</loc></url>`).join('')}</urlset>`);
             }
             if (pathname.startsWith('/data/')) return json(res, 404, { error: 'Not found.' });
             const isAdmin = pathname === '/admin' || pathname.startsWith('/admin/');
@@ -256,28 +257,14 @@ export function createAdminServer(root = repoRoot, options = {}) {
                 const url = new URL(req.url, expectedOrigin);
                 const preview = url.searchParams.get('preview') === '1';
                 const content = preview && active ? JSON.parse(store.get('draft')) : publicContent(store.get('published'));
-                const profile = content.profile;
-                const project = pathname === '/project.html' && content.categories.flatMap(c => c.projects).find(p => p.id === url.searchParams.get('id'));
+                const projectId = pathname === '/project.html' ? url.searchParams.get('id') : pathname.match(/^\/projects\/([a-z0-9-]+)\.html$/)?.[1];
+                const project = publicProjects(content).find(p => p.id === projectId);
                 const category = content.categories.find(c => pathname === '/portfolio/category.html' ? c.id === url.searchParams.get('id') : '/' + c.url === pathname);
-                if (!preview && ((pathname === '/project.html' && !project) || (pathname.startsWith('/portfolio/') && !category))) status = 404;
+                if (!preview && (((pathname === '/project.html' || pathname.startsWith('/projects/')) && !project) || (pathname.startsWith('/portfolio/') && !category))) status = 404;
                 const html = !preview || active
                     ? renderPublicPage(bytes.toString(), content, { origin: expectedOrigin, pathname, preview })
                     : bytes.toString();
-                const title = project || category ? (project?.title || category.name) + ' | ' + profile.name
-                    : pathname === '/' || pathname === '/index.html' ? profile.siteTitle || profile.name + ' | ' + profile.role
-                    : html.match(/<title>(.*?)<\/title>/)?.[1] || profile.name;
-                const description = project?.description || category?.description || ((pathname === '/' || pathname === '/index.html') && profile.siteDescription);
-                const image = project?.image || category?.image || profile.shareImage;
-                const canonical = new URL(pathname === '/index.html' ? '/' : pathname, expectedOrigin);
-                if (project) canonical.searchParams.set('id', project.id);
-                if (category && pathname === '/portfolio/category.html') canonical.searchParams.set('id', category.id);
-                const tags = preview || status === 404 ? '<meta name="robots" content="noindex,nofollow">' :
-                    `<link rel="canonical" href="${escape(canonical.href)}"><meta property="og:url" content="${escape(canonical.href)}"><meta property="og:title" content="${escape(title)}">` +
-                    (description ? `<meta property="og:description" content="${escape(description)}">` : '') +
-                    (image ? `<meta property="og:image" content="${escape(new URL(image.replace(/^\.\.\//, ''), expectedOrigin + '/').href)}">` : '');
-                bytes = Buffer.from(html.replace(/<title>.*?<\/title>/, () => `<title>${escape(title)}</title>`)
-                    .replace(/<meta name="description"[^>]*>/, tag => description ? `<meta name="description" content="${escape(description)}">` : tag)
-                    .replace('</head>', () => tags + '</head>'));
+                bytes = Buffer.from(replacePageMetadata(html, pageMetadata(content, url.href, { notFound: status === 404 })));
             }
             const headers = { 'Content-Type': type, 'Content-Length': bytes.length, 'Cache-Control': 'no-store', 'X-Content-Type-Options': 'nosniff', 'Referrer-Policy': 'same-origin' };
             if (isAdmin)

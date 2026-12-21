@@ -15,7 +15,7 @@ function clearSharedElements() {
     namedElements = [];
 }
 function projectId(url) {
-    return url?.pathname.endsWith('/project.html') ? url.searchParams.get('id') : null;
+    return url?.pathname.endsWith('/project.html') ? url.searchParams.get('id') : url?.pathname.match(/\/projects\/([a-z0-9-]+)\.html$/)?.[1] || null;
 }
 function collectionPage(url) {
     const base = new URL('../', import.meta.url);

@@ -7,13 +7,13 @@
     "node": ">=24"
   },
   "scripts": {
-    "build": "node portfolio/scripts/check-site.mjs",
+    "build": "node portfolio/scripts/build-seo.mjs && node portfolio/scripts/check-site.mjs",
     "dev": "node portfolio/admin/server.mjs",
     "start": "node portfolio/admin/server.mjs",
     "dev:portfolio": "node portfolio/admin/server.mjs",
     "admin": "node portfolio/admin/server.mjs",
-    "test": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs portfolio/site/js/project-sorting.test.mjs portfolio/site/js/inquiry-delivery.test.mjs",
-    "test:admin": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs",
+    "test": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs portfolio/admin/seo.test.mjs portfolio/site/js/project-sorting.test.mjs portfolio/site/js/inquiry-delivery.test.mjs",
+    "test:admin": "node --test portfolio/admin/server.test.mjs portfolio/admin/assets.test.mjs portfolio/admin/seo.test.mjs",
     "test:sorting": "node --test portfolio/site/js/project-sorting.test.mjs"
   }
 }
