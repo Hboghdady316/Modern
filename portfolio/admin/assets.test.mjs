@@ -3,7 +3,35 @@ import assert from 'node:assert/strict';
 import { readFile, readdir, stat } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { renderServiceCards, renderServicesPage } from '../site/js/service-content.js';
 const root = fileURLToPath(new URL('../site/', import.meta.url));
+
+test('services page includes the published categories and introduction without JavaScript', async () => {
+  const content=JSON.parse(await readFile(path.join(root,'data/content.json'),'utf8'));
+  const html=await readFile(path.join(root,'services.html'),'utf8');
+  assert.equal((html.match(/class="project-panel service-card"/g)||[]).length,content.profile.services.length);
+  assert.ok(html.includes('data-services-introduction'));
+  assert.ok(html.includes('<p id="services-empty" hidden>'));
+  for(const category of content.categories.filter(item=>item.visible!==false)) {
+    assert.ok(content.profile.services.some(service=>service.title===category.name),category.name);
+    assert.ok(html.includes(`href="${category.url}"`),category.name);
+  }
+  assert.equal(renderServicesPage(html,content),html,'rendering must replace rather than duplicate existing cards');
+});
+
+test('service cards escape owner text and keep category links and previews internal', () => {
+  const entries=[{title:'Branding',description:'<img src=x onerror=alert(1)> & details',process:''}];
+  const html=renderServiceCards(entries,[{name:'Branding',url:'portfolio/logos-branding.html',visible:true}],{preview:true});
+  assert.match(html,/href="portfolio\/logos-branding.html\?preview=1"/);
+  assert.doesNotMatch(html,/<img/);
+  assert.match(html,/&lt;img/);
+  const unsafe=renderServiceCards(entries,[{name:'Branding',url:'javascript:alert(1)'}]);
+  assert.match(unsafe,/href="work.html"/);
+  assert.doesNotMatch(unsafe,/javascript:/);
+  const compact=renderServiceCards(['Legacy title | Legacy description | Legacy process'],[],{compact:true});
+  assert.match(compact,/<h3/);
+  assert.doesNotMatch(compact,/project-actions|Legacy process/);
+});
 
 test('every category cover resolves to readable artwork without temporary labels', async () => {
   const content = JSON.parse(await readFile(path.join(root, 'data/content.json'), 'utf8'));

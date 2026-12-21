@@ -55,6 +55,7 @@ function profileList(key) {
     const entries = content.profile[key] || [];
     return `<section class="card settings-group">
         <div class="section-heading"><div><h2>${title}</h2><p class="help">${help}</p></div><button type="button" class="button secondary" data-add-setting="${key}"${entries.length >= 30 ? ' disabled' : ''}>Add ${label.toLowerCase()}</button></div>
+        ${key === 'services' ? area('Services page introduction', 'profile.servicesIntroduction', content.profile.servicesIntroduction) : ''}
         <div class="settings-card-grid">${entries.map((entry, index) => {
             const base = `profile.${key}.${index}`;
             const service = key === 'services' ? serviceFields(entry) : null;

@@ -18,7 +18,7 @@
   <script type="importmap">{"imports":{"three":"./assets/vendor/three/build/three.module.js","./js/site-header.js":"./js/site-header.js?v=e6fab7233004","./js/public-markup.js":"./js/public-markup.js?v=3ba0d90ae31e","./js/transition-elements.js":"./js/transition-elements.js?v=2a2c5c2d1b66","./js/page-transitions.js":"./js/page-transitions.js?v=6f1b5b4f6313","./js/work-cards.js":"./js/work-cards.js?v=ca56df9ed039","./js/project.js":"./js/project.js?v=6fb080a47f72","./js/portfolio.js":"./js/portfolio.js?v=1cb08c866b00","./js/site-content.js":"./js/site-content.js?v=6dee8cac6c4b","./js/navigation-content.js":"./js/navigation-content.js?v=bf018c3142c6","./js/project-gallery-viewer.js":"./js/project-gallery-viewer.js?v=174b9dcb40b4","./js/work.js":"./js/work.js?v=6fac8e11c5f4","./js/project-sorting.js":"./js/project-sorting.js?v=1eb92a9a5c07","./js/dialog-controls.js":"./js/dialog-controls.js?v=fd29b45445d3","./js/skills.js":"./js/skills.js?v=36081f04c3e7","./js/timeline.js":"./js/timeline.js?v=068d0913e34a","./js/galaxy.js":"./js/galaxy.js?v=000f8e0d7e1c","./js/featured.js":"./js/featured.js?v=199d72a22123","./js/home-layout.js":"./js/home-layout.js?v=8f7cff76bad9","./js/collection-view.js":"./js/collection-view.js?v=6f4be9755e67"}}</script>
 <script src="js/loading-screen.js?v=27626f3c2c5d"></script>
   <script type="module" src="./js/particles.js"></script>
-  <script type="module" src="./js/services.js"></script>
+  <script type="module" src="./js/services.js?v=bbdf8897e758"></script>
   <script type="module" src="./js/site-content.js?v=6dee8cac6c4b"></script>
   <script type="module" src="./js/site-header.js?v=e6fab7233004"></script>
 <link rel="stylesheet" href="./css/transitions.css?v=5e027efe71a7" media="(prefers-reduced-motion: no-preference)">
@@ -26,6 +26,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png?v=bba361cee6df">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/favicon-192.png?v=07400a1c6be7">
 <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="assets/apple-touch-icon.png?v=c8f9ce85b978">
+<link rel="stylesheet" href="css/services.css?v=f60503ce3b25" data-services-style>
 <!-- portfolio-seo:start -->
 <title>Services | Haitham Boghdady | Senior Graphic Designer &amp; AI Creative Specialist</title>
 <meta name="description" content="Creative services from Haitham Boghdady, Senior Graphic Designer &amp; AI Creative Specialist, for brand identities, campaigns, print and motion.">
@@ -67,9 +68,52 @@
 <header id="site-header" class="site-header"></header>
 <main id="page-main" class="wrap galaxy-main">
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="./">Home</a><span aria-hidden="true">/</span><span aria-current="page">Services</span></nav>
-  <div class="galaxy-hero"><p class="eyebrow">WHAT I DO</p><h1 class="liquid-gradient font-sora">Services</h1><p class="project-lead">Creative support for brands, campaigns, and teams, from the first idea to the final delivery.</p></div>
-  <div id="services-list" class="service-grid galaxy-content" data-service-cards></div>
-  <p id="services-empty">Get in touch to discuss what you need for your project.</p>
+  <div class="galaxy-hero"><p class="eyebrow">WHAT I DO</p><h1 class="liquid-gradient font-sora">Services</h1><p class="project-lead" data-services-introduction>I’m a Senior Graphic Designer &amp; AI Creative Specialist creating visual identities, campaign concepts and content across digital, print and motion. My work combines art direction, Arabic and English typography, photo manipulation, illustration and AI-assisted production, alongside presentation and pitch deck design.</p></div>
+  <div id="services-list" class="service-grid galaxy-content" data-service-cards><!-- services-list:start -->
+<article class="project-panel service-card">
+            <span class="service-number" aria-hidden="true">01</span>
+            <h2 class="font-sora">Social Media</h2>
+            <p>Complete campaign visuals, standalone posts and vertical stories for digital channels. I develop concepts, photo compositions and Arabic and English typography, then adapt the artwork across formats while keeping the brand’s visual identity consistent.</p>
+
+            <div class="project-actions"><a class="project-action" href="portfolio/social-media.html" aria-label="View Social Media projects">View projects <span aria-hidden="true">↗</span></a></div>
+        </article>
+<article class="project-panel service-card">
+            <span class="service-number" aria-hidden="true">02</span>
+            <h2 class="font-sora">Logos &amp; Branding</h2>
+            <p>Logo design, visual identity systems and brand guidelines. I bring together colour palettes, typography, patterns and graphic elements, then carry the identity into packaging and brand applications so every touchpoint feels connected.</p>
+
+            <div class="project-actions"><a class="project-action" href="portfolio/logos-branding.html" aria-label="View Logos &amp; Branding projects">View projects <span aria-hidden="true">↗</span></a></div>
+        </article>
+<article class="project-panel service-card">
+            <span class="service-number" aria-hidden="true">03</span>
+            <h2 class="font-sora">Outdoors</h2>
+            <p>Outdoor campaign artwork for billboards, digital screens, unipoles, flags and large-format displays. I adapt campaign layouts to different placements, including metro advertising and retail installations, with clear typography and production specifications in mind.</p>
+
+            <div class="project-actions"><a class="project-action" href="portfolio/outdoors.html" aria-label="View Outdoors projects">View projects <span aria-hidden="true">↗</span></a></div>
+        </article>
+<article class="project-panel service-card">
+            <span class="service-number" aria-hidden="true">04</span>
+            <h2 class="font-sora">Printings</h2>
+            <p>Brochures, flyers, stationery, business cards, menus, labels and packaging applications. I combine layout, illustration and typography to create printed materials that communicate clearly and stay consistent with the brand across different sizes and formats.</p>
+
+            <div class="project-actions"><a class="project-action" href="portfolio/printings.html" aria-label="View Printings projects">View projects <span aria-hidden="true">↗</span></a></div>
+        </article>
+<article class="project-panel service-card">
+            <span class="service-number" aria-hidden="true">05</span>
+            <h2 class="font-sora">Magazines &amp; Catalogues</h2>
+            <p>Magazine layouts, product catalogues, company profiles, covers and section dividers. My work brings photography, retouching, product information and editorial typography together into clear page systems, with attention to hierarchy, consistency and the reading experience.</p>
+
+            <div class="project-actions"><a class="project-action" href="portfolio/magazines-catalogues.html" aria-label="View Magazines &amp; Catalogues projects">View projects <span aria-hidden="true">↗</span></a></div>
+        </article>
+<article class="project-panel service-card">
+            <span class="service-number" aria-hidden="true">06</span>
+            <h2 class="font-sora">Videos</h2>
+            <p>Storyboarding, video editing, motion graphics and logo animation for promotional and social content. I also create AI-assisted images and video sequences, using visual direction and iterative refinement to keep the style and brand message consistent.</p>
+
+            <div class="project-actions"><a class="project-action" href="portfolio/videos.html" aria-label="View Videos projects">View projects <span aria-hidden="true">↗</span></a></div>
+        </article>
+<!-- services-list:end --></div>
+  <p id="services-empty" hidden>Get in touch to discuss what you need for your project.</p>
   <aside class="project-panel project-contact galaxy-content"><div><p class="eyebrow">HAVE SOMETHING IN MIND?</p><h2 class="font-sora">Let’s talk about your project.</h2></div><a class="project-action project-action-primary" href="./contact.html">Get in touch</a></aside>
 </main>
 <footer id="site-footer" class="shared-footer"></footer>

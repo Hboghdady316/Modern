@@ -48,7 +48,7 @@ export function validateContent(input) {
         string(p[key], `Profile ${key}`, key === 'bio' ? 6000 : 300, ['name', 'email'].includes(key));
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(p.email))
         fail('Enter a valid contact email.');
-    for (const key of ['availability','aiApproach','siteTitle','siteDescription'])
+    for (const key of ['availability','aiApproach','siteTitle','siteDescription','servicesIntroduction'])
         if (p[key] !== undefined) string(p[key], key, 6000);
     if (p.services !== undefined) {
         list(p.services, 'Services', 30);

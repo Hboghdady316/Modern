@@ -17,7 +17,40 @@
       }
     ],
     "siteTitle": "Haitham Boghdady | Senior Graphic Designer & AI Creative Specialist",
-    "siteDescription": "Resume & Portfolio of Haitham Boghdady — Senior Graphic Designer & AI Creative Specialist."
+    "siteDescription": "Resume & Portfolio of Haitham Boghdady — Senior Graphic Designer & AI Creative Specialist.",
+    "servicesIntroduction": "I’m a Senior Graphic Designer & AI Creative Specialist creating visual identities, campaign concepts and content across digital, print and motion. My work combines art direction, Arabic and English typography, photo manipulation, illustration and AI-assisted production, alongside presentation and pitch deck design.",
+    "services": [
+      {
+        "title": "Social Media",
+        "description": "Complete campaign visuals, standalone posts and vertical stories for digital channels. I develop concepts, photo compositions and Arabic and English typography, then adapt the artwork across formats while keeping the brand’s visual identity consistent.",
+        "process": ""
+      },
+      {
+        "title": "Logos & Branding",
+        "description": "Logo design, visual identity systems and brand guidelines. I bring together colour palettes, typography, patterns and graphic elements, then carry the identity into packaging and brand applications so every touchpoint feels connected.",
+        "process": ""
+      },
+      {
+        "title": "Outdoors",
+        "description": "Outdoor campaign artwork for billboards, digital screens, unipoles, flags and large-format displays. I adapt campaign layouts to different placements, including metro advertising and retail installations, with clear typography and production specifications in mind.",
+        "process": ""
+      },
+      {
+        "title": "Printings",
+        "description": "Brochures, flyers, stationery, business cards, menus, labels and packaging applications. I combine layout, illustration and typography to create printed materials that communicate clearly and stay consistent with the brand across different sizes and formats.",
+        "process": ""
+      },
+      {
+        "title": "Magazines & Catalogues",
+        "description": "Magazine layouts, product catalogues, company profiles, covers and section dividers. My work brings photography, retouching, product information and editorial typography together into clear page systems, with attention to hierarchy, consistency and the reading experience.",
+        "process": ""
+      },
+      {
+        "title": "Videos",
+        "description": "Storyboarding, video editing, motion graphics and logo animation for promotional and social content. I also create AI-assisted images and video sequences, using visual direction and iterative refinement to keep the style and brand message consistent.",
+        "process": ""
+      }
+    ]
   },
   "settings": {
     "defaultLayout": "ordered",
@@ -28,7 +61,8 @@
       "about": true,
       "projects": true,
       "skills": true,
-      "contact": true
+      "contact": true,
+      "services": false
     },
     "learningNext": "",
     "showLearningWidget": true

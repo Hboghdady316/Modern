@@ -1,4 +1,5 @@
 import { homeSectionOrder, homeSectionVisible } from '../site/js/home-layout.js';
+import { renderServicesPage } from '../site/js/service-content.js';
 import { escapeMarkup as esc, headerMarkup, footerMarkup, portraitMarkup, publicUrl } from '../site/js/public-markup.js';
 
 export function renderPublicPage(html, content, { origin, pathname, preview }) {
@@ -39,6 +40,7 @@ export function renderPublicPage(html, content, { origin, pathname, preview }) {
             return start + '\n' + ordered.join('\n') + '\n' + end;
         });
     }
+    if (pathname === '/services.html') html = renderServicesPage(html, content, { preview });
     // Use the exact snapshot already authorized for this response, without a second fetch.
     const snapshot = JSON.stringify(content).replace(/</g, '\\u003c');
     return html.replace('</body>', () => `<script type="application/json" id="initial-site-content">${snapshot}</script></body>`);
