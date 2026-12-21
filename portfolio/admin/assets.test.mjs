@@ -5,6 +5,26 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const root = fileURLToPath(new URL('../site/', import.meta.url));
 
+test('every category cover resolves to readable artwork without temporary labels', async () => {
+  const content = JSON.parse(await readFile(path.join(root, 'data/content.json'), 'utf8'));
+  for (const category of content.categories) {
+    const filename = path.resolve(root, category.image);
+    assert.ok(filename.startsWith(root), category.name);
+    const bytes = await readFile(filename);
+    const type = path.extname(filename);
+    if (type === '.svg') {
+      const svg = bytes.toString('utf8');
+      assert.match(svg, /<svg\b/);
+      assert.doesNotMatch(svg, /PLACEHOLDER|ARTWORK TO COME|PROJECTS TO COME/);
+    } else if (type === '.webp') {
+      assert.equal(bytes.toString('ascii', 0, 4), 'RIFF');
+      assert.equal(bytes.toString('ascii', 8, 12), 'WEBP');
+    } else if (type === '.png') assert.equal(bytes.toString('hex', 0, 8), '89504e470d0a1a0a');
+    else if (['.jpg', '.jpeg'].includes(type)) assert.equal(bytes.readUInt16BE(0), 0xffd8);
+    else assert.fail(`Unsupported category artwork: ${category.name}`);
+  }
+});
+
 test('homepage sharing metadata is static and points to a real square JPEG', async () => {
   const html = await readFile(path.join(root, 'index.html'), 'utf8');
   const head = html.split('</head>')[0];

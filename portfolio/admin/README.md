@@ -8,7 +8,7 @@ Use Node.js 24 LTS and start one server from the repository root:
 npm run admin
 ```
 
-Open [Admin](http://127.0.0.1:8080/admin/) and [Website](http://127.0.0.1:8080/). If an older server is running, stop it in its terminal and restart. `npm run dev:portfolio` starts the same server. `npm run dev` is the separate Next.js template. Set `ADMIN_PORT=8081` to use another local port.
+Open [Admin](http://127.0.0.1:8080/admin/) and [Website](http://127.0.0.1:8080/). If an older server is running, stop it in its terminal and restart. `npm run dev:portfolio` starts the same server. `npm run dev` starts the same local portfolio editor. Set `ADMIN_PORT=8081` to use another local port.
 
 ## Owner walkthrough
 

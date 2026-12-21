@@ -176,17 +176,3 @@ if ('BroadcastChannel' in window) {
     channel.addEventListener('message', event => { if (event.data?.type === 'saved') refreshSavedContent(); });
 }
 window.addEventListener('storage', event => { if (event.key === 'galaxy-content-update' && event.newValue) refreshSavedContent(); });
-
-if (!isPreview) {
-    const count = event => {
-        if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
-        fetch('/api/metric', { method: 'POST', body: event, keepalive: true }).catch(() => {});
-    };
-    if (['work', 'project'].includes(document.body.dataset.portfolioPage) || document.body.dataset.category) count('portfolio_visit');
-    document.addEventListener('click', event => {
-        const target = event.target.closest('a,button');
-        if (!target) return;
-        if (target.matches('#cv-download') && siteContent.profile.resumeUrl) count('cv_click');
-        if (target.matches('[data-booking], a[href^="mailto:"], a[href$="#contact"], a[href*="contact.html"]')) count('contact_action');
-    });
-}

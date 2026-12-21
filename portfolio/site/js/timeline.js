@@ -62,9 +62,9 @@ function render() {
               </div>`
                   : ""
               }
-              <p class="timeline-desc">${item.description}</p>
+              ${item.description ? `<p class="timeline-desc">${item.description}</p>` : ""}
               <div class="timeline-tags">${item.technologies.map((t) => badge(t)).join("")}</div>
-              <button type="button" class="project-action timeline-details">View experience</button>
+              ${item.description || item.achievements.length ? `<button type="button" class="project-action timeline-details">View experience</button>` : ""}
             </div>
           </div>
         </div>
@@ -73,7 +73,7 @@ function render() {
       <div class="timeline-spacer"></div>
     `;
 
-    row.querySelector(".timeline-details").addEventListener("click", () => openDetail(item));
+    row.querySelector(".timeline-details")?.addEventListener("click", () => openDetail(item));
     fragment.appendChild(row);
   });
 

@@ -1,6 +1,6 @@
 # Portfolio publishing
 
-The portfolio website is `portfolio/site`, deployed from `main` to https://hboghdady.com by GitHub Pages. The Next.js template under `legacy` is unrelated to portfolio publishing.
+The portfolio website is `portfolio/site`, deployed from `main` to https://hboghdady.com by GitHub Pages. The original unused Next.js template has been removed. Root development commands run the local portfolio editor; `npm run build` validates the static site.
 
 ## Page loading and transitions
 

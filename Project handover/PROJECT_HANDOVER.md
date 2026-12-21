@@ -9,7 +9,7 @@ This document is for the developer continuing Haitham Boghdady’s portfolio. It
 - Repository: https://github.com/Hboghdady316/Modern
 - Working branch: **`dev`**. Keep development on this branch. Do not merge to `main` or publish new changes without coordinating with the owner.
 - Active product: **`portfolio/site/` + `portfolio/admin/`**.
-- `legacy/next-template/` is the original Next.js template. It is not the active portfolio.
+- The original unused template has been removed. Root development commands run the portfolio editor.
 - The current content is in a private SQLite database. A Git clone alone does **not** contain the owner’s latest saved content and database uploads.
 - Existing public preview: https://haitham-design-galaxy-preview.h-boghdady316.chatgpt.site
 - The public preview is a separately exported static snapshot. Saving in the local admin does **not** automatically update that link.
@@ -49,7 +49,7 @@ Restart the server after changing server files. Refresh the browser after editin
 | `npm run admin` | Active portfolio and owner editor |
 | `npm run dev:portfolio` | Alias for the same server |
 | `npm run test:admin` | Asset, validation, and server integration checks |
-| `npm run dev` | Original Next.js template, not the portfolio |
+| `npm run dev` | Local portfolio editor |
 | `npm run build` / `npm start` | Build/run the original template |
 
 ## 3. Repository structure
@@ -79,12 +79,11 @@ Modern/
 │       ├── server.test.mjs
 │       ├── assets.test.mjs
 │       └── README.md           Owner/server operating guide
-├── legacy/next-template/       Original Next.js reference implementation
 ├── .portfolio-data/            Private local runtime data; ignored by Git
 │   └── portfolio.sqlite
 ├── .github/workflows/pages.yml Static GitHub Pages deployment from main
 ├── .openai/hosting.json        Existing Sites project identity/configuration
-├── package.json                Root commands and legacy dependencies
+├── package.json                Portfolio commands; no external runtime dependencies
 └── PROJECT_HANDOVER.md         This document
 ```
 

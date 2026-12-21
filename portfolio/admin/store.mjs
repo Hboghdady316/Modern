@@ -21,20 +21,6 @@ export function openStore(directory, seedPath) {
     if (!get.get('draft')) {
         const seed = publicSeed;
         seed.profile.phone = '';
-        seed.profile.services = [
-            'Branding & visual identity | Brand identities, logos, and visual systems. | Discover the brand, agree a direction, and deliver usable assets.',
-            'Campaigns & social media | Campaign art direction, social designs, and animated posts. | Align on audience, channels, and rollout.',
-            'Motion & AI creative | Logo animation, video editing, promotional videos, and AI-assisted visuals. | Agree a storyboard and review drafts before delivery.',
-            'Print, editorial & outdoor | Print collateral, editorial layouts, and outdoor artwork. | Confirm production specifications and proof the designs.',
-        ];
-        seed.profile.qualifications = ['Meska AI · 21 September 2026 · Five days of AI tool personalization and AI advertising video production.'];
-        seed.profile.aiApproach = 'I use AI where it supports the creative direction, then refine and review the work before delivery.';
-        seed.profile.siteDescription = 'Haitham Boghdady, Senior Graphic Designer & AI Creative Specialist. Branding, social campaigns, motion, print and editorial design.';
-        seed.profile.role = 'Senior Graphic Designer & AI Creative Specialist';
-        seed.profile.tagline = 'Brand identities, social campaigns, and AI-assisted creative work.';
-        seed.settings.sections.skills = false;
-        seed.settings.showLearningWidget = false;
-        seed.categories.find(c => c.id === 'social-media').name = 'Social Media';
         const document = JSON.stringify(seed);
         put.run('draft', document);
         put.run('published', document);
