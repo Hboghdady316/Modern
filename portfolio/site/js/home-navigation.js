@@ -11,7 +11,7 @@ function alignSection() {
         document.readyState === 'loading'
             ? new Promise(resolve => document.addEventListener('DOMContentLoaded', resolve, { once: true }))
             : Promise.resolve(),
-        import('./timeline.js'), import('./galaxy.js'), import('./services.js?v=bbdf8897e758'), import('./featured.js'), import('./widgets.js'), import('./skills.js'),
+        import('./timeline.js'), import('./galaxy.js'), import('./services.js?v=33de8ee92a82'), import('./featured.js'), import('./widgets.js'), import('./skills.js'),
     ]);
     ready.then(() => {
         requestAnimationFrame(() => requestAnimationFrame(() => {

@@ -1,5 +1,5 @@
 import { homeSectionVisible } from './home-layout.js';
-import { renderServiceCards, serviceFields } from './service-content.js?v=e212fb095ec2';
+import { renderServiceCards, serviceFields } from './service-content.js?v=64e6b1c8511f';
 import { siteContent, isPreview } from './site-content.js';
 
 const services = (siteContent.profile.services || []).map(serviceFields).filter(service => service.title.trim());

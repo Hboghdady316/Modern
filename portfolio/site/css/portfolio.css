@@ -57,6 +57,7 @@
 .project-thumb { padding: 0; border: 1px solid var(--line); border-radius: 10px; background: #1a102b; align-self: start; overflow: hidden; }
 .project-thumb img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: contain; }
 .project-row h3 { font-family: var(--font-sora); font-size: 22px; line-height: 1.4; font-weight: 600; margin: 12px 0; }
+.project-row h3 a { display: block; }
 .project-row p { font-size: 14px; line-height: 1.8; color: var(--muted); }
 .project-row .eyebrow { font-size: 9px; color: #c084fc; letter-spacing: 1.5px; }
 .project-meta { border-left: 1px solid var(--line); padding-left: 24px; display: flex; align-items: start; flex-direction: column; gap: 18px; }
@@ -75,15 +76,6 @@
 .footer a { color: #d8b4fe; }
 .skip-link { position: absolute; top: -100px; }
 .skip-link:focus { top: 10px; left: 10px; background: #141020; padding: 10px; z-index: 20; }
-#artwork-dialog { margin: auto; color: #fff; background: rgba(14, 12, 30, .97); border: 1px solid #c084fc66; border-radius: 16px; padding: 24px; max-width: 850px; width: calc(100% - 32px); max-height: 90vh; overflow: auto; box-shadow: 0 0 60px #8b5cf622; }
-#artwork-dialog::backdrop { background: #030712d9; backdrop-filter: blur(8px); }
-body:has(#artwork-dialog[open]) { overflow: hidden; }
-.viewer-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 16px; }
-.viewer-head button:not(.project-viewer-control) { border: 0; background: transparent; font-size: 24px; padding: 6px; color: #fff; }
-#artwork-dialog img, #artwork-dialog video { display: block; width: 100%; max-height: 58vh; object-fit: contain; background: #0a0714; border-radius: 8px; }
-.viewer-copy h2 { font-family: var(--font-sora); font-size: 26px; margin: 20px 0 12px; }
-.viewer-copy p { line-height: 1.7; color: var(--muted); }
-#artwork-status { font-size: 12px; margin-top: 12px; }
 #empty-state { padding: 40px 0; color: var(--muted); }
 @media (max-width: 1000px) {
   .project-row { grid-template-columns: 190px minmax(0, 1fr); gap: 24px; }
@@ -121,8 +113,6 @@ body:has(#artwork-dialog[open]) { overflow: hidden; }
 .category-switcher a { padding: 5px 0; }
 .category-switcher a[aria-current="page"] { color: #67e8f9; border-bottom: 1px solid #67e8f9; }
 .category-switcher a:hover { color: #d8b4fe; }
-#artwork-video { display: block; width: 100%; max-height: 58vh; border-radius: 8px; background: #000; }
-#artwork-video-link { display: inline-block; margin-top: 16px; color: #67e8f9; }
 
 /* Collection pages: readable text over the star field and clear action hierarchy. */
 .portfolio-page[data-category] { --muted: #d6daeb; --line: #a7afda44; }

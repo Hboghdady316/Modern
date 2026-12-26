@@ -4,7 +4,7 @@ import { renderFlavourPresentation } from './flavour-presentation.js';
 import { renderBrandPresentation } from './brand-presentation.js?v=32cedd552eee';
 import { renderProjectVideos } from './project-videos.js?v=04e760da98ac';
 import { renderOutdoorPresentation } from './outdoor-presentation.js?v=16223898ac8e';
-import { renderMagazinePresentation } from './magazine-presentation.js?v=b3ef9a428a6b';
+import { renderMagazinePresentation } from './magazine-presentation.js?v=ca6621c9437b';
 import { siteContent, isPreview, previewLink } from './site-content.js';
 import { projects, ordered, asset, element, link, imageFor, card } from './work-cards.js';
 

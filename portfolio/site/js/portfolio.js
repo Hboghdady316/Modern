@@ -1,5 +1,4 @@
 import { markProjectTransition } from './transition-elements.js';
-import { bindBackdropClose } from './dialog-controls.js';
 import { siteContent, isPreview, previewLink } from "./site-content.js";
 import { portfolioCategories } from "./portfolio-data.js";
 import { styleSelects } from './select-menu.js';
@@ -38,7 +37,6 @@ portfolioCategories.forEach((item) => {
 
 const list = document.getElementById("project-list");
 const search = document.getElementById("project-search");
-const dialog = document.getElementById("artwork-dialog");
 const sort = document.getElementById('project-sort');
 const params = new URLSearchParams(location.search);
 let filter = categoryProjects.some(project => project.platform === params.get('type')) ? params.get('type') : 'all';
@@ -47,25 +45,6 @@ populateSort(sort, params.get('sort'));
 document.querySelectorAll('[data-filter]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
 styleSelects();
 bindCollectionView(list, { defaultView: 'list' });
-
-function openArtwork(project) {
-  const image = document.getElementById("artwork-image");
-  const video = document.getElementById('artwork-video');
-  const videoLink = document.getElementById('artwork-video-link');
-  const directVideo = project.videoUrl && /\.(mp4|webm)(?:[?#].*)?$/i.test(project.videoUrl);
-  video.hidden = !directVideo; image.hidden = !!directVideo;
-  if (directVideo) video.src = project.videoUrl; else video.removeAttribute('src');
-  videoLink.hidden = !project.videoUrl || !!directVideo;
-  if (project.videoUrl) videoLink.href = project.videoUrl;
-  image.src = artworkSource(project.image);
-  image.onerror = () => { image.onerror = null; image.src = '../assets/placeholder.svg'; };
-  image.alt = project.alt || (project.placeholder ? `Layout preview for ${project.title}; original artwork to come` : project.title);
-  document.getElementById("artwork-title").textContent = project.title;
-  document.getElementById("artwork-description").textContent = project.description;
-  document.getElementById("artwork-status").textContent = project.placeholder ? "Placeholder artwork: this is a layout preview, not a completed client project." : "";
-  dialog.querySelector(".eyebrow").textContent = project.placeholder ? "COLLECTION PREVIEW" : category.name.toUpperCase();
-  dialog.showModal();
-}
 
 function renderProjects() {
   const query = search.value.trim().toLowerCase();
@@ -76,9 +55,10 @@ function renderProjects() {
     const row = document.createElement("article");
     row.className = "project-row";
     // Fixed template; project content is assigned as text below.
-    row.innerHTML = `<button class="project-thumb" type="button"><img loading="lazy" width="600" height="450" /></button><div><p class="eyebrow"></p><h3></h3><p class="description"></p></div><div class="project-meta"><span class="index"></span><div class="tags"><span class="platform"></span><span class="format"></span></div><a class="view-button"></a></div>`;
+    row.innerHTML = `<a class="project-thumb"><img loading="lazy" width="600" height="450" /></a><div><p class="eyebrow"></p><h3><a></a></h3><p class="description"></p></div><div class="project-meta"><span class="index"></span><div class="tags"><span class="platform"></span><span class="format"></span></div><a class="view-button"></a></div>`;
     row.querySelector(".eyebrow").textContent = project.placeholder ? "LAYOUT PREVIEW / ARTWORK TO COME" : category.name.toUpperCase();
-    row.querySelector("h3").textContent = project.title;
+    const title = row.querySelector("h3"), titleLink = title.querySelector("a");
+    titleLink.textContent = project.title;
     row.querySelector(".description").textContent = project.description;
     row.querySelector(".index").textContent = String(index + 1).padStart(2, "0");
     row.querySelector(".platform").textContent = project.platform;
@@ -91,10 +71,10 @@ function renderProjects() {
     link.href = previewLink(isPreview ? `../project.html?id=${encodeURIComponent(project.id)}` : `../projects/${encodeURIComponent(project.id)}.html`);
     link.textContent = "View project";
     link.setAttribute("aria-label", `View project: ${project.title}`);
-    const thumbnail = row.querySelector(".project-thumb");
-    thumbnail.setAttribute("aria-label", `Preview artwork: ${project.title}`);
-    thumbnail.addEventListener("click", () => openArtwork(project));
-    markProjectTransition(row, project.id, image, row.querySelector("h3"));
+    const imageLink = row.querySelector(".project-thumb");
+    imageLink.href = titleLink.href = link.href;
+    imageLink.setAttribute("aria-label", `View project: ${project.title}`);
+    markProjectTransition(row, project.id, image, title);
     list.appendChild(row);
   });
   document.getElementById("project-count").textContent = `${projects.length} ${projects.length > 0 && projects.every((p) => p.placeholder) ? (projects.length === 1 ? "layout preview" : "layout previews") : (projects.length === 1 ? "project" : "projects")}`;
@@ -107,8 +87,4 @@ document.querySelectorAll("[data-filter]").forEach((button) => button.addEventLi
 }));
 search.addEventListener("input", renderProjects);
 sort.addEventListener('change', renderProjects);
-document.getElementById("close-artwork").addEventListener("click", () => dialog.close());
-bindBackdropClose(dialog);
 renderProjects();
-
-dialog.addEventListener("close", () => { const video = document.getElementById("artwork-video"); video.pause(); video.removeAttribute("src"); video.load(); });
